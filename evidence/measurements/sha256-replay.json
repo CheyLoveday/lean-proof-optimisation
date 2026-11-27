@@ -1,0 +1,186 @@
+{
+  "candidate_minus_baseline": -53774549.5,
+  "candidate_relative_ir_reduction": 0.0796805354088452,
+  "historical_verification": {
+    "note": "Fresh checker exit status is from the source-bound retained verification summary.",
+    "readback_copy": {
+      "bytes": 183,
+      "path": "evidence/verification/sha256-statement-and-axioms.txt",
+      "sha256": "dbabb74694037cbc628413717c69c103f1d5fc8073d5a006371bd7f6c4fc4f8c"
+    },
+    "source_and_proof": {
+      "baseline": {
+        "axioms_impl": [
+          "propext"
+        ],
+        "axioms_impl_correct": [
+          "propext",
+          "Quot.sound"
+        ],
+        "fresh_checker": "exit 0 empty diagnostics",
+        "source_sha256": "373986685cddd293c4a09b87ba713a84269a349e714fb99574bd9cc5c677f69e",
+        "statement": "∀ n, Submission.impl n = sha256Spec n"
+      },
+      "candidate": {
+        "axioms_impl": [
+          "propext"
+        ],
+        "axioms_impl_correct": [
+          "propext",
+          "Quot.sound"
+        ],
+        "fresh_checker": "exit 0 empty diagnostics",
+        "source_sha256": "24badab1b4033b7c92d91560f7370605f96487880793ce83055a2e9276ee7f9e",
+        "statement": "∀ n, Submission.impl n = sha256Spec n"
+      }
+    }
+  },
+  "input": 18860801433,
+  "ir_medians": {
+    "baseline": 674876859.5,
+    "candidate": 621102310.0
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "lean_version": "4.33.1",
+  "measurement": "local target-declaration replay Callgrind Ir",
+  "raw_closure": {
+    "baseline": {
+      "bytes": 1312310,
+      "copy": {
+        "bytes": 1312310,
+        "path": "evidence/exports/sha256/baseline-correctness.ndjson",
+        "sha256": "6f1fa319e07a3a8909b26d8caacf670164d2d8e9bbc4696487f19944e2042b74"
+      },
+      "declaration_kinds": {
+        "axiom": 3,
+        "def": 406,
+        "inductive": 67,
+        "opaque": 1,
+        "thm": 149
+      },
+      "declaration_total": 626,
+      "sha256": "6f1fa319e07a3a8909b26d8caacf670164d2d8e9bbc4696487f19944e2042b74"
+    },
+    "candidate": {
+      "bytes": 1452027,
+      "copy": {
+        "bytes": 1452027,
+        "path": "evidence/exports/sha256/candidate-correctness.ndjson",
+        "sha256": "c0f162fab2e448af1d7598a6572cddaff86609c0b6c9952c8656cf9118271abb"
+      },
+      "declaration_kinds": {
+        "axiom": 3,
+        "def": 416,
+        "inductive": 67,
+        "opaque": 1,
+        "thm": 161
+      },
+      "declaration_total": 648,
+      "sha256": "c0f162fab2e448af1d7598a6572cddaff86609c0b6c9952c8656cf9118271abb"
+    }
+  },
+  "records": [
+    {
+      "Ir": 674786609,
+      "arm": "A",
+      "instrumented_runtime": {
+        "boundary": "target-declaration-replay-v1",
+        "instructions": null,
+        "measurement_contract": "kernel-replay-v2",
+        "peak_rss_kb": 449604,
+        "phase": "complete",
+        "wall_ns": 2142679698
+      },
+      "label": "baseline",
+      "order": 1,
+      "probe": "probe_impl4",
+      "raw_counter_log_sha256": "6489b82877c6143aa7e74f1dd268737255e1bfbc5d9863e3c601e90d7fb842a1",
+      "target_export_sha256": "a7168cd43245dad4d49745fc5c56c76af1eab691286b3a79e9d578ff10592e95"
+    },
+    {
+      "Ir": 620808247,
+      "arm": "B",
+      "instrumented_runtime": {
+        "boundary": "target-declaration-replay-v1",
+        "instructions": null,
+        "measurement_contract": "kernel-replay-v2",
+        "peak_rss_kb": 447648,
+        "phase": "complete",
+        "wall_ns": 1976927801
+      },
+      "label": "candidate",
+      "order": 2,
+      "probe": "probe_impl4_k",
+      "raw_counter_log_sha256": "3db18d0531ad78a4400f896e9a56dca38aa64f4b67e03d0fd055c93f7ef18f52",
+      "target_export_sha256": "0d9d4412cb73dd07cb63700782c02d06a5a9606b4f0783b633ccea66f3e9d5cb"
+    },
+    {
+      "Ir": 621396373,
+      "arm": "B",
+      "instrumented_runtime": {
+        "boundary": "target-declaration-replay-v1",
+        "instructions": null,
+        "measurement_contract": "kernel-replay-v2",
+        "peak_rss_kb": 447716,
+        "phase": "complete",
+        "wall_ns": 1966645796
+      },
+      "label": "candidate",
+      "order": 3,
+      "probe": "probe_impl4_k",
+      "raw_counter_log_sha256": "7a358710995aac8f51a253facbb69ba0435bea1adc0ac32b65006ba680294086",
+      "target_export_sha256": "0d9d4412cb73dd07cb63700782c02d06a5a9606b4f0783b633ccea66f3e9d5cb"
+    },
+    {
+      "Ir": 674967110,
+      "arm": "A",
+      "instrumented_runtime": {
+        "boundary": "target-declaration-replay-v1",
+        "instructions": null,
+        "measurement_contract": "kernel-replay-v2",
+        "peak_rss_kb": 449384,
+        "phase": "complete",
+        "wall_ns": 2196112124
+      },
+      "label": "baseline",
+      "order": 4,
+      "probe": "probe_impl4",
+      "raw_counter_log_sha256": "029285b47b3cb4292af5c6d943aa7e50e3c739aabffa5fcbd31bfd94cec165bb",
+      "target_export_sha256": "a7168cd43245dad4d49745fc5c56c76af1eab691286b3a79e9d578ff10592e95"
+    }
+  ],
+  "run_id": "member-m4-verification-v3",
+  "sources": {
+    "A": {
+      "bytes": 3194,
+      "candidate": "sha256-l1-rolling16-readable",
+      "path": "evidence/sources/sha256/a/Submission.lean",
+      "sha256": "373986685cddd293c4a09b87ba713a84269a349e714fb99574bd9cc5c677f69e"
+    },
+    "B": {
+      "bytes": 3757,
+      "candidate": "sha256-l2-rounds-k",
+      "path": "evidence/sources/sha256/b/Submission.lean",
+      "sha256": "24badab1b4033b7c92d91560f7370605f96487880793ce83055a2e9276ee7f9e"
+    }
+  },
+  "specification": {
+    "configuration": {
+      "bytes": 1186,
+      "path": "evidence/sources/specifications/sha256/config.json",
+      "sha256": "13282934fc9ce2ce5bc805308002efc789b70b4688a25d0e3c19cbefd0befaad"
+    },
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "snapshot": "940f0a2ead23ef70ab1387edabb347e629111edd",
+    "source": {
+      "bytes": 6166,
+      "path": "evidence/sources/specifications/sha256/Spec.lean",
+      "sha256": "e2046c1dc9f979d37e36fda738892db78f6847facf6e61dadabf888c09e8480e"
+    }
+  },
+  "steps": 4
+}

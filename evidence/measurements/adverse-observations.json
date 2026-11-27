@@ -1,0 +1,76 @@
+[
+  {
+    "claim_id": "permanent-pruning-is-not-monotone",
+    "evidence": [
+      "provenance/reports/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m2/experiments/report-m2-d5.md",
+      "provenance/reports/cross-problem-efficiency-20261125/member-m3-timing-revalidation-v1/medians.json"
+    ],
+    "limitations": [
+      "do not infer a crossover threshold or general pruning law",
+      "backend, case family and computational measurement boundaries remain separate",
+      "these are not official platform medians"
+    ],
+    "mathematical_statement": "finite permanentRows semantics controls on the declared matrix family; engine probes are not new universal public candidates",
+    "mechanism": "support filtering, suffix pruning and cached-minimum scheduling have distinct resource effects",
+    "statement": "The off_d17_s1 permanent case has E2/E1 native ratio 1.377843 in the independent revalidation despite measured pruning. Cached-minimum scheduling has clean native official-like-eight E3/E2 ratio 1.026918784, adverse rather than an optimization.",
+    "status": "bounded-conditional-counterexample"
+  },
+  {
+    "claim_id": "partition-rewrite-order-reversal",
+    "evidence": [
+      "provenance/reports/elaboration-coordinator-20261124/INDEX.md"
+    ],
+    "limitations": [
+      "the favourable block is not selected over the adverse block",
+      "olean bytes are not proof-search work or measured CPU/time"
+    ],
+    "mathematical_statement": "Submission.impl_correct : ∀ n : Nat, Submission.impl n = partitionSpec n; retained gate and interface checks bind the exact source pair.",
+    "mechanism": "change one proof elaboration path while reusing the same proved equality",
+    "statement": "The one-line rw [hmm] → simp only [hmm] experiment has intervention − baseline wall −30,640,462.5 ns in the ABBA block but +20,676,838 ns in BAAB. Ordered medians do not support a speedup claim.",
+    "status": "inconclusive"
+  },
+  {
+    "claim_id": "sha256-packed-state-one-step-negative",
+    "evidence": [
+      "provenance/reports/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m1/experiments/sha-packed-state-r01/REPORT.md"
+    ],
+    "limitations": [
+      "not a universal theorem or full candidate",
+      "does not establish GMP dominance",
+      "contended wall observations are not primary evidence"
+    ],
+    "mathematical_statement": "a closed finite equivalence control; no universal packed-state impl_correct was created",
+    "mechanism": "replace an eight-field Digest with one packed 256-bit Nat working state, including slicing and reassembly",
+    "statement": "On the exact finite one-step packed-state SHA256 probe, mean intervention − baseline is +30,866,356.5 local Callgrind Ir (+19.0456%) in ABBA order.",
+    "status": "falsified-finite-probe"
+  },
+  {
+    "claim_id": "primecount-cand-lor-negative",
+    "evidence": [
+      "provenance/reports/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m3/experiments/op-m3-prime-cand-lor-v2/REPORT.md"
+    ],
+    "limitations": [
+      "cost measured only at n=1000",
+      "native wall is unresolved",
+      "no universal rejection of lor/guards follows"
+    ],
+    "mathematical_statement": "∀ n, Submission.impl n = primeCountSpec n; the retained universal proof is distinct from the single-cost measurement.",
+    "mechanism": "arithmetic/mask restructuring with a guarded n≥5 implementation and n<5 fallback",
+    "statement": "The guarded wheel-lor/baseMask specialization raises whole-impl-1000 local replay Ir from means 3,649,759.5 to 3,756,838.5 (+107,079; 2.9339%).",
+    "status": "falsified-at-n-equals-1000"
+  },
+  {
+    "claim_id": "fibonacci-shared-odd-doubling-adverse",
+    "evidence": [
+      "provenance/reports/elaboration-coordinator-20261124/INDEX.md"
+    ],
+    "limitations": [
+      "local Ir is not PMU or a hosted instruction count",
+      "no general source-sharing cost law follows"
+    ],
+    "mathematical_statement": "the retained public correctness receipt binds the exact alternate source 1ebc8645…; this does not turn an adverse resource observation into a mathematical failure",
+    "mechanism": "bind intermediate products across parity branches in fast-doubling Fibonacci",
+    "statement": "Retained Fibonacci shared-odd-doubling evidence records replay Ir 60,576,433 → 61,873,402 and slower matched wall samples.",
+    "status": "bounded-adverse"
+  }
+]

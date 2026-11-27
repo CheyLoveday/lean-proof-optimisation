@@ -1,0 +1,208 @@
+{
+  "comparison_kind": "deterministic named-root export",
+  "comparisons": {
+    "l5": {
+      "a": {
+        "Int": 240,
+        "Lean.Omega": 131,
+        "correctness_export": {
+          "bytes": 5930707,
+          "path": "evidence/exports/permanent/l5-correctness-before.ndjson",
+          "sha256": "e84f968373ae9e4514e1b5005c28b3228284056fa5af3009a2475ebc6a4fa75b"
+        },
+        "declaration_records": 1675,
+        "source": {
+          "bytes": 10206,
+          "candidate": "permanent-l5-bitmask-suffix-pruning",
+          "path": "evidence/sources/permanent/l5-a/Submission.lean",
+          "sha256": "8ef1c1b079af90ac3ff8efe16729fd16ff98df18f8c1b427de5a7ca470265cd3"
+        }
+      },
+      "b": {
+        "Int": 0,
+        "Lean.Omega": 0,
+        "correctness_export": {
+          "bytes": 3586568,
+          "path": "evidence/exports/permanent/l5-correctness-after.ndjson",
+          "sha256": "564c2f1233c428adbcfd443c803472e05ba72c78bcd5969ced1b637e0701448a"
+        },
+        "declaration_records": 1059,
+        "source": {
+          "bytes": 10886,
+          "candidate": "permanent-l5-bitmask-suffix-pruning-omega-free",
+          "path": "evidence/sources/permanent/l5-b/Submission.lean",
+          "sha256": "b52a06e90083d2ea1dc63aec57398248e417bc5f4eaa3cd44efca837fff0c4dc"
+        }
+      },
+      "bytes_removed": 2344139,
+      "graph": {
+        "after": 1258,
+        "before": 1915,
+        "dominated_protected_overlap": 0,
+        "gateway": "Nat.testBit_two_pow",
+        "introduced_names": 18,
+        "protected_nodes": 650,
+        "removed_names": 675,
+        "shared_names": 1240,
+        "strict_dominated_nodes": 720
+      },
+      "implementation_export": {
+        "bytes": 1151654,
+        "identity_evidence": "Historical records report the same export bytes and digest in both arms.",
+        "path": "evidence/exports/permanent/l5-implementation.ndjson",
+        "published_copy_count": 1,
+        "sha256": "fa81a2720053fdfe4a343b7453c4c51b54cf870be6ecf964283a075f0d721cb5"
+      }
+    },
+    "l6": {
+      "a": {
+        "Int": 240,
+        "Lean.Omega": 131,
+        "correctness_export": {
+          "bytes": 5994409,
+          "path": "evidence/exports/permanent/l6-correctness-before.ndjson",
+          "sha256": "f66c282c498476583a1ec2db7fb9e2c71070bc0a39f4f527003059cb1b19f2e6"
+        },
+        "declaration_records": 1684,
+        "source": {
+          "bytes": 13367,
+          "candidate": "permanent-l6-alternating-guard",
+          "path": "evidence/sources/permanent/l6-a/Submission.lean",
+          "sha256": "6c6f20b88bbe62e48c410b381330d488a06047e6447a5cb76b31a3629db5feee"
+        }
+      },
+      "b": {
+        "Int": 0,
+        "Lean.Omega": 0,
+        "correctness_export": {
+          "bytes": 3646587,
+          "path": "evidence/exports/permanent/l6-correctness-after.ndjson",
+          "sha256": "45c74ed70425c3fd141209760c6254da090d8ae6616caf9e32d016e3803a98f7"
+        },
+        "declaration_records": 1067,
+        "source": {
+          "bytes": 14047,
+          "candidate": "permanent-l6-alternating-guard-omega-free",
+          "path": "evidence/sources/permanent/l6-b/Submission.lean",
+          "sha256": "f03d569f55d41f227963050a9ce4d3a05193847538e3c4f460884179de27846b"
+        }
+      },
+      "bytes_removed": 2347822,
+      "graph": {
+        "after": 1266,
+        "before": 1924,
+        "dominated_protected_overlap": 0,
+        "gateway": "Nat.testBit_two_pow",
+        "introduced_names": 17,
+        "protected_nodes": 650,
+        "removed_names": 675,
+        "shared_names": 1249,
+        "strict_dominated_nodes": 720
+      },
+      "implementation_export": {
+        "bytes": 1152061,
+        "identity_evidence": "Historical records report the same export bytes and digest in both arms.",
+        "path": "evidence/exports/permanent/l6-implementation.ndjson",
+        "published_copy_count": 1,
+        "sha256": "dae7825c76a6ca2b9714be2ab8390421f14d9d15f63170a85df44790201bebbc"
+      }
+    }
+  },
+  "correctness_root": "Submission.impl_correct",
+  "historical_verification": {
+    "controls": {
+      "l5": {
+        "a_a_scope": "Multi-root export A/A identity; the named correctness root is a separate artifact",
+        "finite_answers": [
+          6,
+          9,
+          8
+        ],
+        "unproved_helper": "Compiles but rejected by the axiom audit",
+        "wrong_helper": "Rejected during compilation"
+      },
+      "l6": {
+        "a_a_algorithm_sha256_identical": true,
+        "a_a_certificate_sha256_identical": true,
+        "prior_attempt": "Op1 shorter helper failed to elaborate. Op2 used the exact accepted helper.",
+        "unproved_helper": {
+          "axiom_audit": "rejected",
+          "certificate_bytes": 3391196,
+          "compile_exit": 0,
+          "excess_axiom": "PermanentBitmaskPruning.testBit_two_pow'"
+        },
+        "wrong_helper": {
+          "exit": 1,
+          "status": "rejected"
+        }
+      }
+    },
+    "correctness_axioms_reported": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fresh_checker": {
+      "command": "leanchecker --fresh Submission",
+      "l5": "A and B passed, as recorded in the L5 report",
+      "l6": [
+        {
+          "arm": "A",
+          "exit": 0,
+          "status": "pass",
+          "stderr_bytes": 0,
+          "stdout_bytes": 0
+        },
+        {
+          "arm": "B",
+          "exit": 0,
+          "status": "pass",
+          "stderr_bytes": 0,
+          "stdout_bytes": 0
+        }
+      ],
+      "l6_status_copy": {
+        "bytes": 26,
+        "path": "evidence/verification/permanent-l6-fresh-check.tsv",
+        "sha256": "b3d26f2aa02f61574eabcb9995707a4b8125f4d7eca4cb3ca456d6b458ca2c63"
+      }
+    },
+    "implementation_axioms_reported": [
+      "propext"
+    ],
+    "l6_statement_and_axiom_copy": {
+      "bytes": 227,
+      "path": "evidence/verification/permanent-l6-statement-and-axioms.txt",
+      "sha256": "60886d64a22be98089964bb4ba10db680ffa733e8ce677abb1618c8b58169668"
+    },
+    "statement": "∀ n : Nat, Submission.impl n = permanentSpecN n"
+  },
+  "implementation_root": "Submission.impl",
+  "specification": {
+    "configuration": {
+      "bytes": 1182,
+      "path": "evidence/sources/specifications/permanent/config.json",
+      "sha256": "b4e2a11fce85790956c2e34076636a1491a1b03bdef65527021f93eb27c3951f"
+    },
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "snapshot": "940f0a2ead23ef70ab1387edabb347e629111edd",
+    "source": {
+      "bytes": 3671,
+      "path": "evidence/sources/specifications/permanent/Spec.lean",
+      "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403"
+    }
+  },
+  "toolchain": {
+    "compiled_spec_sha256": "12974de33e7283291ae78382aa3b588d48040f88923fb730ccbdd71bc5dac235",
+    "lean4export_sha256": "805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5",
+    "lean4export_source_commit": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+    "lean4export_version": "3.1.0",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "lean_executable_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "lean_version": "4.33.1",
+    "leanchecker_sha256": "84bc3e7cd6efa5bfecd1e7c37571fed9428fb2b3e16da0ddf62f2163573486d0"
+  }
+}

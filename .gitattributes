@@ -1,0 +1,3 @@
+# Preserve the exact bytes of retained artefacts across Git checkouts.
+evidence/** -text
+licenses/** -text

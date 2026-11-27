@@ -1,0 +1,3 @@
+Submission.impl_correct (n : Nat) : Submission.impl n = sha256Spec n
+'Submission.impl' depends on axioms: [propext]
+'Submission.impl_correct' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,480 @@
+{
+  "metric_scope": "Whole-file Lean compilation with --profile and a warm pinned Spec.olean. Additional trace runs are separate.",
+  "ordinary_median_inputs": {
+    "primecount-l3-offset-mask-construction": [
+      "aa1",
+      "aa2",
+      "a-ordinary",
+      "a-reverse"
+    ],
+    "primecount-l3-offset-mask-explicit-subset": [
+      "b-forward",
+      "b-reverse"
+    ]
+  },
+  "ordinary_medians": [
+    {
+      "A_median": 3182012894.0,
+      "B_median": 1773757982.0,
+      "B_minus_A": -1408254912.0,
+      "B_over_A": 0.5574326821065358,
+      "measurement": "wall_ns"
+    },
+    {
+      "A_median": 5287418500.0,
+      "B_median": 3472236499.5,
+      "B_minus_A": -1815182000.5,
+      "B_over_A": 0.6566978761942146,
+      "measurement": "child_user_system_cpu_ns"
+    },
+    {
+      "A_median": 2215000000.0,
+      "B_median": 759500000.0,
+      "B_minus_A": -1455500000.0,
+      "B_over_A": 0.3428893905191874,
+      "measurement": "tactic execution"
+    },
+    {
+      "A_median": 513500000.0,
+      "B_median": 502500000.0,
+      "B_minus_A": -11000000.0,
+      "B_over_A": 0.9785783836416748,
+      "measurement": "typeclass inference"
+    },
+    {
+      "A_median": 559500000.0,
+      "B_median": 542500000.0,
+      "B_minus_A": -17000000.0,
+      "B_over_A": 0.9696157283288651,
+      "measurement": "type checking"
+    },
+    {
+      "A_median": 531000000.0,
+      "B_median": 524500000.0,
+      "B_minus_A": -6500000.0,
+      "B_over_A": 0.987758945386064,
+      "measurement": "import"
+    }
+  ],
+  "proof_evidence": {
+    "compile": "All eight strict Lean invocations exit 0.",
+    "fresh_checker": "Unreported in this timing receipt.",
+    "source_contract": "The diff is confined to the proof of Submission.step_subset.",
+    "transitive_axiom_readback": "Unreported in this timing receipt."
+  },
+  "records": [
+    {
+      "arm": "A",
+      "child_user_system_cpu_ns": 5370668000,
+      "compiled_output": {
+        "bytes": 2247272,
+        "sha256": "18a1fcb4ca04bcb39cfbd087c57a914642c179664eb4f4846689b4d70657a572"
+      },
+      "exit_code": 0,
+      "group": "aacontrol",
+      "lean_log_sha256": "2c24b02348e64a0fd8c802c7d197ba969b19a353c1c4786dc7510eaadc0381b8",
+      "profile_mode": "ordinary",
+      "profile_ns": {
+        ".olean serialization": 93200000,
+        "attribute application": 501000,
+        "compilation (IR)": 832000,
+        "compilation (LCNF base)": 11500000,
+        "compilation (LCNF impure)": 3870000,
+        "compilation (LCNF mono)": 5840000,
+        "congr simp thm": 4100000,
+        "elaboration": 107000000,
+        "fix level params": 1580000,
+        "import": 1540000000,
+        "initialization": 19100000,
+        "instantiate metavars": 6340000,
+        "interpretation": 673000000,
+        "let-to-have transformation": 863000,
+        "linting": 61200000,
+        "module linting": 1130,
+        "norm_num": 3770000,
+        "overlappingInstancesLinter": 8110000,
+        "parsing": 27300000,
+        "process pre-definitions": 27000000,
+        "ring": 10800000,
+        "share common exprs": 12500000,
+        "simp": 157000000,
+        "tactic execution": 2220000000,
+        "tacticAnalysis": 65100000,
+        "type checking": 542000000,
+        "typeclass inference": 511000000
+      },
+      "run": "aa1",
+      "source_sha256": "0aa0cbb571d50d141cf4ac1895e96a4ff2bcd0b42bc73fe469dd97fb6a50eaf6",
+      "source_version": "primecount-l3-offset-mask-construction",
+      "wall_ns": 4140340994
+    },
+    {
+      "arm": "A",
+      "child_user_system_cpu_ns": 5430715999,
+      "compiled_output": {
+        "bytes": 2247272,
+        "sha256": "18a1fcb4ca04bcb39cfbd087c57a914642c179664eb4f4846689b4d70657a572"
+      },
+      "exit_code": 0,
+      "group": "aacontrol",
+      "lean_log_sha256": "9da529ce0cadef3f5bf256363731ab6eac0ef8a409c1a656da28e3a242be1374",
+      "profile_mode": "ordinary",
+      "profile_ns": {
+        ".olean serialization": 87600000,
+        "attribute application": 552000,
+        "compilation (IR)": 862000,
+        "compilation (LCNF base)": 12500000,
+        "compilation (LCNF impure)": 4240000,
+        "compilation (LCNF mono)": 6310000,
+        "congr simp thm": 4340000,
+        "elaboration": 108000000,
+        "fix level params": 1640000,
+        "import": 541000000,
+        "initialization": 19500000,
+        "instantiate metavars": 7230000,
+        "interpretation": 716000000,
+        "let-to-have transformation": 878000,
+        "linting": 67900000,
+        "module linting": 1270,
+        "norm_num": 4700000,
+        "overlappingInstancesLinter": 9670000,
+        "parsing": 28300000,
+        "process pre-definitions": 30000000,
+        "ring": 11300000,
+        "share common exprs": 13500000,
+        "simp": 160000000,
+        "tactic execution": 2340000000,
+        "tacticAnalysis": 70500000,
+        "type checking": 573000000,
+        "typeclass inference": 524000000
+      },
+      "run": "aa2",
+      "source_sha256": "0aa0cbb571d50d141cf4ac1895e96a4ff2bcd0b42bc73fe469dd97fb6a50eaf6",
+      "source_version": "primecount-l3-offset-mask-construction",
+      "wall_ns": 3259336731
+    },
+    {
+      "arm": "A",
+      "child_user_system_cpu_ns": 5141842000,
+      "compiled_output": {
+        "bytes": 2247272,
+        "sha256": "18a1fcb4ca04bcb39cfbd087c57a914642c179664eb4f4846689b4d70657a572"
+      },
+      "exit_code": 0,
+      "group": "abforward",
+      "lean_log_sha256": "ac0c5a04ce43e1d2708066ea86f0e22399bf710274c9df73a9002339d0f5fd00",
+      "profile_mode": "ordinary",
+      "profile_ns": {
+        ".olean serialization": 87300000,
+        "attribute application": 509000,
+        "compilation (IR)": 787000,
+        "compilation (LCNF base)": 11400000,
+        "compilation (LCNF impure)": 3740000,
+        "compilation (LCNF mono)": 5920000,
+        "congr simp thm": 4090000,
+        "elaboration": 105000000,
+        "fix level params": 1570000,
+        "import": 518000000,
+        "initialization": 18900000,
+        "instantiate metavars": 6640000,
+        "interpretation": 672000000,
+        "let-to-have transformation": 898000,
+        "linting": 62900000,
+        "module linting": 1150,
+        "norm_num": 4090000,
+        "overlappingInstancesLinter": 8400000,
+        "parsing": 27700000,
+        "process pre-definitions": 26800000,
+        "ring": 10200000,
+        "share common exprs": 15300000,
+        "simp": 154000000,
+        "tactic execution": 2190000000,
+        "tacticAnalysis": 67900000,
+        "type checking": 554000000,
+        "typeclass inference": 506000000
+      },
+      "run": "a-ordinary",
+      "source_sha256": "0aa0cbb571d50d141cf4ac1895e96a4ff2bcd0b42bc73fe469dd97fb6a50eaf6",
+      "source_version": "primecount-l3-offset-mask-construction",
+      "wall_ns": 3080618216
+    },
+    {
+      "arm": "B",
+      "child_user_system_cpu_ns": 3460007000,
+      "compiled_output": {
+        "bytes": 2210776,
+        "sha256": "84029a54f5958212e2a41935a4e702352ed551547299c292790b158c43e3e584"
+      },
+      "exit_code": 0,
+      "group": "abforward",
+      "lean_log_sha256": "9a090c9bec708279276f197cb827ced2fdc84b53f42ce0f70a1eea24ba1da760",
+      "profile_mode": "ordinary",
+      "profile_ns": {
+        ".olean serialization": 88100000,
+        "attribute application": 492000,
+        "compilation (IR)": 795000,
+        "compilation (LCNF base)": 11600000,
+        "compilation (LCNF impure)": 3810000,
+        "compilation (LCNF mono)": 5930000,
+        "congr simp thm": 4140000,
+        "elaboration": 102000000,
+        "fix level params": 1550000,
+        "import": 519000000,
+        "initialization": 18900000,
+        "instantiate metavars": 5950000,
+        "interpretation": 436000000,
+        "let-to-have transformation": 939000,
+        "linting": 65400000,
+        "module linting": 882,
+        "norm_num": 4140000,
+        "overlappingInstancesLinter": 9510000,
+        "parsing": 27000000,
+        "process pre-definitions": 27000000,
+        "ring": 9850000,
+        "share common exprs": 12500000,
+        "simp": 155000000,
+        "tactic execution": 757000000,
+        "tacticAnalysis": 68200000,
+        "type checking": 543000000,
+        "typeclass inference": 499000000
+      },
+      "run": "b-forward",
+      "source_sha256": "2282d1b7ab6f7bb0c9c55dec61e64bdd3ee8150d24fda53353043330f9b2aea9",
+      "source_version": "primecount-l3-offset-mask-explicit-subset",
+      "wall_ns": 1763484339
+    },
+    {
+      "arm": "B",
+      "child_user_system_cpu_ns": 3484465999,
+      "compiled_output": {
+        "bytes": 2210776,
+        "sha256": "84029a54f5958212e2a41935a4e702352ed551547299c292790b158c43e3e584"
+      },
+      "exit_code": 0,
+      "group": "bareverse",
+      "lean_log_sha256": "c2634c80d3bdd4bbfa4f0cb2a4b7acccd9e4b3a590fb657026075dd1789f8159",
+      "profile_mode": "ordinary",
+      "profile_ns": {
+        ".olean serialization": 87900000,
+        "attribute application": 527000,
+        "compilation (IR)": 787000,
+        "compilation (LCNF base)": 12000000,
+        "compilation (LCNF impure)": 3830000,
+        "compilation (LCNF mono)": 6030000,
+        "congr simp thm": 4030000,
+        "elaboration": 105000000,
+        "fix level params": 1520000,
+        "import": 530000000,
+        "initialization": 19200000,
+        "instantiate metavars": 5950000,
+        "interpretation": 440000000,
+        "let-to-have transformation": 812000,
+        "linting": 63100000,
+        "module linting": 1270,
+        "norm_num": 3950000,
+        "overlappingInstancesLinter": 7770000,
+        "parsing": 27900000,
+        "process pre-definitions": 26800000,
+        "ring": 9670000,
+        "share common exprs": 11700000,
+        "simp": 155000000,
+        "tactic execution": 762000000,
+        "tacticAnalysis": 67100000,
+        "type checking": 542000000,
+        "typeclass inference": 506000000
+      },
+      "run": "b-reverse",
+      "source_sha256": "2282d1b7ab6f7bb0c9c55dec61e64bdd3ee8150d24fda53353043330f9b2aea9",
+      "source_version": "primecount-l3-offset-mask-explicit-subset",
+      "wall_ns": 1784031625
+    },
+    {
+      "arm": "A",
+      "child_user_system_cpu_ns": 5204169000,
+      "compiled_output": {
+        "bytes": 2247272,
+        "sha256": "18a1fcb4ca04bcb39cfbd087c57a914642c179664eb4f4846689b4d70657a572"
+      },
+      "exit_code": 0,
+      "group": "bareverse",
+      "lean_log_sha256": "b85039f7ac1976195f490f5306a25eef56b294cc6d03bd66f6c88f7fa3d406d9",
+      "profile_mode": "ordinary",
+      "profile_ns": {
+        ".olean serialization": 89500000,
+        "attribute application": 504000,
+        "compilation (IR)": 793000,
+        "compilation (LCNF base)": 12100000,
+        "compilation (LCNF impure)": 3910000,
+        "compilation (LCNF mono)": 6260000,
+        "congr simp thm": 4120000,
+        "elaboration": 105000000,
+        "fix level params": 1670000,
+        "import": 521000000,
+        "initialization": 19000000,
+        "instantiate metavars": 6480000,
+        "interpretation": 678000000,
+        "let-to-have transformation": 853000,
+        "linting": 62500000,
+        "module linting": 992,
+        "norm_num": 3900000,
+        "overlappingInstancesLinter": 7780000,
+        "parsing": 27600000,
+        "process pre-definitions": 27000000,
+        "ring": 10600000,
+        "share common exprs": 12700000,
+        "simp": 159000000,
+        "tactic execution": 2210000000,
+        "tacticAnalysis": 67800000,
+        "type checking": 565000000,
+        "typeclass inference": 516000000
+      },
+      "run": "a-reverse",
+      "source_sha256": "0aa0cbb571d50d141cf4ac1895e96a4ff2bcd0b42bc73fe469dd97fb6a50eaf6",
+      "source_version": "primecount-l3-offset-mask-construction",
+      "wall_ns": 3104689057
+    },
+    {
+      "arm": "A",
+      "child_user_system_cpu_ns": 6269828999,
+      "compiled_output": {
+        "bytes": 2247272,
+        "sha256": "ec43f25634722777f57141432f6c1b4c4e1517fa6e8d9ecdcad21741cfd31a7b"
+      },
+      "exit_code": 0,
+      "group": "separate-trace",
+      "lean_log_sha256": "8d49969e0ef0ab1db2ec8d283e43ffd5711236251508b9ae29fdb3f4c6c77eb3",
+      "profile_mode": "trace-separate",
+      "profile_ns": {
+        ".olean serialization": 88300000,
+        "attribute application": 501000,
+        "compilation (IR)": 807000,
+        "compilation (LCNF base)": 12000000,
+        "compilation (LCNF impure)": 4140000,
+        "compilation (LCNF mono)": 6350000,
+        "congr simp thm": 4460000,
+        "elaboration": 128000000,
+        "fix level params": 1730000,
+        "import": 525000000,
+        "initialization": 19000000,
+        "instantiate metavars": 6890000,
+        "interpretation": 833000000,
+        "let-to-have transformation": 1200000,
+        "linting": 71500000,
+        "module linting": 1940,
+        "norm_num": 4630000,
+        "overlappingInstancesLinter": 11400000,
+        "parsing": 26200000,
+        "process pre-definitions": 27200000,
+        "ring": 11300000,
+        "share common exprs": 12700000,
+        "simp": 193000000,
+        "tactic execution": 2620000000,
+        "tacticAnalysis": 73400000,
+        "type checking": 593000000,
+        "typeclass inference": 682000000
+      },
+      "run": "a-trace",
+      "source_sha256": "0aa0cbb571d50d141cf4ac1895e96a4ff2bcd0b42bc73fe469dd97fb6a50eaf6",
+      "source_version": "primecount-l3-offset-mask-construction",
+      "wall_ns": 3520711451
+    },
+    {
+      "arm": "B",
+      "child_user_system_cpu_ns": 4240364000,
+      "compiled_output": {
+        "bytes": 2210776,
+        "sha256": "3c03107ce9cd0864e1a690e307bd1271f20950d508864d0ffe63cbea2f00d20e"
+      },
+      "exit_code": 0,
+      "group": "separate-trace",
+      "lean_log_sha256": "c9e536a46a0a66a11f8d5a1e8ac0569304681206dfcdea609198c08837f220c0",
+      "profile_mode": "trace-separate",
+      "profile_ns": {
+        ".olean serialization": 88600000,
+        "attribute application": 512000,
+        "compilation (IR)": 862000,
+        "compilation (LCNF base)": 12700000,
+        "compilation (LCNF impure)": 6050000,
+        "compilation (LCNF mono)": 6930000,
+        "congr simp thm": 4250000,
+        "elaboration": 131000000,
+        "fix level params": 1660000,
+        "import": 517000000,
+        "initialization": 19400000,
+        "instantiate metavars": 6510000,
+        "interpretation": 492000000,
+        "let-to-have transformation": 1320000,
+        "linting": 81100000,
+        "module linting": 1750,
+        "norm_num": 4360000,
+        "overlappingInstancesLinter": 10900000,
+        "parsing": 27400000,
+        "process pre-definitions": 27800000,
+        "ring": 11300000,
+        "share common exprs": 12300000,
+        "simp": 197000000,
+        "tactic execution": 940000000,
+        "tacticAnalysis": 71300000,
+        "type checking": 568000000,
+        "typeclass inference": 675000000
+      },
+      "run": "b-trace",
+      "source_sha256": "2282d1b7ab6f7bb0c9c55dec61e64bdd3ee8150d24fda53353043330f9b2aea9",
+      "source_version": "primecount-l3-offset-mask-explicit-subset",
+      "wall_ns": 1909654178
+    }
+  ],
+  "run_id": "primecount-step_subset-repeat-v1/execute-v7",
+  "sources": {
+    "A": {
+      "bytes": 41458,
+      "candidate": "primecount-l3-offset-mask-construction",
+      "path": "evidence/sources/primecount/a/Submission.lean",
+      "sha256": "0aa0cbb571d50d141cf4ac1895e96a4ff2bcd0b42bc73fe469dd97fb6a50eaf6"
+    },
+    "B": {
+      "bytes": 42359,
+      "candidate": "primecount-l3-offset-mask-explicit-subset",
+      "path": "evidence/sources/primecount/b/Submission.lean",
+      "sha256": "2282d1b7ab6f7bb0c9c55dec61e64bdd3ee8150d24fda53353043330f9b2aea9"
+    }
+  },
+  "specification": {
+    "configuration": {
+      "bytes": 1190,
+      "path": "evidence/sources/specifications/primecount/config.json",
+      "sha256": "e2c1b134041b0a3079ab1d84fd70913c6c67caafc284178d8bfed89aca007bae"
+    },
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "snapshot": "940f0a2ead23ef70ab1387edabb347e629111edd",
+    "source": {
+      "bytes": 173,
+      "path": "evidence/sources/specifications/primecount/Spec.lean",
+      "sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02"
+    }
+  },
+  "specification_scope": "The included source is the locked evaluator reference. The timing receipt hashes Spec.olean.",
+  "toolchain": {
+    "compiler_flags": [
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "--profile",
+      "-o",
+      "Submission.olean",
+      "Submission.lean"
+    ],
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "mathlib_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "recorded_compiled_spec_sha256": "eb32bc72fe45d22128a652d674fc3b66b2e13d73b21f597ecf98477e0729c0a2",
+    "trace_only_extra_flags": [
+      "-Dtrace.profiler=true",
+      "-Dtrace.profiler.threshold=25"
+    ]
+  }
+}

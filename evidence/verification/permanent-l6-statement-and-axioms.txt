@@ -1,0 +1,3 @@
+Submission.impl_correct : ∀ (n : Nat), Submission.impl n = permanentSpecN n
+'Submission.impl_correct' depends on axioms: [propext, Quot.sound]
+'PermanentBitmaskPruning.testBit_maskOf' depends on axioms: [propext, Quot.sound]
