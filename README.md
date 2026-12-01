@@ -12,11 +12,13 @@ The Lean Kernel Workbench studies what a computation has to preserve, which work
 
 [Rule 110 proofs and diagrams](theorems/rule110/README.md) · [Arithmetic results](theorems/arithmetic/README.md) · [Theorem catalogue](THEOREMS.md)
 
+**Try a proof strategy.** Follow prime-multiple cancellation from a worked Mertens sum to its general statement, or use the Rule 110 pulse to learn how local displacement determines a period. Six worked strategies include exercises on new problems. [Mertens walkthrough](theorems/number-theory/PRIME-WINDOW.md) · [Rule 110 across widths](theorems/rule110/RING-WIDTHS.md) · [Strategy guide](methodology/STRATEGIES.md)
+
 ## Start here
 
 | Reader | Route |
 | --- | --- |
-| Mathematics | [Theorems](THEOREMS.md) and the [Lean crosswalk](verification/CLAIM-CROSSWALK.md) |
+| Mathematics | [Find a theorem by question](THEOREMS.md#find-a-theorem-by-question) and the [Lean crosswalk](verification/CLAIM-CROSSWALK.md) |
 | Verified transformations | [Eight case studies](THEOREMS.md#case-studies) and the [mathematical method](METHODOLOGY.md) |
 | Performance and trade-offs | [Results](RESULTS.md), exact cohorts and [limitations](LIMITATIONS.md) |
 | Lean engineering and contribution | [Methodology](METHODOLOGY.md) and [upstream contributions](CONTRIBUTIONS.md) |

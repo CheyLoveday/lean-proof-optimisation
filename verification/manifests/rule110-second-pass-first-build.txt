@@ -1,0 +1,44 @@
+✖ [2/4] Building DisplacementPeriod (2.8s)
+trace: .> LEAN_PATH=/inputs/proofs/candidate/.lake/build/lib/lean /opt/lean/bin/lean /inputs/proofs/candidate/DisplacementPeriod.lean -o /inputs/proofs/candidate/.lake/build/lib/lean/DisplacementPeriod.olean -i /inputs/proofs/candidate/.lake/build/lib/lean/DisplacementPeriod.ilean -c /inputs/proofs/candidate/.lake/build/ir/DisplacementPeriod.c --setup /inputs/proofs/candidate/.lake/build/ir/DisplacementPeriod.setup.json --json
+error: DisplacementPeriod.lean:15:14: unsolved goals
+case succ
+α : Sort u_1
+step : α → α
+a : Nat
+x : α
+b : Nat
+ih : iterate step (a + b) x = iterate step b (iterate step a x)
+⊢ step (iterate step (a.add b) x) = step (iterate step b (iterate step a x))
+warning: DisplacementPeriod.lean:15:28: This simp argument is unused:
+  Nat.add_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [iterate, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DisplacementPeriod.lean:15:51: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_succ, iterate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: DisplacementPeriod.lean:83:10: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≤ -1
+  e ≥ 1
+  c ≥ 0
+  c - e ≥ 1
+  b ≥ 1
+  a ≥ 1
+  a ≥ 1
+where
+ a := ↑k
+ b := ↑d
+ c := ↑k * ↑d
+ e := ↑k * ↑q
+ f := ↑t / ↑k
+✔ [3/4] Built Spec (214ms)
+⊘ [4/4] Canceled Rule110SmallRings
+Some required targets logged failures:
+- DisplacementPeriod

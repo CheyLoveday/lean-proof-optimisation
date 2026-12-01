@@ -8,7 +8,15 @@ snapshot's measurements and exact sources and puts mathematical results first.
 The [selection matrix](SELECTION.md) identifies the claims promoted for review,
 their exact domains and the material held below the headline.
 
-## Reviewable deliverables
+## Second-pass outcomes
+
+The 1,536-row theorem registry now includes seven newly checked Lean declarations, the ordinary all-width Rule 110 classification and the recovered Legendre recurrence. The theorem guide starts from mathematical questions. Six worked strategies connect existing proofs to new examples with separately accessible solutions. Both independent proof reviews passed. The prime window extends Mertens cancellation to every prime. The travelling-defect proof gives preperiod two and least period $6m$ at every width $4m\ge12$, with exact exceptions at widths 4 and 8.
+
+The second-pass verification record gives the Lean coverage, reader-test observations and remaining all-width formalisation. The eight-family review records specific promotions and known limits, including an ordinary Legendre survivor-count argument backed by an exact private historical source. Public-release authorisation and the final rights decision remain open. [Theorem guide](THEOREMS.md#find-a-theorem-by-question) · [Strategies](methodology/STRATEGIES.md) · [Selection audit](SELECTION.md#second-pass-theorem-selection) · [Verification](verification/SECOND-PASS.md)
+
+All seven selected second-pass Lean roots passed odProof on Modal. Those roots cover Mertens cancellation, generic displacement, the frozen Rule 110 iteration bridge and the two exceptional widths. Lean verification of the uniform local calculation and its instantiation at widths $4m\ge12$ remains open. [Observed runs and proof scope](verification/SECOND-PASS.md)
+
+## First-pass deliverables
 
 | Requirement | Evidence and boundary |
 | --- | --- |
@@ -36,7 +44,7 @@ The source-only discovery indexes and retained raw provenance are useful
 for further review. They do not supply a public executable replay when an
 input is missing. [Limits](LIMITATIONS.md)
 
-## Candidate checks
+## First-pass candidate checks
 
 The publication checks reconciled 238 checksums, 312 distinct frozen source
 and archive identities, and the registry's source and receipt paths. The

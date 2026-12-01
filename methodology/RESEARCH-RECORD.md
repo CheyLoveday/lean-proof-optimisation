@@ -28,3 +28,14 @@ The installed ODSkills package was `0.1.0-experimental.hc3681b0472f8`. The sourc
 | `derive-structural-invariants`, source and quotient contracts, and `lamport-plus`, proof and evidence guides | Trace the local Rule 110 identities through reachable-image and arbitrary-iteration bridges, with separate recoverability and arithmetic preconditions. | [Flagship mathematics](../theorems/rule110/README.md), [arithmetic](../theorems/arithmetic/README.md) and [method](../METHODOLOGY.md). |
 | `scope-upstream-contribution`, `qualify-upstream-contribution`, `manage-upstream-contribution`, `skill-tester` | Compare the merged Milne declaration with its follow-up, check scope, drift and provider evidence, and use the current contribution packages as the change base. | [Contribution assessment and fixtures](contribution-framework/README.md). |
 | `link-management` | Check reader links, anchors and line ranges after restructuring. Keep public URL checks and visual rendering separate. | [Readiness](../READINESS.md). |
+
+
+## Second-pass mathematical discovery and transfer
+
+| Applied ODSkill | Input and resulting decision |
+| --- | --- |
+| `plan-development-work` | The frozen registry and case pages suggested two proof attempts with distinct dependencies. The Mertens walkthrough informed the format that the six strategies share. [Theorem guide](../THEOREMS.md) · [Strategies](STRATEGIES.md) |
+| `derive-structural-invariants` and `lamport-plus` | Mertens pairing became a bijection between two divisibility classes. The Rule 110 orbit proof uses phase counts and a unique spatial marker. Each ordinary argument gives the decisive lemma before its local checks. [Mertens proof](../theorems/number-theory/PRIME-WINDOW.md) · [Ring-width proof](../theorems/rule110/RING-WIDTHS.md) |
+| `attack-mathematical-claim` and `audit-computational-evidence` | Testing the sharp hypotheses found the two small-ring exceptions, the composite Möbius failure and the strict endpoint failure. The finite replay records its own coverage and adverse controls. [Controls](../verification/SECOND-PASS.md#mathematical-review) |
+| `write-lean-proofs` and `audit-lean-correspondence` | The Mertens reindexing elaborated against the historical specification. The Rule 110 retry repaired two proof-script goals, and a source reviewer checked the exact frozen transition and the generic return hypotheses. The uniform modular instantiation remains open. [Proof review](../verification/SECOND-PASS-PROOF-REVIEW.md) · [Lean replay](../verification/SECOND-PASS.md#lean-replay) |
+| `select-code-tests` and `review-code-change` | Focused checks targeted regenerated finite controls, link fragments, pinned hashes and local GFM rendering. A separate reader solved the cyclic XOR and certificate exercises with answers withheld. Three wording changes addressed their findings. [Reader review](../verification/SECOND-PASS.md#fresh-reader-test) |

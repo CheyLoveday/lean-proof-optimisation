@@ -2,6 +2,8 @@
 
 [Mertens](../../case-studies/mertens/README.md) removes indices by pairing odd arguments with their doubles and proving the remaining even terms vanish. [Prime counting](../../case-studies/primecount/README.md) re-encodes finite sets using geometric masks and a proved wheel classification. [Fibonacci](../../case-studies/fibonacci/README.md) changes the recursion to transport an adjacent pair through doubling.
 
+The odd-half cancellation extends to a window defined by any prime, with a standalone pairing lemma for general weights. [Proof and a numerical example](PRIME-WINDOW.md)
+
 ## Two squares from Cassini
 
 Let $k\in\mathbb{N}$, $a=F(k)$ and $b=F(k+1)$. The standard formulas give $F(2k+1)=a^2+b^2$ and $F(2k)=a(2b-a)$. With Cassini written as

@@ -2,7 +2,7 @@
 
 Generated reading copy. Edit the [theorem registry](../evidence/theorem-registry.jsonl).
 
-Registry SHA-256 `61a0384987742969c3bcf23bf7f9966d3ba1fd8dfa951fad69e4dffa899f9459`.
+Registry SHA-256 `cfc65febede89d15d64ae45d25604a908fa1e8f20b23703dd580c722ea027620`.
 Generate with `python3 verification/registry_crosswalk.py` from the repository root.
 
 The [theorem overview](../THEOREMS.md) explains domains and bridges. Each
@@ -132,6 +132,8 @@ The 1,290 discovery-only snapshots remain in the machine registry.
 | `mertens.two-adic-implementation` | `Submission.impl_correct` | FORMALISED | [Inspect](../evidence/theorem-sources/families/mertens/per-value-2adic/Submission.lean#L92) |
 | `mertens.two-adic-term` | `Submission.muTerm_eq` | FORMALISED | [Inspect](../evidence/theorem-sources/families/mertens/per-value-2adic/Submission.lean#L64) |
 | `mertens.two-adic-vanishing` | `Submission.moebius_four_mul` | FORMALISED | [Inspect](../evidence/theorem-sources/families/mertens/per-value-2adic/Submission.lean#L40) |
+| `mertens.additive-weight-window` | `MertensPrimeWindow.additive_weight_window` | FORMALISED | [Inspect](../theorems/number-theory/second-pass/MertensPrimeWindow.lean#L30) |
+| `mertens.prime-window` | `MertensPrimeWindow.mertensSpec_eq_prime_window` | FORMALISED | [Inspect](../theorems/number-theory/second-pass/MertensPrimeWindow.lean#L86) |
 
 ## Partition
 
@@ -210,6 +212,7 @@ The 1,290 discovery-only snapshots remain in the machine registry.
 | `primecount.wheel-implementation` | `Submission.impl_correct` | FORMALISED | [Inspect](../evidence/theorem-sources/families/primecount/wheel30/Submission.lean#L804) |
 | `primecount.wheel-residues` | `Submission.residues_aux` | FORMALISED | [Inspect](../evidence/theorem-sources/families/primecount/wheel30/Submission.lean#L472) |
 | `primecount.wheel-strikes` | `Submission.strikeAll_spec` | FORMALISED | [Inspect](../evidence/theorem-sources/families/primecount/wheel30/Submission.lean#L530) |
+| `primecount.legendre-survivor-recurrence` | Ordinary argument or finite certificate | PROVED | [Inspect](../SELECTION.md) |
 
 ## Rule 110
 
@@ -280,6 +283,12 @@ The 1,290 discovery-only snapshots remain in the machine registry.
 | `rule110.single-defect-minimum-three` | Ordinary argument or finite certificate | PROVED | [Inspect](../theorems/rule110/README.md) |
 | `rule110.three-step-extinction-context` | Ordinary argument or finite certificate | FINITE_CERTIFICATE | [Inspect](../evidence/theorem-sources/rule110/finite_controls.py) |
 | `rule110.width-eight-image-strict` | Ordinary argument or finite certificate | FINITE_CERTIFICATE | [Inspect](../evidence/theorem-sources/rule110/finite_controls.py) |
+| `rule110.displacement-iterate` | `Workbench.ReturnTime.iterate_of_displacement` | FORMALISED | [Inspect](../theorems/rule110/second-pass/DisplacementPeriod.lean#L43) |
+| `rule110.displacement-least-period` | `Workbench.ReturnTime.leastReturn_of_displacement` | FORMALISED | [Inspect](../theorems/rule110/second-pass/DisplacementPeriod.lean#L58) |
+| `rule110.ring-width-spec-iteration` | `Workbench.Rule110SmallRings.iterate_stepRow_eq_iterRow` | FORMALISED | [Inspect](../theorems/rule110/second-pass/Rule110SmallRings.lean#L19) |
+| `rule110.ring-width4-exact-cycle` | `Workbench.Rule110SmallRings.width4_exact_cycle` | FORMALISED | [Inspect](../theorems/rule110/second-pass/Rule110SmallRings.lean#L43) |
+| `rule110.ring-width8-exact-cycle` | `Workbench.Rule110SmallRings.width8_exact_cycle` | FORMALISED | [Inspect](../theorems/rule110/second-pass/Rule110SmallRings.lean#L63) |
+| `rule110.ring-width-pulse-exact-cycle` | Ordinary argument or finite certificate | PROVED | [Inspect](../theorems/rule110/RING-WIDTHS.md) |
 
 ## SHA-256
 

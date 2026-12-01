@@ -1,0 +1,49 @@
+{
+  "verified_on_utc": "2026-12-01T23:34:08.173847+00:00",
+  "approved_ceiling_usd": "15",
+  "scope": "Modal Sandbox compute by exact run tag. Storage and transfer excluded. Pending rows retain their budget reservation.",
+  "metered_runs": [
+    {
+      "run_id": "91ee666cf107557dcf82f221fbbb1943",
+      "terminal": "CONFIRMED",
+      "provider_rows": 1,
+      "reported_compute_usd": "0.03602953"
+    },
+    {
+      "run_id": "1b351195aa6928050b8f532eee5a81c5",
+      "terminal": "CONFIRMED",
+      "provider_rows": 1,
+      "reported_compute_usd": "0.00457423"
+    },
+    {
+      "run_id": "ee3a82bbcbb58eb2666a10db626f7a9a",
+      "terminal": "CONFIRMED",
+      "provider_rows": 1,
+      "reported_compute_usd": "0.01251823"
+    }
+  ],
+  "total_observed_sandbox_compute_usd": "0.05312199",
+  "full_amount_settlement": "PENDING. Storage and transfer were outside the observed sandbox-compute meter.",
+  "first_rule110_build": {
+    "run_id": "1b351195aa6928050b8f532eee5a81c5",
+    "native": {
+      "checker_outcomes": [],
+      "claim_disposition": null,
+      "cleanup": "CONFIRMED",
+      "comparison": "NOT_REQUESTED",
+      "exit_code": 3,
+      "overall": "INCOMPLETE",
+      "reason": "EVIDENCE_INCOMPLETE",
+      "request_sha256": "22dacdc7b56edf10630c3e4407189c7ae212667dd0a7beb4fd41ee16dd6edc33",
+      "result_sha256": "7c91f424afe7e786ee7cf540902ceddc56790aeb7e8992f74605e6c42fb9c407",
+      "verification": "INCOMPLETE"
+    },
+    "vm_cleanup": "CONFIRMED",
+    "original_receipt_sha256": "1b723567cdbdcef4817bb5117d35853699e8896c4f66704ca12ff7a39681b048",
+    "verification_verdict": "INCOMPLETE",
+    "diagnostics": "verification/manifests/rule110-second-pass-first-build.txt",
+    "diagnostics_sha256": "59864b82390726b31a510c91af98179090beca016ab28ad29ef5ec2c7aed0efa",
+    "failed_candidate_archive_sha256": "66b612ab74f9ca09ec028d53fd45835be2cf81706f983da414804e692668c9d8",
+    "repair": "Changed the iteration proof to an explicit congruence step and proved quotient positivity from t>0 and t=k*q."
+  }
+}

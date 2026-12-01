@@ -24,3 +24,10 @@ and `--check-only` for an offline preview. For an authorised launch, use
 of the independently authored reference project leaves exact elaborated-type
 comparison with such a reference `NOT_RUN`. The claim-to-source and
 declaration crosswalk is a separate reader audit. [Observed outcomes](../manifests/README.md)
+
+## Second-pass theorem packages
+
+- [Mertens prime window](mertens-prime-window/README.md) uses two named roots with Lean 4.35.0 and an exact Mathlib lock.
+- [Rule 110 displacement and small rings](rule110-second-pass.json) uses five named roots with Lean 4.35.0 and the frozen specification. Use the source-bundle preparer above with this selection.
+
+[Observed second-pass outcomes](../SECOND-PASS.md)

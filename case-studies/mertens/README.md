@@ -9,6 +9,8 @@ $$
 
 The locked Lean sum includes zero with $\mu(0)=0$. Group its positive terms into odd indices and indices $2j$. If $j$ is even, the factor $4$ forces $\mu(2j)=0$. If $j$ is odd, coprimality with 2 gives $\mu(2j)=-\mu(j)$. Doubling pairs off precisely the odd indices at most $\lfloor n/2\rfloor$, leaving the stated interval. At $n=0$ both sums are empty after dropping the zero term. [Locked specification](../../evidence/sources/specifications/mertens/Spec.lean)
 
+For $n=10$, the pairs $(1,2)$, $(3,6)$ and $(5,10)$ cancel, while 4 and 8 contribute zero. Only 7 and 9 remain, giving $M(10)=-1$. The same idea extends to any prime when the summand satisfies the corresponding pairing and vanishing laws. [Worked generalisation](../../theorems/number-theory/PRIME-WINDOW.md)
+
 ## Two formal routes
 
 | Obligation | Lean declaration |

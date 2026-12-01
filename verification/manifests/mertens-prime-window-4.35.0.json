@@ -1,0 +1,232 @@
+{
+  "kind": "Derived portable odProof verification manifest",
+  "status": "FORMALISED",
+  "executed_date": "2026-12-01",
+  "run_id": "91ee666cf107557dcf82f221fbbb1943",
+  "source_plan": "verification/replay-plans/mertens-prime-window.json",
+  "source_plan_sha256": "0b07f7b555984880855cd6904bffe10cb29c5d128c1f89725bb9f64e383cdf9a",
+  "sources": [
+    {
+      "path": "evidence/sources/specifications/mertens/Spec.lean",
+      "module": "Spec",
+      "sha256": "b6280d62b9b46e2c22d6df74545486702bcdee5606045c60ce6a1328de7ee645"
+    },
+    {
+      "path": "theorems/number-theory/second-pass/MertensPrimeWindow.lean",
+      "module": "MertensPrimeWindow",
+      "sha256": "f0e0e6e49a0b7de794f3b69b8b496c2745a7d75bd02b1f72f7fd6358d3e48694"
+    }
+  ],
+  "source_archive_sha256": "d8008b91d66bdc0246438a4f0cba7c2c8bbabae29468da288d1b689d03e64dff",
+  "selection_sha256": "8c8afecd131af048b48cdc95e88e391989d0d0b2e2af69debd1892121c146242",
+  "input_digest": "292faa693a8070f54d2ff01178ee3f127372d80b4277d1121f7c157284aff0a8",
+  "execution_bundle_sha256": "fbe4f43bcebafa2ff213e4d9e2c46369d7f2756f1a5b36235eabc34fb9ffbc1d",
+  "offline_preview_bundle_sha256": "8ec67120e42a7b829d944224bb615d48c5a50121e1d339d2a5aac47982feb361",
+  "original_receipt_sha256": "86bb4994874a40678ae7b08b391361362cbde90a8c7e839e8c6204a278a1704c",
+  "remote_validation": "VERIFIED",
+  "controller_inspection": "PASS",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "odproof_revision": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "modal_sdk": "1.6.4",
+  "dependency_revisions": {
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+  },
+  "environment_digest": "3cd594fb399a49728757505c0ad8616b56e6e86b4bcbe375d0eeb51fc2e2e620",
+  "native": {
+    "checker_outcomes": [
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "leanchecker",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "leanchecker-paranoid",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "lean4lean",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "nanoda",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "con-leche",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "con-ron",
+        "returncode": 0,
+        "stage": "PASS"
+      }
+    ],
+    "claim_disposition": null,
+    "cleanup": "CONFIRMED",
+    "comparison": "NOT_REQUESTED",
+    "exit_code": 0,
+    "overall": "PASS",
+    "reason": "COMPLETE",
+    "request_sha256": "812075fabf0e217cc237d40f9a61ea37896ac5c335b723acd8ef8b45b38b0c50",
+    "result_sha256": "98714559653c15df9698ac66115363bef3f4314a46c24a621208565cf2f7e6cc",
+    "verification": "PASS"
+  },
+  "stages": [
+    {
+      "name": "candidate-build",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "candidate-export",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "export-inventory",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "coverage",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-leanchecker",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-leanchecker-paranoid",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-lean4lean",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-nanoda",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-con-leche",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-con-ron",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "upstream-check",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "strict-axiom-audit",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    }
+  ],
+  "coverage": {
+    "candidate_export_sha256": "f79d54bed7b4c58fb850545a990d2753d1a7bec9fc820ae708ca77249918028a",
+    "conflicting": [],
+    "extra": [],
+    "kind": "NATIVE_COVERAGE_V1",
+    "matches": true,
+    "missing": [],
+    "project_declarations": 11,
+    "reference_export_sha256": "f79d54bed7b4c58fb850545a990d2753d1a7bec9fc820ae708ca77249918028a"
+  },
+  "coverage_sha256": "e9b5b78e7674ecf674f39f7a5891391aeb1b1357022640ffa49053efca6e4fce",
+  "strict_axiom_report_sha256": "edf308fc92c192c0cac0b1451a81994d91dc9e01e2a672e675cbd3c1b859a5bf",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "observed_package_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "targets": [
+    {
+      "theorem_id": "mertens.additive-weight-window",
+      "declaration": "MertensPrimeWindow.additive_weight_window",
+      "transitive_axioms_in_export": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reachable_reference_names_in_export": 3974
+    },
+    {
+      "theorem_id": "mertens.prime-window",
+      "declaration": "MertensPrimeWindow.mertensSpec_eq_prime_window",
+      "transitive_axioms_in_export": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reachable_reference_names_in_export": 7014
+    }
+  ],
+  "automatic_endpoint_readback_refusals": [
+    {
+      "name": "MertensPrimeWindow.additive_weight_window",
+      "reason": "unsupported-syntax"
+    },
+    {
+      "name": "MertensPrimeWindow.mertensSpec_eq_prime_window",
+      "reason": "unsupported-syntax"
+    }
+  ],
+  "source_correspondence_review": "verification/SECOND-PASS-PROOF-REVIEW.md",
+  "upstream_check_stdout": "verification/manifests/mertens-prime-window-4.35.0-upstream-check.txt",
+  "upstream_check_stderr": "WARNING: Sandbox disabled, this run is not trustworthy.\n",
+  "upstream_check_stderr_sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96",
+  "vm_cleanup": "CONFIRMED",
+  "modal_observed_compute_usd": "0.03602953"
+}

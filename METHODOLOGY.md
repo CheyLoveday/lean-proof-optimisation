@@ -11,6 +11,10 @@ A proof optimisation begins by identifying what the computation or the proof nee
 | [Resource optimisation](methodology/kernel-profiling/README.md#matched-measurement) | Same eligible workload and semantics in each arm | A vector of observed resources, with unmeasured coordinates left unset |
 | [Evidence qualification](REPRODUCIBILITY.md) | Mathematical interpretation, exact statement correspondence and recorded proof gates | Reproducible arithmetic and scoped claims supported by durable observations |
 
+## Practise the strategies
+
+Use the six worked strategies to choose a proof move, identify its load-bearing hypothesis and try it on a different problem. Each exercise has a separate answer. [Strategy guide](methodology/STRATEGIES.md)
+
 ## Transport and the recovered result
 
 Let `X` be the source state space, `F` its step and `S ⊆ X` an invariant domain. Let `q : X → Y` encode into a working representation and let `G : Y → Y` be its step. Assume `q (F x) = G (q x)` for `x ∈ S` and `F x ∈ S` for `x ∈ S`. For any `x ∈ S` and natural `n`, induction gives `q (F^[n] x) = G^[n] (q x)`. The induction step applies the bridge to `F^[n] x`, which belongs to `S` by repeated closure.

@@ -2,6 +2,20 @@
 
 The [theorem registry](evidence/theorem-registry.jsonl) identifies each statement, hypotheses, source, recorded proof and axiom status, and public evidence where retained. The [claim-to-Lean crosswalk](verification/CLAIM-CROSSWALK.md) supplies declaration-level navigation. Formalisation status and novelty are independent. No general priority claim is made for known mathematical tools or for the Rule 110 results.
 
+## Find a theorem by question
+
+| Mathematical question | Result to start with |
+| --- | --- |
+| Which inputs can influence an output, and is the bound exact? | [Sharp causal cone](theorems/rule110/README.md#sharp-causal-cone) · [How a one-cell defect disappears](theorems/rule110/README.md#exact-difference-update-and-extinction) |
+| When does a moving pattern return to its starting row? | [Rule 110 across ring widths](theorems/rule110/RING-WIDTHS.md) |
+| How do overlapping local constraints count global solutions? | [Closed paths and weighted predecessor counts](theorems/rule110/README.md#labelled-paths-and-weighted-predecessor-counts) |
+| When can terms be removed before summation or search? | [Prime-multiple cancellation](theorems/number-theory/PRIME-WINDOW.md) · [Permanent support pruning](case-studies/permanent/README.md#two-ways-to-reduce-the-search) · [Count by removing multiples](SELECTION.md#prime-counting-by-removing-multiples) |
+| What information must a representation retain across iterations? | [Invariant transport and recovery](theorems/arithmetic/README.md#invariant-transport-and-lossless-readout) · [Adjacent Fibonacci pairs](case-studies/fibonacci/README.md) · [Polynomial cancellation](case-studies/polydisc/README.md) |
+| When does one integer encode several coefficients exactly? | [Partition coefficients without carry](theorems/combinatorics/README.md#partition-coefficients-without-carry) · [Packed Permanent bounds](case-studies/permanent/README.md#bound-and-transport) |
+| When is a proposed representation too restrictive? | [Affine extraction on the reachable image](theorems/arithmetic/README.md#affine-extraction-and-the-reachable-image) |
+
+[Practise six of these moves on new problems](methodology/STRATEGIES.md) · [See how results were selected](SELECTION.md)
+
 ## Rule 110
 
 | Result | Mathematical domain and distinction |
