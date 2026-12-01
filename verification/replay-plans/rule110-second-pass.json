@@ -1,0 +1,65 @@
+{
+  "id": "rule110_second_pass",
+  "donor_revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "odproof_commit": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "status": "NOT_RUN",
+  "sources": [
+    {
+      "path": "evidence/theorem-sources/rule110/Spec.lean",
+      "module": "Spec",
+      "sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0"
+    },
+    {
+      "path": "theorems/rule110/second-pass/DisplacementPeriod.lean",
+      "module": "DisplacementPeriod",
+      "sha256": "2396b37bb378fa6645691b29e991e0cfc18f9a602decd3e7646942b42a4b4040"
+    },
+    {
+      "path": "theorems/rule110/second-pass/Rule110SmallRings.lean",
+      "module": "Rule110SmallRings",
+      "sha256": "371d3cc76be4cb86256cfffef62288d21438297f319a8174585048c33733bc66"
+    }
+  ],
+  "targets": [
+    {
+      "theorem_id": "rule110.displacement-iterate",
+      "declaration": "Workbench.ReturnTime.iterate_of_displacement"
+    },
+    {
+      "theorem_id": "rule110.displacement-least-period",
+      "declaration": "Workbench.ReturnTime.leastReturn_of_displacement"
+    },
+    {
+      "theorem_id": "rule110.ring-width-spec-iteration",
+      "declaration": "Workbench.Rule110SmallRings.iterate_stepRow_eq_iterRow"
+    },
+    {
+      "theorem_id": "rule110.ring-width4-exact-cycle",
+      "declaration": "Workbench.Rule110SmallRings.width4_exact_cycle"
+    },
+    {
+      "theorem_id": "rule110.ring-width8-exact-cycle",
+      "declaration": "Workbench.Rule110SmallRings.width8_exact_cycle"
+    }
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "requested_checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "requested_comparison": "Proof-only execution. No independent reference package is selected.",
+  "controls": {
+    "scope": "Rejection of width-four and width-eight early returns is included in the exact roots. Mutated rule and period orbits are separate finite Python controls.",
+    "axiom_free": []
+  },
+  "open_scope": "Parameterised Rule 110 local phase and unique-marker lemmas for every width 4m with m >= 3, and their instantiation of the generic period theorem."
+}

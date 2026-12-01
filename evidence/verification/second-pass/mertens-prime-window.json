@@ -1,0 +1,57 @@
+{
+  "range_n_inclusive": [
+    0,
+    240
+  ],
+  "mobius_primes": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29
+  ],
+  "mobius_cases": 2410,
+  "constructed_weight_bases": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "weight_cases": 1928,
+  "adverse_controls": {
+    "composite_mobius_factor": {
+      "p": 4,
+      "n": 4,
+      "sum": -1,
+      "window": -2
+    },
+    "non_strict_endpoint": {
+      "p": 2,
+      "n": 2,
+      "sum": 0,
+      "non_strict_window": 1
+    },
+    "missing_pair_law": {
+      "p": 2,
+      "n": 2,
+      "sum": 2,
+      "window": 0
+    },
+    "missing_square_vanishing": {
+      "p": 2,
+      "n": 4,
+      "sum": 1,
+      "window": 0
+    }
+  },
+  "scope": "Exact finite controls using a divisor recurrence for mu and integer weights."
+}

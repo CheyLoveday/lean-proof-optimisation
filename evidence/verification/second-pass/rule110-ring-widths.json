@@ -1,0 +1,174 @@
+{
+  "predicate": "first repeated exact cyclic row of the site-zero pulse",
+  "rule": 110,
+  "finite_controls": [
+    {
+      "width": 4,
+      "preperiod": 1,
+      "period": 2,
+      "updates": 3
+    },
+    {
+      "width": 8,
+      "preperiod": 0,
+      "period": 16,
+      "updates": 16
+    },
+    {
+      "width": 12,
+      "preperiod": 2,
+      "period": 18,
+      "updates": 20
+    },
+    {
+      "width": 16,
+      "preperiod": 2,
+      "period": 24,
+      "updates": 26
+    },
+    {
+      "width": 20,
+      "preperiod": 2,
+      "period": 30,
+      "updates": 32
+    },
+    {
+      "width": 24,
+      "preperiod": 2,
+      "period": 36,
+      "updates": 38
+    },
+    {
+      "width": 28,
+      "preperiod": 2,
+      "period": 42,
+      "updates": 44
+    },
+    {
+      "width": 32,
+      "preperiod": 2,
+      "period": 48,
+      "updates": 50
+    },
+    {
+      "width": 36,
+      "preperiod": 2,
+      "period": 54,
+      "updates": 56
+    },
+    {
+      "width": 40,
+      "preperiod": 2,
+      "period": 60,
+      "updates": 62
+    },
+    {
+      "width": 44,
+      "preperiod": 2,
+      "period": 66,
+      "updates": 68
+    },
+    {
+      "width": 48,
+      "preperiod": 2,
+      "period": 72,
+      "updates": 74
+    },
+    {
+      "width": 52,
+      "preperiod": 2,
+      "period": 78,
+      "updates": 80
+    },
+    {
+      "width": 56,
+      "preperiod": 2,
+      "period": 84,
+      "updates": 86
+    },
+    {
+      "width": 60,
+      "preperiod": 2,
+      "period": 90,
+      "updates": 92
+    },
+    {
+      "width": 64,
+      "preperiod": 2,
+      "period": 96,
+      "updates": 98
+    },
+    {
+      "width": 68,
+      "preperiod": 2,
+      "period": 102,
+      "updates": 104
+    },
+    {
+      "width": 72,
+      "preperiod": 2,
+      "period": 108,
+      "updates": 110
+    },
+    {
+      "width": 76,
+      "preperiod": 2,
+      "period": 114,
+      "updates": 116
+    },
+    {
+      "width": 80,
+      "preperiod": 2,
+      "period": 120,
+      "updates": 122
+    },
+    {
+      "width": 124,
+      "preperiod": 2,
+      "period": 186,
+      "updates": 188
+    },
+    {
+      "width": 256,
+      "preperiod": 2,
+      "period": 384,
+      "updates": 386
+    }
+  ],
+  "small_orbits_in_site_order": {
+    "4": [
+      "0110",
+      "1110",
+      "1011",
+      "1110"
+    ],
+    "8": [
+      "01101110",
+      "11111010",
+      "10001111",
+      "10011000",
+      "10111001",
+      "11101011",
+      "00111110",
+      "01100010",
+      "11100110",
+      "10101111",
+      "11111000",
+      "10001001",
+      "10011011",
+      "10111110",
+      "11100011",
+      "00100110",
+      "01101110"
+    ]
+  },
+  "distinct_state_counts_include_transient": true,
+  "local_checks": "At each tested width >= 12, compare defect sites and starts of 00 and 000 at times 0 through 5.",
+  "rejected_mutations": {
+    "rule_238_on_width_12_observed_preperiod_period": [
+      2,
+      1
+    ],
+    "width_12_time_11_as_return_to_time_2": true
+  }
+}

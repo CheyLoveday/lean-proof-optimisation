@@ -1,0 +1,47 @@
+{
+  "id": "mertensPrimeWindow",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lake_configuration_sha256": "6adb4445231fd23ba52f7a043fe24f2108820c83e8c19c0dd7ff0ec1deb9880f",
+  "lake_manifest_sha256": "d050f065ae53424ac73670fa7050a2f1eeb52a5e9afed203f33708c16c13254e",
+  "sources": [
+    {
+      "path": "evidence/sources/specifications/mertens/Spec.lean",
+      "module": "Spec",
+      "sha256": "b6280d62b9b46e2c22d6df74545486702bcdee5606045c60ce6a1328de7ee645"
+    },
+    {
+      "path": "theorems/number-theory/second-pass/MertensPrimeWindow.lean",
+      "module": "MertensPrimeWindow",
+      "sha256": "f0e0e6e49a0b7de794f3b69b8b496c2745a7d75bd02b1f72f7fd6358d3e48694"
+    }
+  ],
+  "targets": [
+    {
+      "theorem_id": "mertens.additive-weight-window",
+      "declaration": "MertensPrimeWindow.additive_weight_window"
+    },
+    {
+      "theorem_id": "mertens.prime-window",
+      "declaration": "MertensPrimeWindow.mertensSpec_eq_prime_window"
+    }
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "requested_checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "requested_comparison": "Proof-only verification. The retained source-level correspondence check links the original Mertens statement to the computed finite set; no elaborated-type reference comparison is selected.",
+  "controls": {
+    "scope": "The exact controls cover the empty case, the equality endpoint and both dropped-hypothesis examples. Controls are separate from named-root Lean verification.",
+    "axiom_free": []
+  }
+}

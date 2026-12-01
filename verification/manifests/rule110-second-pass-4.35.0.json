@@ -1,0 +1,263 @@
+{
+  "kind": "Derived portable odProof verification manifest",
+  "status": "FORMALISED",
+  "executed_date": "2026-12-01",
+  "run_id": "ee3a82bbcbb58eb2666a10db626f7a9a",
+  "source_plan": "verification/replay-plans/rule110-second-pass.json",
+  "source_plan_sha256": "5d6f6364ee065916b61805b43b9915375fe84d469ac5feeebbc97e7ab4adc28f",
+  "sources": [
+    {
+      "path": "evidence/theorem-sources/rule110/Spec.lean",
+      "module": "Spec",
+      "sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0"
+    },
+    {
+      "path": "theorems/rule110/second-pass/DisplacementPeriod.lean",
+      "module": "DisplacementPeriod",
+      "sha256": "2396b37bb378fa6645691b29e991e0cfc18f9a602decd3e7646942b42a4b4040"
+    },
+    {
+      "path": "theorems/rule110/second-pass/Rule110SmallRings.lean",
+      "module": "Rule110SmallRings",
+      "sha256": "371d3cc76be4cb86256cfffef62288d21438297f319a8174585048c33733bc66"
+    }
+  ],
+  "source_archive_sha256": "ac3f55a75314e0e6773513203e8f449b3abb18f49fa01f661d322c6fff17d5a8",
+  "selection_sha256": "2cb5f3ac3f5e9c6cebbf0114502836414dc3f8bd460fd7308b9b5b5b2e2039e2",
+  "input_digest": "8e29a7b9ce77f772a23b114e5a63f001b175d74b0e2c5aaebfc9bf3f3d54fa0a",
+  "execution_bundle_sha256": "03c7fba6bf93b2d24765b931b7e9b1f968f74fb32b00714df30ba0e09f4fe990",
+  "offline_preview_bundle_sha256": "a9e0bb1c8f63eb54c52dcef75ea0aaf5b1c2fef3c4f42532f01e92891805ea03",
+  "original_receipt_sha256": "319b406d0f6b4308e02a7888adab11427d0b58282290166cdab12752dd443b6f",
+  "remote_validation": "VERIFIED",
+  "controller_inspection": "PASS",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "odproof_revision": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "modal_sdk": "1.6.4",
+  "dependency_revisions": {},
+  "environment_digest": "ad2c5bf5567150cb95cb816c4f453acac2e823ace3b7cdbf423bbdaef5d63c0b",
+  "native": {
+    "checker_outcomes": [
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "leanchecker",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "leanchecker-paranoid",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "lean4lean",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "nanoda",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "con-leche",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "con-ron",
+        "returncode": 0,
+        "stage": "PASS"
+      }
+    ],
+    "claim_disposition": null,
+    "cleanup": "CONFIRMED",
+    "comparison": "NOT_REQUESTED",
+    "exit_code": 0,
+    "overall": "PASS",
+    "reason": "COMPLETE",
+    "request_sha256": "6992612a06230f0c644201bd80863f8109b5ad31f9a8f8ddab00577426b68db7",
+    "result_sha256": "c54cc09bd9162dfae30e398b7b1a26f363c7e5a1929490f39f601c98236721db",
+    "verification": "PASS"
+  },
+  "stages": [
+    {
+      "name": "candidate-build",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "candidate-export",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "export-inventory",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "coverage",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-leanchecker",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-leanchecker-paranoid",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-lean4lean",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-nanoda",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-con-leche",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "checker-con-ron",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "upstream-check",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "name": "strict-axiom-audit",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    }
+  ],
+  "coverage": {
+    "candidate_export_sha256": "33b015209d5fc2ff0cdfbebfd1e1ed67691d1847dbd92f22226153a96d8d66b2",
+    "conflicting": [],
+    "extra": [],
+    "kind": "NATIVE_COVERAGE_V1",
+    "matches": true,
+    "missing": [],
+    "project_declarations": 47,
+    "reference_export_sha256": "33b015209d5fc2ff0cdfbebfd1e1ed67691d1847dbd92f22226153a96d8d66b2"
+  },
+  "coverage_sha256": "076c52e01edbd3740e68c58ba7d2d1b8b97f0c5340c5391e1ff225996011e5ff",
+  "strict_axiom_report_sha256": "54bc63263229f7e463878b0adafe6a16c68b52e53efc12d49f2a02f99cf9ea62",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "observed_package_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "targets": [
+    {
+      "theorem_id": "rule110.displacement-iterate",
+      "declaration": "Workbench.ReturnTime.iterate_of_displacement",
+      "transitive_axioms_in_export": [
+        "propext"
+      ],
+      "reachable_reference_names_in_export": 69
+    },
+    {
+      "theorem_id": "rule110.displacement-least-period",
+      "declaration": "Workbench.ReturnTime.leastReturn_of_displacement",
+      "transitive_axioms_in_export": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "reachable_reference_names_in_export": 1484
+    },
+    {
+      "theorem_id": "rule110.ring-width-spec-iteration",
+      "declaration": "Workbench.Rule110SmallRings.iterate_stepRow_eq_iterRow",
+      "transitive_axioms_in_export": [
+        "propext"
+      ],
+      "reachable_reference_names_in_export": 570
+    },
+    {
+      "theorem_id": "rule110.ring-width4-exact-cycle",
+      "declaration": "Workbench.Rule110SmallRings.width4_exact_cycle",
+      "transitive_axioms_in_export": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reachable_reference_names_in_export": 1511
+    },
+    {
+      "theorem_id": "rule110.ring-width8-exact-cycle",
+      "declaration": "Workbench.Rule110SmallRings.width8_exact_cycle",
+      "transitive_axioms_in_export": [
+        "Quot.sound",
+        "propext"
+      ],
+      "reachable_reference_names_in_export": 1486
+    }
+  ],
+  "automatic_endpoint_readback_refusals": [
+    {
+      "name": "Workbench.ReturnTime.iterate_of_displacement",
+      "reason": "unsupported-syntax"
+    },
+    {
+      "name": "Workbench.ReturnTime.leastReturn_of_displacement",
+      "reason": "unsupported-syntax"
+    },
+    {
+      "name": "Workbench.Rule110SmallRings.iterate_stepRow_eq_iterRow",
+      "reason": "unsupported-syntax"
+    },
+    {
+      "name": "Workbench.Rule110SmallRings.width4_exact_cycle",
+      "reason": "unsupported-syntax"
+    },
+    {
+      "name": "Workbench.Rule110SmallRings.width8_exact_cycle",
+      "reason": "unsupported-syntax"
+    }
+  ],
+  "source_correspondence_review": "verification/SECOND-PASS-PROOF-REVIEW.md",
+  "upstream_check_stdout": "verification/manifests/rule110-second-pass-4.35.0-upstream-check.txt",
+  "upstream_check_stderr": "WARNING: Sandbox disabled, this run is not trustworthy.\n",
+  "upstream_check_stderr_sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96",
+  "vm_cleanup": "CONFIRMED",
+  "modal_observed_compute_usd": "0.01251823"
+}
