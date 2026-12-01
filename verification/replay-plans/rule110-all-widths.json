@@ -1,0 +1,73 @@
+{
+  "id": "rule110_all_widths",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "odproof_commit": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "sources": [
+    {
+      "path": "evidence/theorem-sources/rule110/Spec.lean",
+      "module": "Spec",
+      "sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0"
+    },
+    {
+      "path": "theorems/rule110/second-pass/DisplacementPeriod.lean",
+      "module": "DisplacementPeriod",
+      "sha256": "2396b37bb378fa6645691b29e991e0cfc18f9a602decd3e7646942b42a4b4040"
+    },
+    {
+      "path": "theorems/rule110/second-pass/Rule110SmallRings.lean",
+      "module": "Rule110SmallRings",
+      "sha256": "371d3cc76be4cb86256cfffef62288d21438297f319a8174585048c33733bc66"
+    },
+    {
+      "path": "theorems/rule110/all-widths/Rule110Cyclic.lean",
+      "module": "Rule110Cyclic",
+      "sha256": "bedbf2002e753411ee447727371cd7feca194f64a8db0935a48c7c0b31c30527"
+    },
+    {
+      "path": "theorems/rule110/all-widths/Rule110PulsePhases.lean",
+      "module": "Rule110PulsePhases",
+      "sha256": "bd42b22586f4769ad2c6c887e7dc3f54712e3e045c8c0a0eb190df78506965d0"
+    },
+    {
+      "path": "theorems/rule110/all-widths/Rule110AllWidths.lean",
+      "module": "Rule110AllWidths",
+      "sha256": "8ac1a85c5edc8fbce7b4d7ce56ba50851973f266702bfa2fdfb2f29801ffa500"
+    }
+  ],
+  "targets": [
+    {
+      "theorem_id": "rule110.periodic-list-step",
+      "declaration": "Workbench.Rule110AllWidths.stepRow_read"
+    },
+    {
+      "theorem_id": "rule110.pulse-phase-update",
+      "declaration": "Workbench.Rule110AllWidths.phase_update"
+    },
+    {
+      "theorem_id": "rule110.pulse-phase-markers",
+      "declaration": "Workbench.Rule110AllWidths.phase_words"
+    },
+    {
+      "theorem_id": "rule110.ring-width-ge12-exact-cycle",
+      "declaration": "Workbench.Rule110AllWidths.exact_cycle"
+    }
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "requested_checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "requested_comparison": "Proof-only execution. Candidate compiler prints the named exact-cycle type. The correspondence review inspects it and its source definitions.",
+  "controls": {
+    "scope": "The phase table checks fixed local Boolean windows. The modular reduction and trajectory argument quantify over every m >= 3.",
+    "axiom_free": []
+  }
+}
