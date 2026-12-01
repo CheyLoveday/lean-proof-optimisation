@@ -1,0 +1,788 @@
+{
+  "arms": {
+    "l0": {
+      "callgrind_ir": null,
+      "comparator_full_export_bytes": 1134048,
+      "correctness_replay": {
+        "measurement_boundary": "full-closure-replay-v1",
+        "median_wall_ns": 25511455,
+        "peak_rss_kb": 66280,
+        "result": "ok"
+      },
+      "max_replay_rss_kib": 8181352,
+      "records": [
+        {
+          "case_id": "case-0001",
+          "group": "R1",
+          "input": 28064292647,
+          "median_wall_ns": 18389269,
+          "peak_rss_kb": 75216,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0002",
+          "group": "R1",
+          "input": 26230790088,
+          "median_wall_ns": 22958346,
+          "peak_rss_kb": 80816,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0003",
+          "group": "R1",
+          "input": 26754739663,
+          "median_wall_ns": 22319282,
+          "peak_rss_kb": 79856,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0004",
+          "group": "R1",
+          "input": 28361232070,
+          "median_wall_ns": 14487190,
+          "peak_rss_kb": 74432,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0005",
+          "group": "R1",
+          "input": 29556043951,
+          "median_wall_ns": 18556867,
+          "peak_rss_kb": 75192,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0006",
+          "group": "R2",
+          "input": 53794586207,
+          "median_wall_ns": 1001419005,
+          "peak_rss_kb": 420328,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0007",
+          "group": "R2",
+          "input": 54079857374,
+          "median_wall_ns": 1824104971,
+          "peak_rss_kb": 627824,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0008",
+          "group": "R2",
+          "input": 54224806958,
+          "median_wall_ns": 1660061105,
+          "peak_rss_kb": 608748,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0009",
+          "group": "R2",
+          "input": 51875434732,
+          "median_wall_ns": 1858380809,
+          "peak_rss_kb": 597336,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0010",
+          "group": "R2",
+          "input": 54751654040,
+          "median_wall_ns": 875735161,
+          "peak_rss_kb": 371344,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0011",
+          "group": "R3",
+          "input": 71077100717,
+          "median_wall_ns": 22558111230,
+          "peak_rss_kb": 5016548,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0012",
+          "group": "R3",
+          "input": 72835838140,
+          "median_wall_ns": 37300661848,
+          "peak_rss_kb": 8181352,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0013",
+          "group": "R3",
+          "input": 72703668916,
+          "median_wall_ns": 19023181058,
+          "peak_rss_kb": 4616300,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0014",
+          "group": "R3",
+          "input": 70268834944,
+          "median_wall_ns": 22992351819,
+          "peak_rss_kb": 5243868,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0015",
+          "group": "R3",
+          "input": 69508517010,
+          "median_wall_ns": 6471861804,
+          "peak_rss_kb": 1834804,
+          "result": "ok"
+        }
+      ],
+      "source": {
+        "bytes": 258,
+        "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+        "path": "problems/permanent/candidates/permanent-l0-dfs-readable/Submission.lean",
+        "public_path": "evidence/theorem-sources/families/permanent/l0/Submission.lean",
+        "sha256": "6119f93fbf17b6a347191316ca842827afbbf34a88c18948b77ae1b684457f9e"
+      },
+      "sum_case_wall_ns": 115662579764,
+      "target_export_bytes": null
+    },
+    "l2": {
+      "callgrind_ir": null,
+      "comparator_full_export_bytes": 1865054,
+      "correctness_replay": {
+        "measurement_boundary": "full-closure-replay-v1",
+        "median_wall_ns": 45305998,
+        "peak_rss_kb": 71232,
+        "result": "ok"
+      },
+      "max_replay_rss_kib": 2392440,
+      "records": [
+        {
+          "case_id": "case-0001",
+          "group": "R1",
+          "input": 28064292647,
+          "median_wall_ns": 19424939,
+          "peak_rss_kb": 79616,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0002",
+          "group": "R1",
+          "input": 26230790088,
+          "median_wall_ns": 25248127,
+          "peak_rss_kb": 81660,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0003",
+          "group": "R1",
+          "input": 26754739663,
+          "median_wall_ns": 23188486,
+          "peak_rss_kb": 83548,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0004",
+          "group": "R1",
+          "input": 28361232070,
+          "median_wall_ns": 15077603,
+          "peak_rss_kb": 76796,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0005",
+          "group": "R1",
+          "input": 29556043951,
+          "median_wall_ns": 19152442,
+          "peak_rss_kb": 79440,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0006",
+          "group": "R2",
+          "input": 53794586207,
+          "median_wall_ns": 1132586921,
+          "peak_rss_kb": 421004,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0007",
+          "group": "R2",
+          "input": 54079857374,
+          "median_wall_ns": 1812310607,
+          "peak_rss_kb": 630396,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0008",
+          "group": "R2",
+          "input": 54224806958,
+          "median_wall_ns": 1743999292,
+          "peak_rss_kb": 609816,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0009",
+          "group": "R2",
+          "input": 51875434732,
+          "median_wall_ns": 1787667729,
+          "peak_rss_kb": 601180,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0010",
+          "group": "R2",
+          "input": 54751654040,
+          "median_wall_ns": 889008657,
+          "peak_rss_kb": 372348,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0011",
+          "group": "R3",
+          "input": 71077100717,
+          "median_wall_ns": 5712727228,
+          "peak_rss_kb": 1567636,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0012",
+          "group": "R3",
+          "input": 72835838140,
+          "median_wall_ns": 9331914003,
+          "peak_rss_kb": 2392440,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0013",
+          "group": "R3",
+          "input": 72703668916,
+          "median_wall_ns": 4957728413,
+          "peak_rss_kb": 1397932,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0014",
+          "group": "R3",
+          "input": 70268834944,
+          "median_wall_ns": 6009204501,
+          "peak_rss_kb": 1607132,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0015",
+          "group": "R3",
+          "input": 69508517010,
+          "median_wall_ns": 1835790117,
+          "peak_rss_kb": 598664,
+          "result": "ok"
+        }
+      ],
+      "source": {
+        "bytes": 2067,
+        "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+        "path": "problems/permanent/candidates/permanent-l2-support-dfs-readable/Submission.lean",
+        "public_path": "evidence/theorem-sources/families/permanent/l2/Submission.lean",
+        "sha256": "751ff8c9bd268ff5d15bea8af9ad2fe66824d35fe12e246307aaee043af85c45"
+      },
+      "sum_case_wall_ns": 35315029065,
+      "target_export_bytes": null
+    },
+    "l3": {
+      "callgrind_ir": null,
+      "comparator_full_export_bytes": 1324890,
+      "correctness_replay": {
+        "measurement_boundary": "full-closure-replay-v1",
+        "median_wall_ns": 32120569,
+        "peak_rss_kb": 71040,
+        "result": "ok"
+      },
+      "max_replay_rss_kib": 2382944,
+      "records": [
+        {
+          "case_id": "case-0001",
+          "group": "R1",
+          "input": 28064292647,
+          "median_wall_ns": 14755963,
+          "peak_rss_kb": 77188,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0002",
+          "group": "R1",
+          "input": 26230790088,
+          "median_wall_ns": 15578744,
+          "peak_rss_kb": 77188,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0003",
+          "group": "R1",
+          "input": 26754739663,
+          "median_wall_ns": 18523878,
+          "peak_rss_kb": 79012,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0004",
+          "group": "R1",
+          "input": 28361232070,
+          "median_wall_ns": 13263678,
+          "peak_rss_kb": 75228,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0005",
+          "group": "R1",
+          "input": 29556043951,
+          "median_wall_ns": 18189573,
+          "peak_rss_kb": 77396,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0006",
+          "group": "R2",
+          "input": 53794586207,
+          "median_wall_ns": 426355919,
+          "peak_rss_kb": 207940,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0007",
+          "group": "R2",
+          "input": 54079857374,
+          "median_wall_ns": 729944176,
+          "peak_rss_kb": 283216,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0008",
+          "group": "R2",
+          "input": 54224806958,
+          "median_wall_ns": 647894440,
+          "peak_rss_kb": 277264,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0009",
+          "group": "R2",
+          "input": 51875434732,
+          "median_wall_ns": 729193110,
+          "peak_rss_kb": 273736,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0010",
+          "group": "R2",
+          "input": 54751654040,
+          "median_wall_ns": 348872754,
+          "peak_rss_kb": 189920,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0011",
+          "group": "R3",
+          "input": 71077100717,
+          "median_wall_ns": 7332851465,
+          "peak_rss_kb": 1557248,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0012",
+          "group": "R3",
+          "input": 72835838140,
+          "median_wall_ns": 10040431448,
+          "peak_rss_kb": 2382944,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0013",
+          "group": "R3",
+          "input": 72703668916,
+          "median_wall_ns": 4960437098,
+          "peak_rss_kb": 1392188,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0014",
+          "group": "R3",
+          "input": 70268834944,
+          "median_wall_ns": 5722432730,
+          "peak_rss_kb": 1598988,
+          "result": "ok"
+        },
+        {
+          "case_id": "case-0015",
+          "group": "R3",
+          "input": 69508517010,
+          "median_wall_ns": 1674218063,
+          "peak_rss_kb": 595344,
+          "result": "ok"
+        }
+      ],
+      "source": {
+        "bytes": 2938,
+        "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+        "path": "problems/permanent/candidates/permanent-l3-support-dfs-uniform/Submission.lean",
+        "public_path": "evidence/theorem-sources/families/permanent/l3/Submission.lean",
+        "sha256": "86cb36e4c2e4aa264d689a1bc7b88a4be9b9db74aabfac28d7e22c36eae96b7e"
+      },
+      "sum_case_wall_ns": 32692943039,
+      "target_export_bytes": null
+    }
+  },
+  "cohort": "f2dcad742b9144cbc727dd3a",
+  "derivation": "Portable projection of the 45 retained public-plan evaluator rows, source bindings and independent proof gate receipts.",
+  "donor_origins": [
+    {
+      "bytes": 27213,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/local-evaluation.json",
+      "sha256": "c3980b31f41df5e0ef99c3ec184ba77a86b81187f3203cbefb110143f3a76d1e"
+    },
+    {
+      "bytes": 1470,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-72835838140.json",
+      "sha256": "83aa6bd3265db2360073d23d86c36c4eaa162356e63420be0dd72872bcd4e52f"
+    },
+    {
+      "bytes": 1460,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-28361232070.json",
+      "sha256": "71db4105832bffb3da1eee58978a022931db9456ceffbec29a8105387a9703f4"
+    },
+    {
+      "bytes": 1470,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-71077100717.json",
+      "sha256": "155ff5e4d2af0c20e4d0231db3ea781c8481dda22e151aa9666e99230b890f19"
+    },
+    {
+      "bytes": 1464,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-54751654040.json",
+      "sha256": "2c5a0acaf94c96f0afa153a08d29d8e09a516e638b70cef4d384bd6715b8d72f"
+    },
+    {
+      "bytes": 1466,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-54079857374.json",
+      "sha256": "826cd58bffab9266f32c546f51840e5aa4a171f66b0be5188e7b2a4f69008d60"
+    },
+    {
+      "bytes": 1466,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-54224806958.json",
+      "sha256": "1849b500989e5b745e5dcfc4e464757fa9e5446e98ca7d12fc1648b2f6d042c6"
+    },
+    {
+      "bytes": 1468,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-69508517010.json",
+      "sha256": "ce139e4daa452d749af9ff380ba384b033ddd9043accd54145b1e7e2b57218bf"
+    },
+    {
+      "bytes": 1470,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-72703668916.json",
+      "sha256": "d44dae2d4ed883764190e3a6c1538ad1a190e1d749279e24649b18a0f9ac2ade"
+    },
+    {
+      "bytes": 1460,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-26230790088.json",
+      "sha256": "16f87633aabfda66aed902552d1bab81fb9a73d139164e8feb4d5c62989c7a2d"
+    },
+    {
+      "bytes": 1460,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-26754739663.json",
+      "sha256": "f07e5f20f5ad48c8488cd9d58afeb450b8415186c8a4475d1aa6865e976a58d6"
+    },
+    {
+      "bytes": 1470,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-70268834944.json",
+      "sha256": "6b5b11b98f4335ea24f2a094858d719d1b5a110b1264d5c778a9055692f98ac4"
+    },
+    {
+      "bytes": 1460,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-28064292647.json",
+      "sha256": "2f7caff900d41871ced0187b93732a309a49b245abe652fb7069d0b07b68a831"
+    },
+    {
+      "bytes": 1466,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-51875434732.json",
+      "sha256": "aecfc4ebf0060f1987f45c59fcb5b8a8c15b95efed1f4a318273e90f2dfcb943"
+    },
+    {
+      "bytes": 1466,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-53794586207.json",
+      "sha256": "48e791ca6a75c1bda418c1fcbda873604defce5ba0a5b8c2384cce2e26e26406"
+    },
+    {
+      "bytes": 1460,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-29556043951.json",
+      "sha256": "f88c2e4a74a3d83679a87a1a9cec4b75b421d020cb966bdf62715e0560ac511b"
+    },
+    {
+      "bytes": 27379,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/local-evaluation.json",
+      "sha256": "fccc3b43587d9ae5f931ba17eb5b22262517652be23b6f4a11dc32c5e7654152"
+    },
+    {
+      "bytes": 1469,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-26230790088.json",
+      "sha256": "29abd0bfdd954bea2f5a9b5aec48e4a8686f034f3b39cf24b023d300bc9a04cd"
+    },
+    {
+      "bytes": 1477,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-72703668916.json",
+      "sha256": "c6ea428a034b98987bac9d431e9d5bfe2573512e041093862add62d648cca17b"
+    },
+    {
+      "bytes": 1475,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-54224806958.json",
+      "sha256": "33162a975b3e2d5c9f65ee9e50928ea057d4670b05775fc0ec204664cea6d227"
+    },
+    {
+      "bytes": 1475,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-69508517010.json",
+      "sha256": "17c2c6240ee363b9cf7c79f35d8651ea5ac84b8c50a5d93e23b8e8c5284ecedd"
+    },
+    {
+      "bytes": 1473,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-54751654040.json",
+      "sha256": "ba6f0dfe3524b0e13a4a11927c45ef9c8d6e03e73b4f6d5601f3d2941eaac52c"
+    },
+    {
+      "bytes": 1475,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-54079857374.json",
+      "sha256": "a5ae3b79eb39b1f5fed9298ed930fcc9fbeb57c3924adc5e379ca2a3ca73e11c"
+    },
+    {
+      "bytes": 1469,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-28361232070.json",
+      "sha256": "d9338203e859051372a0ee3acf33df6839114d2256810197f473ae0e2725c7c1"
+    },
+    {
+      "bytes": 1477,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-72835838140.json",
+      "sha256": "5feb3f55b5909bd68901ca9230db6b8b5eb8612b83cc0f74e748ae5a63a0fe46"
+    },
+    {
+      "bytes": 1477,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-71077100717.json",
+      "sha256": "975f0d62578b5f5661cff5ce31bfb55fb14cd7c5d4c9bd34758b13aed1e3b7cc"
+    },
+    {
+      "bytes": 1469,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-29556043951.json",
+      "sha256": "6bbadad1532a15a976179e4624b58ff13e1d0fc5addb2e5c76adbc569414c3d5"
+    },
+    {
+      "bytes": 1475,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-53794586207.json",
+      "sha256": "6f0e3d992ed5d1954210c0d9152f99eaf898b0f7ecdd07ad8a00a959e3a0f511"
+    },
+    {
+      "bytes": 1477,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-70268834944.json",
+      "sha256": "fc19f77e02868b836fc5e54cca5f87f0b33011791d8d283ed3200b422e0cd8c4"
+    },
+    {
+      "bytes": 1469,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-26754739663.json",
+      "sha256": "f4a913247e03f03553b47d8f417488411141f28cec6dda24863aecb9558514a0"
+    },
+    {
+      "bytes": 1475,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-51875434732.json",
+      "sha256": "327e36960cfbde0477ffbd3e698ff5b0141065fc0dd48d7008ef03ccaa52e420"
+    },
+    {
+      "bytes": 1469,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-28064292647.json",
+      "sha256": "dfb6c2b58b7e790fe4c5570f1aa8c45416df4fedde35851d48dc008d1c76b873"
+    },
+    {
+      "bytes": 27179,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/local-evaluation.json",
+      "sha256": "b2de8055e849b6f9a7438a9130088f2bc32e423a7b7258e4446c1d22794f40fb"
+    },
+    {
+      "bytes": 1476,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-71077100717.json",
+      "sha256": "65ffccc8b5db31d163c067167c7beb25533db487c6f38dc8c0d5959cce580684"
+    },
+    {
+      "bytes": 1468,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-28361232070.json",
+      "sha256": "0405b62870abd01b2a7fcf2b6bf19ef927a59697c0b0a1d445d101038d0d65ea"
+    },
+    {
+      "bytes": 1478,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-72835838140.json",
+      "sha256": "9dc9f771279db994faa13ccefe6856d02df12b68dcfbd1fd8e72ad63e744e631"
+    },
+    {
+      "bytes": 1472,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-54079857374.json",
+      "sha256": "c211540c4c43dc4068390479bc3f0f7308dd9eab3dbc40ceb8bdc77adb3ded6e"
+    },
+    {
+      "bytes": 1472,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-54751654040.json",
+      "sha256": "7b895bbe063f58b6bf907af5a83365160f5f071ba769563170dec389f94d362f"
+    },
+    {
+      "bytes": 1474,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-69508517010.json",
+      "sha256": "69df4b4f01f8c6ed52c7299251c669a7ca9b824bda8ef7a7e7de93dd79fcc81c"
+    },
+    {
+      "bytes": 1472,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-54224806958.json",
+      "sha256": "56c20608fccca56d1545659b87ecbbfba910631dd2bf453dc85a1c08baf686f7"
+    },
+    {
+      "bytes": 1476,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-72703668916.json",
+      "sha256": "41ba81cfaf3a865eb7c33c074ff04b97386a0e287d87ac68dd523d96b23a4bca"
+    },
+    {
+      "bytes": 1468,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-26230790088.json",
+      "sha256": "739a1e90a604e923ef98cb86fa875b50561353ed73b5e3eea09324a92004328d"
+    },
+    {
+      "bytes": 1476,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-70268834944.json",
+      "sha256": "97a62607ac6699c05554c5062f53a61bd6ce1d3d64fdfb62d93086035de85ed2"
+    },
+    {
+      "bytes": 1468,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-26754739663.json",
+      "sha256": "f97805fe327228dc2156ea0a1cd6187f48b550aa6b229fca1b0bd7c3f3d581c7"
+    },
+    {
+      "bytes": 1468,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-28064292647.json",
+      "sha256": "c317ea048865f7f024d2d4fa50dca70c8b3ad3c64bdeedc84495e376ebb1fa7c"
+    },
+    {
+      "bytes": 1472,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-51875434732.json",
+      "sha256": "080a991b75005e65c5726cd04554255fd9d51307bfebc3c50b5f7c3e7b7c5486"
+    },
+    {
+      "bytes": 1472,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-53794586207.json",
+      "sha256": "a57e1bbd12b58b4f35b0f48a53909d9af9b89d213950577690f29db8e9e3b6c9"
+    },
+    {
+      "bytes": 1468,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-29556043951.json",
+      "sha256": "8034cda1496e206005ad42a0cb45d9bf9ac50b618406c1059b30047c2b467059"
+    },
+    {
+      "bytes": 1502,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l2-support-dfs-readable/proof-gate/proof-gate.json",
+      "sha256": "543eb6c36cdbf83b6b76aa096566f68aee34072f569dc402c8998a8e3b103b4f"
+    },
+    {
+      "bytes": 1556,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/proof-gate/proof-gate.json",
+      "sha256": "20e47990f30b8c83f0dcfadecf757937d209b7b5f421a9d5236ba3e9e6c4bfd9"
+    }
+  ],
+  "historical_proof_receipts": {
+    "l2": {
+      "fresh_checker_exit": 0,
+      "printed_axioms": {
+        "Submission.impl": [
+          "propext"
+        ],
+        "Submission.impl_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "statement": "Submission.impl_correct : ∀ n, Submission.impl n = permanentSpecN n",
+      "strict_compile_exit": 0,
+      "toolchain": "Lean 4.33.1"
+    },
+    "l3": {
+      "fresh_checker_exit": 0,
+      "printed_axioms": {
+        "Submission.impl": [
+          "propext"
+        ],
+        "Submission.impl_correct": [
+          "propext"
+        ]
+      },
+      "statement": "Submission.impl_correct : ∀ n, Submission.impl n = permanentSpecN n",
+      "strict_compile_exit": 0,
+      "toolchain": "Lean 4.33.1"
+    }
+  },
+  "lean_version": "4.33.1",
+  "limitations": [
+    "Independent non-interleaved full-plan evaluator runs. One retained timing per arm and case.",
+    "Replay-window peak includes the parsed and replayed dependency closure.",
+    "Comparator full export bytes and separate correctness replay describe different boundaries from per-case value execution.",
+    "Local Callgrind, exact per-case target export sizes and official measurements are unavailable in this cohort."
+  ],
+  "pareto": {
+    "objectives_minimise": [
+      "sum_case_wall_ns",
+      "max_replay_rss_kib",
+      "comparator_full_export_bytes"
+    ],
+    "observed_nondominated": [
+      "l0",
+      "l3"
+    ],
+    "wall_rss_projection": [
+      "l3"
+    ]
+  },
+  "repetitions": 1
+}

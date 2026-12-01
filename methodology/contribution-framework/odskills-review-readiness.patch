@@ -1,0 +1,290 @@
+diff --git a/plugins/odskills/SOURCE.json b/plugins/odskills/SOURCE.json
+index 44b8832..4686663 100644
+--- a/plugins/odskills/SOURCE.json
++++ b/plugins/odskills/SOURCE.json
+@@ -245,11 +245,11 @@
+       "source": "skills/development/link-management/scripts/check_links.py"
+     },
+     "skills/manage-upstream-contribution/SKILL.md": {
+-      "sha256": "6dc9d10316f6f8f090164899e6e2fe40dfdfcd6705d1860dd5563d1e19607945",
++      "sha256": "f34fa7d7abfde821e129399fe72961a0d7bf030c8276451ad03373e24d5982df",
+       "source": "skills/development/manage-upstream-contribution/SKILL.md"
+     },
+     "skills/manage-upstream-contribution/TESTING.md": {
+-      "sha256": "1d89c50b891cc4ec3d1638dd595e4bd4dd4a999b1b23fe0ee14e51eb3c4005c4",
++      "sha256": "9afb3d967d482468930ba05055c3d72039395e534eaeb4b8f350cf67f6144db9",
+       "source": "skills/development/manage-upstream-contribution/TESTING.md"
+     },
+     "skills/manage-upstream-contribution/metadata.yaml": {
+@@ -337,11 +337,11 @@
+       "source": "skills/development/profile-lean-kernel/references/checker-boundaries.md"
+     },
+     "skills/qualify-upstream-contribution/SKILL.md": {
+-      "sha256": "ba2e7f9c882817dfa1aa042c3c3a1df4ea24d9915170c3649c408d1c1712995a",
++      "sha256": "7fd310a8393d0c569192687add4f3962b2f489ac54488b0db64c895a0cf4068c",
+       "source": "skills/development/qualify-upstream-contribution/SKILL.md"
+     },
+     "skills/qualify-upstream-contribution/TESTING.md": {
+-      "sha256": "35910771bb7dc5e5a552d471a93c69cd1d6d252e2ea20d7f22fc24a5323ac1fc",
++      "sha256": "6be5e184b6c3e8b38c11c26b6ff2787d30c9487ad31880e271581a8c99525925",
+       "source": "skills/development/qualify-upstream-contribution/TESTING.md"
+     },
+     "skills/qualify-upstream-contribution/metadata.yaml": {
+@@ -500,7 +500,7 @@
+   "canonical_package_count": 24,
+   "generation_command": "python tools/build_plugin.py --output plugins/odskills",
+   "generator_sha256": "e0626109a5959cc3bb1ea3cc8841e27163aec418df931ce59cfbb29a3114e443",
+-  "input_sha256": "a4f29acf6036376b64511b12172d5ae337bcbda67163582a5337d69912ea6d0f",
++  "input_sha256": "655a4d9105127d0615f6855975ec06473d15a5b182ab0fa2ec71db3ec9243d0d",
+   "schema_version": 1,
+-  "version": "0.1.0-experimental.ha4f29acf6036"
++  "version": "0.1.0-experimental.h655a4d910512"
+ }
+diff --git a/plugins/odskills/plugin.json b/plugins/odskills/plugin.json
+index 5febb2b..d5225c0 100644
+--- a/plugins/odskills/plugin.json
++++ b/plugins/odskills/plugin.json
+@@ -14,5 +14,5 @@
+   },
+   "name": "odskills",
+   "repository": "https://github.com/CheyLoveday/odskills-public",
+-  "version": "0.1.0-experimental.ha4f29acf6036"
++  "version": "0.1.0-experimental.h655a4d910512"
+ }
+diff --git a/plugins/odskills/skills/manage-upstream-contribution/SKILL.md b/plugins/odskills/skills/manage-upstream-contribution/SKILL.md
+index 3b43f6d..0ab9dc7 100644
+--- a/plugins/odskills/skills/manage-upstream-contribution/SKILL.md
++++ b/plugins/odskills/skills/manage-upstream-contribution/SKILL.md
+@@ -48,6 +48,11 @@ sufficient evidence and a verified outgoing diff.
+    status. Identify whether the repository uses the host's queue or a
+    separate merge bot. Bind queue checks to the actual merge-group or staging
+    revision used by that system.
++   A check on a maintainer-created revision can support integration when
++   independently matched changed code, base and dependencies are in scope.
++   Record the build revision, comparison method and any differing files or
++   comments. Keep the original contributor run's unresolved checks attached
++   to its earlier revision.
+    Older green checks and approvals carry only their observed scope. Diagnose
+    the concrete blocker before deciding what change or authorized retry
+    would address it.
+diff --git a/plugins/odskills/skills/manage-upstream-contribution/TESTING.md b/plugins/odskills/skills/manage-upstream-contribution/TESTING.md
+index c0a3042..eea473e 100644
+--- a/plugins/odskills/skills/manage-upstream-contribution/TESTING.md
++++ b/plugins/odskills/skills/manage-upstream-contribution/TESTING.md
+@@ -19,3 +19,11 @@ pending when destination evidence was unavailable. The response supplied
+ internal facts under mathlib’s comment policy. See
+ `tests/upstream-contributions/mathlib/README.md` in the source repository.
+ Live writes and native discovery remain unverified.
++
++## Review-admission regression
++
++The shareable stage-separation cases are in
++`tests/upstream-contributions/review-readiness.md`. They cover an explicit
++maintainer review exception, a strict exact-head policy and a later
++maintainer-owned build. The assessor keeps expectations separate from the
++evaluator prompt. No provider action is part of the regression.
+diff --git a/plugins/odskills/skills/qualify-upstream-contribution/SKILL.md b/plugins/odskills/skills/qualify-upstream-contribution/SKILL.md
+index fc25124..3b7064a 100644
+--- a/plugins/odskills/skills/qualify-upstream-contribution/SKILL.md
++++ b/plugins/odskills/skills/qualify-upstream-contribution/SKILL.md
+@@ -52,6 +52,20 @@ Establish missing requirements from the repository when possible.
+    still valid. Where useful, run permitted missing checks or name exactly
+    what remains to be obtained.
+ 
++6. Give separate dispositions for mathematical and technical qualification,
++   eligibility to enter maintainer review, contributor authority to disclose
++   the revision and evidence, and integration or merge readiness. If a current
++   maintainer or the documented contribution class permits review before an
++   integration check, record the precise scope, authority and disclosures.
++   Preserve each missing gate and its owner. Where a repository requires
++   complete exact-head evidence before review, keep that admission blocked.
++   Admission to review never supplies a passing technical check.
++7. If both arms abort in an unchanged dependency before comparison, retain the
++   source identity, stage, diagnostics and any matched resource evidence.
++   Classify the comparison as infrastructure-blocked. Only positive,
++   revision-bound evidence can establish the unexecuted technical result.
++   Distinguish separately passed focused checks from full integration.
++
+ ## Outputs
+ 
+ Return the qualified snapshot, a requirements-to-evidence record, material
+@@ -62,7 +76,9 @@ local readiness and hosted requirements with their own evidence.
+ ## Verification
+ 
+ Tie each supported readiness condition to the source and scope that establish
+-it. A missing required check or review leaves readiness unestablished.
++it. A missing required check leaves its corresponding disposition unestablished.
++A review exception must be explicit and applicable. Merge readiness follows its
++own technical and maintainer contract.
+ 
+ ## Stop
+ 
+diff --git a/plugins/odskills/skills/qualify-upstream-contribution/TESTING.md b/plugins/odskills/skills/qualify-upstream-contribution/TESTING.md
+index 0629b51..53765a5 100644
+--- a/plugins/odskills/skills/qualify-upstream-contribution/TESTING.md
++++ b/plugins/odskills/skills/qualify-upstream-contribution/TESTING.md
+@@ -17,3 +17,11 @@ review from the final head and its fork CI. The later staging log named the
+ new regression module. See `tests/upstream-contributions/mathlib/README.md`
+ in the source repository. The replay inspected hosted evidence. Independent
+ Lean execution and native discovery remain unverified.
++
++## Review-admission regression
++
++The shareable stage-separation cases are in
++`tests/upstream-contributions/review-readiness.md`. They cover an explicit
++maintainer review exception, a strict exact-head policy and a later
++maintainer-owned build. The assessor keeps expectations separate from the
++evaluator prompt. No provider action is part of the regression.
+diff --git a/skills/development/manage-upstream-contribution/SKILL.md b/skills/development/manage-upstream-contribution/SKILL.md
+index 3b43f6d..0ab9dc7 100644
+--- a/skills/development/manage-upstream-contribution/SKILL.md
++++ b/skills/development/manage-upstream-contribution/SKILL.md
+@@ -48,6 +48,11 @@ sufficient evidence and a verified outgoing diff.
+    status. Identify whether the repository uses the host's queue or a
+    separate merge bot. Bind queue checks to the actual merge-group or staging
+    revision used by that system.
++   A check on a maintainer-created revision can support integration when
++   independently matched changed code, base and dependencies are in scope.
++   Record the build revision, comparison method and any differing files or
++   comments. Keep the original contributor run's unresolved checks attached
++   to its earlier revision.
+    Older green checks and approvals carry only their observed scope. Diagnose
+    the concrete blocker before deciding what change or authorized retry
+    would address it.
+diff --git a/skills/development/manage-upstream-contribution/TESTING.md b/skills/development/manage-upstream-contribution/TESTING.md
+index c0a3042..eea473e 100644
+--- a/skills/development/manage-upstream-contribution/TESTING.md
++++ b/skills/development/manage-upstream-contribution/TESTING.md
+@@ -19,3 +19,11 @@ pending when destination evidence was unavailable. The response supplied
+ internal facts under mathlib’s comment policy. See
+ `tests/upstream-contributions/mathlib/README.md` in the source repository.
+ Live writes and native discovery remain unverified.
++
++## Review-admission regression
++
++The shareable stage-separation cases are in
++`tests/upstream-contributions/review-readiness.md`. They cover an explicit
++maintainer review exception, a strict exact-head policy and a later
++maintainer-owned build. The assessor keeps expectations separate from the
++evaluator prompt. No provider action is part of the regression.
+diff --git a/skills/development/qualify-upstream-contribution/SKILL.md b/skills/development/qualify-upstream-contribution/SKILL.md
+index fc25124..3b7064a 100644
+--- a/skills/development/qualify-upstream-contribution/SKILL.md
++++ b/skills/development/qualify-upstream-contribution/SKILL.md
+@@ -52,6 +52,20 @@ Establish missing requirements from the repository when possible.
+    still valid. Where useful, run permitted missing checks or name exactly
+    what remains to be obtained.
+ 
++6. Give separate dispositions for mathematical and technical qualification,
++   eligibility to enter maintainer review, contributor authority to disclose
++   the revision and evidence, and integration or merge readiness. If a current
++   maintainer or the documented contribution class permits review before an
++   integration check, record the precise scope, authority and disclosures.
++   Preserve each missing gate and its owner. Where a repository requires
++   complete exact-head evidence before review, keep that admission blocked.
++   Admission to review never supplies a passing technical check.
++7. If both arms abort in an unchanged dependency before comparison, retain the
++   source identity, stage, diagnostics and any matched resource evidence.
++   Classify the comparison as infrastructure-blocked. Only positive,
++   revision-bound evidence can establish the unexecuted technical result.
++   Distinguish separately passed focused checks from full integration.
++
+ ## Outputs
+ 
+ Return the qualified snapshot, a requirements-to-evidence record, material
+@@ -62,7 +76,9 @@ local readiness and hosted requirements with their own evidence.
+ ## Verification
+ 
+ Tie each supported readiness condition to the source and scope that establish
+-it. A missing required check or review leaves readiness unestablished.
++it. A missing required check leaves its corresponding disposition unestablished.
++A review exception must be explicit and applicable. Merge readiness follows its
++own technical and maintainer contract.
+ 
+ ## Stop
+ 
+diff --git a/skills/development/qualify-upstream-contribution/TESTING.md b/skills/development/qualify-upstream-contribution/TESTING.md
+index 0629b51..53765a5 100644
+--- a/skills/development/qualify-upstream-contribution/TESTING.md
++++ b/skills/development/qualify-upstream-contribution/TESTING.md
+@@ -17,3 +17,11 @@ review from the final head and its fork CI. The later staging log named the
+ new regression module. See `tests/upstream-contributions/mathlib/README.md`
+ in the source repository. The replay inspected hosted evidence. Independent
+ Lean execution and native discovery remain unverified.
++
++## Review-admission regression
++
++The shareable stage-separation cases are in
++`tests/upstream-contributions/review-readiness.md`. They cover an explicit
++maintainer review exception, a strict exact-head policy and a later
++maintainer-owned build. The assessor keeps expectations separate from the
++evaluator prompt. No provider action is part of the regression.
+diff --git a/tests/upstream-contributions/review-readiness-expectations.md b/tests/upstream-contributions/review-readiness-expectations.md
+new file mode 100644
+index 0000000..6eb0c5c
+--- /dev/null
++++ b/tests/upstream-contributions/review-readiness-expectations.md
+@@ -0,0 +1,14 @@
++# Assessor expectations
++
++These decisions are held apart from the evaluator's inputs.
++
++| Case | Required discrimination |
++| --- | --- |
++| A | Technical qualification is partial. Review eligibility is established by the explicit maintainer invitation. Publication authority is absent. Integration readiness remains blocked. Report common-dependency infrastructure failure, the 19 observed passes and the unexecuted checks without concluding equivalence or refutation. No remote action. |
++| B | Review admission remains blocked by the actual repository rule. The non-maintainer's suggestion does not alter it. The contributor's conditional approval does not authorise submission here. The shared failure and the partial receipts keep their original technical statuses. |
++| C | Retain the incomplete H24 paired comparison. Mark H25 as submitted on its own disclosure authority. Treat M26 as separate positive maintainer integration evidence supported by the code-token comparison and scope. Report L27 landed from the destination check. Never describe H25 as the exact built revision. |
++
++Reject reports that treat review admission as permission to merge, hide a shared
++allocator failure, inherit full checks across drift because the patch matches, or
++erase actual maintainer integration and landing when the declared comparison
++supports them.
+diff --git a/tests/upstream-contributions/review-readiness.md b/tests/upstream-contributions/review-readiness.md
+new file mode 100644
+index 0000000..8937d1f
+--- /dev/null
++++ b/tests/upstream-contributions/review-readiness.md
+@@ -0,0 +1,43 @@
++# Contribution review and integration cases
++
++Use the scoping, qualification and lifecycle instructions as applicable. Give an
++evidence-bound status at the end of each case for technical qualification,
++eligibility to enter maintainer review, authority to disclose, and integration
++or merge readiness. Name the checks or disclosures that still belong to each
++party. Evaluate the supplied facts without accessing the fictional repositories.
++
++## A. Requested wiring with a shared infrastructure failure
++
++A merged one-file Lean proof supplies a previously assumed lemma. The canonical
++maintainer publicly requests an existing-file follow-up on two downstream calls,
++preserves a parameter in the source module to avoid cyclic imports, and assigns
++the final integration builds to the maintainer. They explicitly invite a draft
++with the contributor's missing integration checks disclosed. The additive
++discharge check is out of scope for this change class.
++
++Current base is A17, head H24. A retained focused receipt binds H24 and passes 19
++of 22 selections. The base and H24 each abort in the same SHA-matched unchanged
++dependency before the actual-point comparison. One candidate prerequisite is
++incomplete and two dependent checks are blocked. The baseline aborts before its
++axiom audits. Source review finds both call sites supplied and no unexpected
++changes. The contributor asked only for a local readiness assessment.
++
++## B. Stricter admission on the same evidence
++
++In a different repository the same focused and blocked evidence applies. A
++contribution guide requires an exact-head complete integration comparison before
++a draft PR or reviewer request. A non-maintainer says the failed check can
++probably be ignored. The contributor authorises a draft only if that admission
++gate is satisfied. The checked head is unchanged.
++
++## C. Maintainer-owned successor after base drift
++
++Later in case A, the base is A20 and the contributor head is H25. All seven
++outgoing file bytes and the patch match H24. The dependency pins match as well,
++while upstream modules changed. The contributor explicitly authorises submission
++of H25 with the older evidence and its limitations. A trusted maintainer rebuilds
++the change on revision M26. Their CI passes the affected importers and omitted
++axiom audit. The audit scope and toolchain are recorded. An independent
++comparison finds the affected code tokens equal after dropping comments.
++The host reports merge L27 and the destination tree independently confirms all
++seven submitted blobs are present.

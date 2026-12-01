@@ -1,0 +1,831 @@
+{
+  "corpus_context": {
+    "benchmark_eligible_pairs": 74,
+    "comparison_records": 83,
+    "problem_families": 8,
+    "registered_artifacts": 124
+  },
+  "donor": {
+    "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+    "title": "Lean Kernel Workbench",
+    "tree": "b3bfaaa227bd7b49c141efa9c824780318873d62"
+  },
+  "entries": [
+    {
+      "bytes": 3586568,
+      "licence_basis": "Workbench exports with attributed Lean, SAIR and, where present, Mathlib content; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3586568,
+          "path": "publication/provenance/exports/permanent/l5-correctness-after.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "564c2f1233c428adbcfd443c803472e05ba72c78bcd5969ced1b637e0701448a"
+        }
+      ],
+      "path": "evidence/exports/permanent/l5-correctness-after.ndjson",
+      "role": "named-root Lean NDJSON export",
+      "sha256": "564c2f1233c428adbcfd443c803472e05ba72c78bcd5969ced1b637e0701448a"
+    },
+    {
+      "bytes": 5930707,
+      "licence_basis": "Workbench exports with attributed Lean, SAIR and, where present, Mathlib content; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5930707,
+          "path": "publication/provenance/exports/permanent/l5-correctness-before.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "e84f968373ae9e4514e1b5005c28b3228284056fa5af3009a2475ebc6a4fa75b"
+        }
+      ],
+      "path": "evidence/exports/permanent/l5-correctness-before.ndjson",
+      "role": "named-root Lean NDJSON export",
+      "sha256": "e84f968373ae9e4514e1b5005c28b3228284056fa5af3009a2475ebc6a4fa75b"
+    },
+    {
+      "bytes": 1151654,
+      "licence_basis": "Workbench exports with attributed Lean, SAIR and, where present, Mathlib content; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1151654,
+          "path": "publication/provenance/exports/permanent/l5-implementation.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "fa81a2720053fdfe4a343b7453c4c51b54cf870be6ecf964283a075f0d721cb5"
+        }
+      ],
+      "path": "evidence/exports/permanent/l5-implementation.ndjson",
+      "role": "named-root Lean NDJSON export",
+      "sha256": "fa81a2720053fdfe4a343b7453c4c51b54cf870be6ecf964283a075f0d721cb5"
+    },
+    {
+      "bytes": 3646587,
+      "licence_basis": "Workbench exports with attributed Lean, SAIR and, where present, Mathlib content; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3646587,
+          "path": "publication/provenance/exports/permanent/l6-correctness-after.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "45c74ed70425c3fd141209760c6254da090d8ae6616caf9e32d016e3803a98f7"
+        }
+      ],
+      "path": "evidence/exports/permanent/l6-correctness-after.ndjson",
+      "role": "named-root Lean NDJSON export",
+      "sha256": "45c74ed70425c3fd141209760c6254da090d8ae6616caf9e32d016e3803a98f7"
+    },
+    {
+      "bytes": 5994409,
+      "licence_basis": "Workbench exports with attributed Lean, SAIR and, where present, Mathlib content; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5994409,
+          "path": "publication/provenance/exports/permanent/l6-correctness-before.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "f66c282c498476583a1ec2db7fb9e2c71070bc0a39f4f527003059cb1b19f2e6"
+        }
+      ],
+      "path": "evidence/exports/permanent/l6-correctness-before.ndjson",
+      "role": "named-root Lean NDJSON export",
+      "sha256": "f66c282c498476583a1ec2db7fb9e2c71070bc0a39f4f527003059cb1b19f2e6"
+    },
+    {
+      "bytes": 1152061,
+      "licence_basis": "Workbench exports with attributed Lean, SAIR and, where present, Mathlib content; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1152061,
+          "path": "publication/provenance/exports/permanent/l6-implementation.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "dae7825c76a6ca2b9714be2ab8390421f14d9d15f63170a85df44790201bebbc"
+        }
+      ],
+      "path": "evidence/exports/permanent/l6-implementation.ndjson",
+      "role": "named-root Lean NDJSON export",
+      "sha256": "dae7825c76a6ca2b9714be2ab8390421f14d9d15f63170a85df44790201bebbc"
+    },
+    {
+      "bytes": 1312310,
+      "licence_basis": "Workbench exports with attributed Lean, SAIR and, where present, Mathlib content; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1312310,
+          "path": "publication/provenance/exports/sha256/baseline-correctness.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "6f1fa319e07a3a8909b26d8caacf670164d2d8e9bbc4696487f19944e2042b74"
+        }
+      ],
+      "path": "evidence/exports/sha256/baseline-correctness.ndjson",
+      "role": "named-root Lean NDJSON export",
+      "sha256": "6f1fa319e07a3a8909b26d8caacf670164d2d8e9bbc4696487f19944e2042b74"
+    },
+    {
+      "bytes": 1452027,
+      "licence_basis": "Workbench exports with attributed Lean, SAIR and, where present, Mathlib content; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1452027,
+          "path": "publication/provenance/exports/sha256/candidate-correctness.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "c0f162fab2e448af1d7598a6572cddaff86609c0b6c9952c8656cf9118271abb"
+        }
+      ],
+      "path": "evidence/exports/sha256/candidate-correctness.ndjson",
+      "role": "named-root Lean NDJSON export",
+      "sha256": "c0f162fab2e448af1d7598a6572cddaff86609c0b6c9952c8656cf9118271abb"
+    },
+    {
+      "bytes": 4406,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "derived record",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 11313,
+          "path": "publication/inventory/claims.jsonl",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "465b2d8073a49fa0350b92ab8e716de485be168c742b9809e2ed9e16b801bea9"
+        }
+      ],
+      "path": "evidence/measurements/adverse-observations.json",
+      "role": "selected adverse historical claim records",
+      "sha256": "5621ac4ef21a062910cff697abcee1c21bc7a154efca4fb514a1255b9a7206e7",
+      "transformation": "Select five scoped records from the donor claim ledger. Their evidence paths identify archived inputs; they are not links in the release tree."
+    },
+    {
+      "bytes": 17072,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "derived record",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 483050,
+          "path": "results/elaboration-coordinator-20261124/primecount-step_subset-repeat-v1/execute-v7/result.json",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "0d373a81f257534c041f74f0eb96bd7a2b642bbfc5ada97707000b61cef6d5d8"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 2776,
+          "path": "results/elaboration-coordinator-20261124/primecount-step_subset-repeat-v1/execute-v7/comparison-summary.json",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "0c2b629c8eaf22b0ab45a5b6a01a5974882f9e4e195fbcc0b6dfe133d7ba7b33"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 11289,
+          "path": "results/elaboration-coordinator-20261124/primecount-step_subset-repeat-v1/execute-v7/protocol.json",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "3771a45a091543f17ddfc1761effbf8deabdfcb5865267744f8955fd341e230a"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 912,
+          "path": "results/elaboration-coordinator-20261124/primecount-step_subset-repeat-v1/execute-v7/runs/aa1-primecount-l3-offset-mask-construction/lean.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "2c24b02348e64a0fd8c802c7d197ba969b19a353c1c4786dc7510eaadc0381b8"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 912,
+          "path": "results/elaboration-coordinator-20261124/primecount-step_subset-repeat-v1/execute-v7/runs/aa2-primecount-l3-offset-mask-construction/lean.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "9da529ce0cadef3f5bf256363731ab6eac0ef8a409c1a656da28e3a242be1374"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 914,
+          "path": "results/elaboration-coordinator-20261124/primecount-step_subset-repeat-v1/execute-v7/runs/a-ordinary-primecount-l3-offset-mask-construction/lean.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "ac0c5a04ce43e1d2708066ea86f0e22399bf710274c9df73a9002339d0f5fd00"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 912,
+          "path": "results/elaboration-coordinator-20261124/primecount-step_subset-repeat-v1/execute-v7/runs/b-forward-primecount-l3-offset-mask-explicit-subset/lean.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "9a090c9bec708279276f197cb827ced2fdc84b53f42ce0f70a1eea24ba1da760"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 913,
+          "path": "results/elaboration-coordinator-20261124/primecount-step_subset-repeat-v1/execute-v7/runs/b-reverse-primecount-l3-offset-mask-explicit-subset/lean.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "c2634c80d3bdd4bbfa4f0cb2a4b7acccd9e4b3a590fb657026075dd1789f8159"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 911,
+          "path": "results/elaboration-coordinator-20261124/primecount-step_subset-repeat-v1/execute-v7/runs/a-reverse-primecount-l3-offset-mask-construction/lean.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "b85039f7ac1976195f490f5306a25eef56b294cc6d03bd66f6c88f7fa3d406d9"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 217901,
+          "path": "results/elaboration-coordinator-20261124/primecount-step_subset-repeat-v1/execute-v7/runs/a-trace-primecount-l3-offset-mask-construction/lean.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "8d49969e0ef0ab1db2ec8d283e43ffd5711236251508b9ae29fdb3f4c6c77eb3"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 214285,
+          "path": "results/elaboration-coordinator-20261124/primecount-step_subset-repeat-v1/execute-v7/runs/b-trace-primecount-l3-offset-mask-explicit-subset/lean.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "c9e536a46a0a66a11f8d5a1e8ac0569304681206dfcdea609198c08837f220c0"
+        }
+      ],
+      "path": "evidence/measurements/primecount-v7.json",
+      "role": "all prime-count compile and profiler observations and recorded source bindings",
+      "sha256": "e3a22649775e8bebc78584895713dd8ec4281203e7f8440d85b2095e7d2db332",
+      "transformation": "Preserve complete numeric per-run observations, phases, exits, versions and digests. Remove host paths and separate traced runs from median inputs."
+    },
+    {
+      "bytes": 6040,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "derived record",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1032,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/replay-A-B-B-A.jsonl",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "b2bb4ef81a767ccd67f3437314dde47ea4e0c28b181f0f86723e9ae4ad1587af"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3288,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/verification-summary.json",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "fef52f988da8df22416027f82bcfd402ec382539717e70abbd29974bb9b87ca2"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 16174,
+          "path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m6/experiments/op-m6-evidence-rules-v1/report.md",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "c93b57bc52b49971be3a43e765f2f4324be1be6b78338c84a0662a8594556203"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 7256,
+          "path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m6/experiments/op-m6-evidence-rules-v1/identity.json",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "2efbd1feb887f31efe585c65d3da76357ee410119ad2c2a771061109d6eabfe0"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 791,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/replay-01-baseline.stderr.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "6489b82877c6143aa7e74f1dd268737255e1bfbc5d9863e3c601e90d7fb842a1"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 204,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/replay-01-baseline.stdout.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "805d90b1f02634f6927391f74f05eb0283c22a2300e8a35d19ac9011eefdc864"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 795,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/replay-02-candidate.stderr.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "3db18d0531ad78a4400f896e9a56dca38aa64f4b67e03d0fd055c93f7ef18f52"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 206,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/replay-02-candidate.stdout.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "344940d1eaa0373f8c5777363ed83f72c907c49e725720446fe026a00d8e0c03"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 795,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/replay-03-candidate.stderr.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "7a358710995aac8f51a253facbb69ba0435bea1adc0ac32b65006ba680294086"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 206,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/replay-03-candidate.stdout.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "d0e72db310a308fc96784d4e21fa42cd579c3bb2bf1e7eea781d4977ede446d1"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 791,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/replay-04-baseline.stderr.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "029285b47b3cb4292af5c6d943aa7e50e3c739aabffa5fcbd31bfd94cec165bb"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 204,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/replay-04-baseline.stdout.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "0587642a3a8a9b5435a69b002c5c7ca27e7d320bb4011cd994fdc56a0e2c5e95"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 0,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/baseline-fresh-check.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 0,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/candidate-fresh-check.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "path": "evidence/measurements/sha256-replay.json",
+      "role": "SHA-256 matched replay counts, root exports and proof evidence",
+      "sha256": "442ea6d63b0a1de333871d79bc2fbaac978bd3e4fc46cae2987aa59284c24bea",
+      "transformation": "Cross-check each Callgrind Ir against the original stderr, retain instrumented replay metadata, record content digests and remove host paths."
+    },
+    {
+      "bytes": 10206,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 10206,
+          "path": "publication/provenance/sources/permanent/permanent-l5-bitmask-suffix-pruning__8ef1c1b079af90ac/Submission.lean",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "8ef1c1b079af90ac3ff8efe16729fd16ff98df18f8c1b427de5a7ca470265cd3"
+        }
+      ],
+      "path": "evidence/sources/permanent/l5-a/Submission.lean",
+      "role": "complete Lean source",
+      "sha256": "8ef1c1b079af90ac3ff8efe16729fd16ff98df18f8c1b427de5a7ca470265cd3"
+    },
+    {
+      "bytes": 10886,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 10886,
+          "path": "publication/provenance/sources/permanent/permanent-l5-bitmask-suffix-pruning-omega-free__b52a06e90083d2ea/Submission.lean",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "b52a06e90083d2ea1dc63aec57398248e417bc5f4eaa3cd44efca837fff0c4dc"
+        }
+      ],
+      "path": "evidence/sources/permanent/l5-b/Submission.lean",
+      "role": "complete Lean source",
+      "sha256": "b52a06e90083d2ea1dc63aec57398248e417bc5f4eaa3cd44efca837fff0c4dc"
+    },
+    {
+      "bytes": 13367,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 13367,
+          "path": "publication/provenance/sources/permanent/permanent-l6-alternating-guard__6c6f20b88bbe62e4/Submission.lean",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "6c6f20b88bbe62e48c410b381330d488a06047e6447a5cb76b31a3629db5feee"
+        }
+      ],
+      "path": "evidence/sources/permanent/l6-a/Submission.lean",
+      "role": "complete Lean source",
+      "sha256": "6c6f20b88bbe62e48c410b381330d488a06047e6447a5cb76b31a3629db5feee"
+    },
+    {
+      "bytes": 14047,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 14047,
+          "path": "publication/provenance/sources/permanent/permanent-l6-alternating-guard-omega-free__f03d569f55d41f22/Submission.lean",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "f03d569f55d41f227963050a9ce4d3a05193847538e3c4f460884179de27846b"
+        }
+      ],
+      "path": "evidence/sources/permanent/l6-b/Submission.lean",
+      "role": "complete Lean source",
+      "sha256": "f03d569f55d41f227963050a9ce4d3a05193847538e3c4f460884179de27846b"
+    },
+    {
+      "bytes": 41458,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 41458,
+          "path": "publication/provenance/sources/primecount/primecount-l3-offset-mask-construction__0aa0cbb571d50d14/Submission.lean",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "0aa0cbb571d50d141cf4ac1895e96a4ff2bcd0b42bc73fe469dd97fb6a50eaf6"
+        }
+      ],
+      "path": "evidence/sources/primecount/a/Submission.lean",
+      "role": "complete Lean source",
+      "sha256": "0aa0cbb571d50d141cf4ac1895e96a4ff2bcd0b42bc73fe469dd97fb6a50eaf6"
+    },
+    {
+      "bytes": 42359,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 42359,
+          "path": "publication/provenance/sources/primecount/primecount-l3-offset-mask-explicit-subset__2282d1b7ab6f7bb0/Submission.lean",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "2282d1b7ab6f7bb0c9c55dec61e64bdd3ee8150d24fda53353043330f9b2aea9"
+        }
+      ],
+      "path": "evidence/sources/primecount/b/Submission.lean",
+      "role": "complete Lean source",
+      "sha256": "2282d1b7ab6f7bb0c9c55dec61e64bdd3ee8150d24fda53353043330f9b2aea9"
+    },
+    {
+      "bytes": 3194,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3194,
+          "path": "publication/provenance/sources/sha256/sha256-l1-rolling16-readable__373986685cddd293/Submission.lean",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "373986685cddd293c4a09b87ba713a84269a349e714fb99574bd9cc5c677f69e"
+        }
+      ],
+      "path": "evidence/sources/sha256/a/Submission.lean",
+      "role": "complete Lean source",
+      "sha256": "373986685cddd293c4a09b87ba713a84269a349e714fb99574bd9cc5c677f69e"
+    },
+    {
+      "bytes": 3757,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3757,
+          "path": "publication/provenance/sources/sha256/sha256-l2-rounds-k__24badab1b4033b7c/Submission.lean",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "24badab1b4033b7c92d91560f7370605f96487880793ce83055a2e9276ee7f9e"
+        }
+      ],
+      "path": "evidence/sources/sha256/b/Submission.lean",
+      "role": "complete Lean source",
+      "sha256": "24badab1b4033b7c92d91560f7370605f96487880793ce83055a2e9276ee7f9e"
+    },
+    {
+      "bytes": 3671,
+      "licence_basis": "Apache-2.0; licenses/SAIR-Lean-Kernel-Challenge.txt",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 3671,
+          "path": "evaluation/problems/permanent/Spec.lean",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403"
+        }
+      ],
+      "path": "evidence/sources/specifications/permanent/Spec.lean",
+      "role": "locked SAIR specification",
+      "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403"
+    },
+    {
+      "bytes": 1182,
+      "licence_basis": "Apache-2.0; licenses/SAIR-Lean-Kernel-Challenge.txt",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 1182,
+          "path": "evaluation/problems/permanent/config.json",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "b4e2a11fce85790956c2e34076636a1491a1b03bdef65527021f93eb27c3951f"
+        }
+      ],
+      "path": "evidence/sources/specifications/permanent/config.json",
+      "role": "locked SAIR specification policy",
+      "sha256": "b4e2a11fce85790956c2e34076636a1491a1b03bdef65527021f93eb27c3951f"
+    },
+    {
+      "bytes": 173,
+      "licence_basis": "Apache-2.0; licenses/SAIR-Lean-Kernel-Challenge.txt",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 173,
+          "path": "evaluation/problems/primecount/Spec.lean",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02"
+        }
+      ],
+      "path": "evidence/sources/specifications/primecount/Spec.lean",
+      "role": "locked SAIR specification",
+      "sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02"
+    },
+    {
+      "bytes": 1190,
+      "licence_basis": "Apache-2.0; licenses/SAIR-Lean-Kernel-Challenge.txt",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 1190,
+          "path": "evaluation/problems/primecount/config.json",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "e2c1b134041b0a3079ab1d84fd70913c6c67caafc284178d8bfed89aca007bae"
+        }
+      ],
+      "path": "evidence/sources/specifications/primecount/config.json",
+      "role": "locked SAIR specification policy",
+      "sha256": "e2c1b134041b0a3079ab1d84fd70913c6c67caafc284178d8bfed89aca007bae"
+    },
+    {
+      "bytes": 6166,
+      "licence_basis": "Apache-2.0; licenses/SAIR-Lean-Kernel-Challenge.txt",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 6166,
+          "path": "evaluation/problems/sha256/Spec.lean",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "e2046c1dc9f979d37e36fda738892db78f6847facf6e61dadabf888c09e8480e"
+        }
+      ],
+      "path": "evidence/sources/specifications/sha256/Spec.lean",
+      "role": "locked SAIR specification",
+      "sha256": "e2046c1dc9f979d37e36fda738892db78f6847facf6e61dadabf888c09e8480e"
+    },
+    {
+      "bytes": 1186,
+      "licence_basis": "Apache-2.0; licenses/SAIR-Lean-Kernel-Challenge.txt",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 1186,
+          "path": "evaluation/problems/sha256/config.json",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "13282934fc9ce2ce5bc805308002efc789b70b4688a25d0e3c19cbefd0befaad"
+        }
+      ],
+      "path": "evidence/sources/specifications/sha256/config.json",
+      "role": "locked SAIR specification policy",
+      "sha256": "13282934fc9ce2ce5bc805308002efc789b70b4688a25d0e3c19cbefd0befaad"
+    },
+    {
+      "bytes": 26,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 26,
+          "path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m5/experiments/m5-l6-gateway-op2/fresh-check-status.tsv",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "b3d26f2aa02f61574eabcb9995707a4b8125f4d7eca4cb3ca456d6b458ca2c63"
+        }
+      ],
+      "path": "evidence/verification/permanent-l6-fresh-check.tsv",
+      "role": "L6 native fresh checker exits, output byte counts and status",
+      "sha256": "b3d26f2aa02f61574eabcb9995707a4b8125f4d7eca4cb3ca456d6b458ca2c63"
+    },
+    {
+      "bytes": 227,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 227,
+          "path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m5/experiments/m5-l6-gateway-op2/A/audit.out",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "60886d64a22be98089964bb4ba10db680ffa733e8ce677abb1618c8b58169668"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 227,
+          "path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m5/experiments/m5-l6-gateway-op2/B/audit.out",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "60886d64a22be98089964bb4ba10db680ffa733e8ce677abb1618c8b58169668"
+        }
+      ],
+      "path": "evidence/verification/permanent-l6-statement-and-axioms.txt",
+      "role": "identical independently recorded L6 arm audit output",
+      "sha256": "60886d64a22be98089964bb4ba10db680ffa733e8ce677abb1618c8b58169668"
+    },
+    {
+      "bytes": 7319,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "derived record",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 9529,
+          "path": "publication/provenance/reports/smwwb49hd/m2/experiments/permanent-closure-v5/REPORT.md",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "e5e3aacaa20a96e9e7b171572a3400c66eaa43ee4bfd9bf4a38f7ca35f69c023"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 2365,
+          "path": "results/cross-problem-efficiency-20261125/member-m2-verification-v1/verification.json",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "970c410dac195e368932ebea175a57c3faeb0a499b83d207874b6c6f57263a4e"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 9554,
+          "path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m5/experiments/m5-l6-gateway-op2/measurements.json",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "9a488dc8ea128b835951f72fef9a6e7983fee91128944ae96ff4540aa5e0c329"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 227,
+          "path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m5/experiments/m5-l6-gateway-op2/A/audit.out",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "60886d64a22be98089964bb4ba10db680ffa733e8ce677abb1618c8b58169668"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 227,
+          "path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m5/experiments/m5-l6-gateway-op2/B/audit.out",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "60886d64a22be98089964bb4ba10db680ffa733e8ce677abb1618c8b58169668"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 26,
+          "path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m5/experiments/m5-l6-gateway-op2/fresh-check-status.tsv",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "b3d26f2aa02f61574eabcb9995707a4b8125f4d7eca4cb3ca456d6b458ca2c63"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 266430,
+          "path": "publication/analysis/dependencies/permanent-l5.json",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "d99b33b7013fdfa495c10a923da56c569ec0258fa273e799d7025b944b1bd0fc"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5930707,
+          "path": "publication/provenance/exports/permanent/l5-correctness-before.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "e84f968373ae9e4514e1b5005c28b3228284056fa5af3009a2475ebc6a4fa75b"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3586568,
+          "path": "publication/provenance/exports/permanent/l5-correctness-after.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "564c2f1233c428adbcfd443c803472e05ba72c78bcd5969ced1b637e0701448a"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1151654,
+          "path": "publication/provenance/exports/permanent/l5-implementation.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "fa81a2720053fdfe4a343b7453c4c51b54cf870be6ecf964283a075f0d721cb5"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 267673,
+          "path": "publication/analysis/dependencies/permanent-l6.json",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "ae0ad6d1702f68a81479dc6b5fcd2bb846b87d326ac3b54c42133895bd4276ba"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5994409,
+          "path": "publication/provenance/exports/permanent/l6-correctness-before.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "f66c282c498476583a1ec2db7fb9e2c71070bc0a39f4f527003059cb1b19f2e6"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3646587,
+          "path": "publication/provenance/exports/permanent/l6-correctness-after.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "45c74ed70425c3fd141209760c6254da090d8ae6616caf9e32d016e3803a98f7"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1152061,
+          "path": "publication/provenance/exports/permanent/l6-implementation.ndjson",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "dae7825c76a6ca2b9714be2ab8390421f14d9d15f63170a85df44790201bebbc"
+        }
+      ],
+      "path": "evidence/verification/permanent.json",
+      "role": "Permanent closure, provenance and proof evidence",
+      "sha256": "d94f07918ea3048a58623f33e849aebc3333be629bdcc3022fa54c6b7a0f58ef",
+      "transformation": "Keep named-root identities, receipt censuses, checker and control outcomes; recompute bytes and graph reachability from included exports. L5 proof acceptance is a retained report."
+    },
+    {
+      "bytes": 183,
+      "licence_basis": "Workbench material; see NOTICE.md",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 183,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/baseline-audit.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "dbabb74694037cbc628413717c69c103f1d5fc8073d5a006371bd7f6c4fc4f8c"
+        },
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 183,
+          "path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/candidate-audit.log",
+          "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+          "sha256": "dbabb74694037cbc628413717c69c103f1d5fc8073d5a006371bd7f6c4fc4f8c"
+        }
+      ],
+      "path": "evidence/verification/sha256-statement-and-axioms.txt",
+      "role": "identical SHA-256 arm statement and transitive axiom readback",
+      "sha256": "dbabb74694037cbc628413717c69c103f1d5fc8073d5a006371bd7f6c4fc4f8c"
+    },
+    {
+      "bytes": 9160,
+      "licence_basis": "Apache-2.0 licence text and upstream notices",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 9160,
+          "path": "LICENSE",
+          "repository": "leanprover/lean4",
+          "revision": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+          "sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e"
+        }
+      ],
+      "path": "licenses/Lean.txt",
+      "role": "upstream licence text",
+      "sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e"
+    },
+    {
+      "bytes": 11357,
+      "licence_basis": "Apache-2.0 licence text and upstream notices",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 11357,
+          "path": "LICENSE",
+          "repository": "leanprover-community/mathlib4",
+          "revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+        }
+      ],
+      "path": "licenses/Mathlib.txt",
+      "role": "upstream licence text",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "bytes": 11358,
+      "licence_basis": "Apache-2.0 licence text and upstream notices",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 11358,
+          "path": "LICENSE",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "path": "licenses/SAIR-Lean-Kernel-Challenge.txt",
+      "role": "upstream licence text",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ],
+  "fresh_benchmarking_performed": false,
+  "odskills_pin": "90be14e2acfd2cb33a3d6438aca0d202597be442"
+}

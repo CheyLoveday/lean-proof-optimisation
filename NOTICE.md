@@ -10,3 +10,11 @@ Lean Proof Optimisation presents research from Chey Loveday's Lean Kernel Workbe
 | Original Workbench submissions, measurements and release text | Workbench research material prepared for owner review. Rights remain with their holders. The upstream licence texts apply to the corresponding upstream material. |
 
 The [artefact manifest](evidence/manifest.json) records exact copying and derived records separately. Historical paths in that manifest identify inputs in the frozen archive. Every artefact needed to inspect the published comparisons has a repository-relative copy or a portable record here.
+
+## Theorem-first review edition
+
+The review edition retains source and evidence from the consolidated Workbench programme. The [exact origin manifest](evidence/manifest.json) gives per-file SHA-256, role and redistribution basis. The original [reader and evidence set](evidence/verification/initial-snapshot/manifest.json) keeps its own retained metadata. Historical mathematical techniques and standard results carry no priority claim.
+
+- The exact Rule 110 locked specification and the additional frozen challenge specifications and configurations are attributed to SAIR Foundation under the included [Apache 2.0 terms](licenses/SAIR-Lean-Kernel-Challenge.txt).
+- The research text, original candidate code, retained extracts, verification selections and generated figures are Workbench material prepared for private review. Rights remain with their holders.
+- The proposed changes to the ODSkills contribution packages are attributed to the existing MIT-licensed library. The exact [upstream licence](licenses/ODSkills.txt) accompanies the local patch. The contribution discussion records AI assistance and keeps public maintainer decisions attributable to their authors.

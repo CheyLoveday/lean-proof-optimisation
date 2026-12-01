@@ -1,0 +1,166 @@
+Rule110GlobalDynamics.evolve_no_orphan_01010 : ∀ (t : Nat),
+  0 < t →
+    ∀ (x : Rule110Causal.Row) (i : Int),
+      Rule110GlobalDynamics.fiveAt (Rule110Causal.evolve t x) i ≠ Rule110GlobalDynamics.orphan01010
+Rule110GlobalDynamics.iterRow_no_orphan_01010 : ∀ (t : Nat),
+  0 < t →
+    ∀ (row : List Bool),
+      row.length = 256 →
+        ∀ (i : Int),
+          Rule110GlobalDynamics.fiveAt (Rule110SpecCausal.lift256 (iterRow t row)) i ≠ Rule110GlobalDynamics.orphan01010
+Rule110GlobalDynamics.imageTail_step_eq_evolve : ∀ (G : Rule110Causal.Row → Rule110Causal.Row),
+  (∀ (y : Rule110Causal.Row), Rule110GlobalDynamics.InImage y → G y = Rule110Causal.step y) →
+    ∀ (t : Nat) (x : Rule110Causal.Row),
+      Rule110GlobalDynamics.imageTail G t (Rule110Causal.step x) = Rule110Causal.evolve (t + 1) x
+Rule110GlobalDynamics.phase_step : Rule110Causal.step Rule110GlobalDynamics.phase =
+  Rule110GlobalDynamics.shift 2 Rule110GlobalDynamics.phase
+Rule110GlobalDynamics.phase_two : Rule110Causal.evolve 2 Rule110GlobalDynamics.phase = Rule110GlobalDynamics.phase
+Rule110GlobalDynamics.phase_three : Rule110Causal.evolve 3 Rule110GlobalDynamics.phase =
+  Rule110GlobalDynamics.shift 2 Rule110GlobalDynamics.phase
+Rule110GlobalDynamics.wave_two : Rule110Causal.evolve 2 (Rule110FirstPrinciples.flipAt Rule110GlobalDynamics.phase 0) =
+  Rule110GlobalDynamics.wave
+Rule110GlobalDynamics.wave_three : Rule110Causal.evolve 3 Rule110GlobalDynamics.wave =
+  Rule110GlobalDynamics.shift 2 Rule110GlobalDynamics.wave
+Rule110GlobalDynamics.singleOne_far_left : ∀ (t : Nat) (i : Int),
+  i < -↑t → Rule110Causal.evolve t Rule110GlobalDynamics.singleOne i = false
+Rule110GlobalDynamics.singleOne_boundary : ∀ (t : Nat),
+  Rule110Causal.evolve t Rule110GlobalDynamics.singleOne (-↑t) = true
+Rule110GlobalDynamics.reduced_endpoint_influential : ∀ (t : Nat),
+  Rule110Causal.evolve t (Rule110FirstPrinciples.flipAt Rule110GlobalDynamics.phase 0) ↑(Rule110Causal.leftBound t) ≠
+    Rule110Causal.evolve t Rule110GlobalDynamics.phase ↑(Rule110Causal.leftBound t)
+Rule110GlobalDynamics.cannot_reduce_left_input_radius : ∀ (t r : Nat),
+  r < Rule110Causal.leftBound t → ¬Rule110Causal.LocalRadius (Rule110Causal.evolve t) r t
+Rule110GlobalDynamics.ordinary_endpoint_influential : ∀ (t : Nat),
+  Rule110Causal.evolve t Rule110GlobalDynamics.singleOne (-↑t) ≠ Rule110Causal.evolve t (fun x => false) (-↑t)
+Rule110GlobalDynamics.cannot_reduce_right_input_radius : ∀ (t r : Nat),
+  r < t → ¬Rule110Causal.LocalRadius (Rule110Causal.evolve t) (Rule110Causal.leftBound t) r
+Rule110GlobalDynamics.sharp_asymmetric_cone : ∀ (t : Nat),
+  Rule110Causal.LocalRadius (Rule110Causal.evolve t) (Rule110Causal.leftBound t) t ∧
+    (∀ (r : Nat), r < Rule110Causal.leftBound t → ¬Rule110Causal.LocalRadius (Rule110Causal.evolve t) r t) ∧
+      ∀ (r : Nat), r < t → ¬Rule110Causal.LocalRadius (Rule110Causal.evolve t) (Rule110Causal.leftBound t) r
+Rule110GlobalDynamics.ring_wave_three : ∀ (i : Int),
+  Rule110Causal.evolve 3 Rule110GlobalDynamics.ringWave i =
+    Rule110GlobalDynamics.shift 2 Rule110GlobalDynamics.ringWave i
+@Rule110GlobalDynamics.no_wave_translation_at_least_two : ∀ {q : Nat},
+  3 ≤ q → q < 128 → Rule110GlobalDynamics.shift (2 * ↑q) Rule110GlobalDynamics.wave ≠ Rule110GlobalDynamics.wave
+Rule110GlobalDynamics.ring_initial_two : Rule110Causal.evolve 2 Rule110GlobalDynamics.ringInitial =
+  Rule110GlobalDynamics.ringWave
+Rule110GlobalDynamics.ring_wave_blocks : ∀ (q : Nat),
+  Rule110Causal.evolve (3 * q) Rule110GlobalDynamics.ringWave =
+    Rule110GlobalDynamics.shift (2 * ↑q) Rule110GlobalDynamics.ringWave
+Rule110GlobalDynamics.ring_wave_at_mod_three : ∀ (q r : Nat),
+  Rule110Causal.evolve (3 * q + r) Rule110GlobalDynamics.ringWave =
+    Rule110GlobalDynamics.shift (2 * ↑q) (Rule110Causal.evolve r Rule110GlobalDynamics.ringWave)
+Rule110GlobalDynamics.shift_256_ringWave : Rule110GlobalDynamics.shift 256 Rule110GlobalDynamics.ringWave =
+  Rule110GlobalDynamics.ringWave
+Rule110GlobalDynamics.ring_wave_384 : Rule110Causal.evolve 384 Rule110GlobalDynamics.ringWave =
+  Rule110GlobalDynamics.ringWave
+@Rule110GlobalDynamics.ring_wave_no_short_return : ∀ {t : Nat},
+  0 < t → t < 384 → Rule110Causal.evolve t Rule110GlobalDynamics.ringWave ≠ Rule110GlobalDynamics.ringWave
+Rule110GlobalDynamics.ring_initial_386 : Rule110Causal.evolve 386 Rule110GlobalDynamics.ringInitial =
+  Rule110GlobalDynamics.ringWave
+Rule110GlobalDynamics.ringInitial_exact_cycle : Rule110GlobalDynamics.ExactCycle Rule110GlobalDynamics.ringInitial 2 384
+Rule110GlobalDynamics.lift256_ringInitialRow : Rule110SpecCausal.lift256 Rule110GlobalDynamics.ringInitialRow =
+  Rule110GlobalDynamics.ringInitial
+Rule110GlobalDynamics.ringInitialRow_exact_cycle : Rule110GlobalDynamics.ExactRingCycle
+  Rule110GlobalDynamics.ringInitialRow 2 384
+Rule110Predecessor.no_path_010k10 : ∀ (m : Nat) (q q' : Rule110Predecessor.PairState),
+  ¬Rule110Predecessor.Path (Rule110Predecessor.word010 m) q q'
+Rule110Predecessor.stepRow_ne_010k10 : ∀ (m : Nat) (x : List Bool), stepRow x ≠ Rule110Predecessor.word010 m
+Rule110Predecessor.stepRow_window_ne_010k10 : ∀ (m : Nat) (x : List Bool) (i : Nat),
+  m + 5 ≤ x.length →
+    List.map (fun j => (stepRow x).getD ((i + j) % x.length) false) (List.range (m + 5)) ≠ Rule110Predecessor.word010 m
+Rule110Predecessor.iterRow_window_ne_010k10 : ∀ (m t : Nat),
+  0 < t →
+    ∀ (row : List Bool) (i : Nat),
+      m + 5 ≤ row.length →
+        List.map (fun j => (iterRow t row).getD ((i + j) % row.length) false) (List.range (m + 5)) ≠
+          Rule110Predecessor.word010 m
+existing_evolve_no_orphan_01010 : ∀ (t : Nat),
+  0 < t →
+    ∀ (x : Rule110Causal.Row) (i : Int),
+      Rule110GlobalDynamics.fiveAt (Rule110Causal.evolve t x) i ≠ Rule110GlobalDynamics.orphan01010
+@R110.exists_stepRow_iff_closedPath : ∀ {n : Nat} (y : Fin n → Bool),
+  (∃ x, stepRow (List.ofFn x) = List.ofFn y) ↔ R110.ClosedPath y
+R110.traceNat_pos_iff : ∀ (L : List Bool), 0 < R110.traceNat L ↔ ∃ q, R110.PathEx L q q
+R110.traceNat_eq_closed : ∀ (L : List Bool), R110.traceNat L = R110.qsum fun q => R110.seg L q q
+@R110.traceNat_eq_fibre : ∀ {n : Nat},
+  0 < n → ∀ (y : Fin n → Bool), R110.traceNat (List.ofFn y) = (Rule110SpecBridge.fibre n (List.ofFn y)).length
+R110.traceNat_eq_fibre_length : ∀ (l : List Bool),
+  0 < l.length → R110.traceNat l = (Rule110SpecBridge.fibre l.length l).length
+@R110.svals_length_eq_fibre_part : ∀ {l : List Bool},
+  0 < l.length →
+    ∀ (q : R110.Q),
+      (R110.svals l q q).length =
+        (List.filter (fun x => decide (R110.pairOf l.length x = q)) (Rule110SpecBridge.fibre l.length l)).length
+@R110.walkOf_rowOf : ∀ {l : List Bool},
+  0 < l.length →
+    ∀ (q : R110.Q) {w : List R110.Q}, w ∈ R110.svals l q q → R110.walkOf l.length (R110.rowOf l.length w) = w
+@R110.rowOf_walkOf : ∀ {n : Nat} {x : List Bool}, x.length = n → R110.rowOf n (R110.walkOf n x) = x
+R110.sum_stepRow_weight : ∀ (n : Nat) (w : List Bool → Nat),
+  (List.map (fun x => w (stepRow x)) (Rule110SpecBridge.rows n)).sum =
+    (List.map (fun y => w y * (Rule110SpecBridge.fibre n y).length) (Rule110SpecBridge.rows n)).sum
+@R110.pushforward_weighted_trace : ∀ {n : Nat},
+  0 < n →
+    ∀ (w : List Bool → Nat),
+      (List.map (fun x => w (stepRow x)) (Rule110SpecBridge.rows n)).sum =
+        (List.map (fun y => w y * R110.traceNat y) (Rule110SpecBridge.rows n)).sum
+R110.sum_fibre_length : ∀ (n : Nat),
+  (List.map (fun y => (Rule110SpecBridge.fibre n y).length) (Rule110SpecBridge.rows n)).sum = 2 ^ n
+@CoupledState.nextPairs_pairsOf : ∀ {n : Nat} (x : Fin n → Bool),
+  CoupledState.nextPairs (CoupledState.pairsOf x) = CoupledState.pairsOf (R110.cycStep x)
+@CoupledState.second_nextPairs : ∀ {n : Nat} (p : Fin n → R110.Q) (i : Fin n),
+  (CoupledState.nextPairs p i).snd = rule110 (p i).fst (p i).snd (p (R110.csucc i)).snd
+@CoupledState.pairsOf_snd_injective : ∀ {n : Nat} {x y : Fin n → Bool},
+  (∀ (i : Fin n), (CoupledState.pairsOf x i).snd = (CoupledState.pairsOf y i).snd) → x = y
+@CoupledState.label_pairsOf : ∀ {n : Nat} (x : Fin n → Bool) (i : Fin n),
+  CoupledState.label (CoupledState.pairsOf x) i = R110.cycStep x i
+'Rule110GlobalDynamics.evolve_no_orphan_01010' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.iterRow_no_orphan_01010' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.imageTail_step_eq_evolve' depends on axioms: [propext]
+'Rule110GlobalDynamics.phase_step' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.phase_two' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.phase_three' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.wave_two' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.wave_three' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.singleOne_far_left' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.singleOne_boundary' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.reduced_endpoint_influential' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.cannot_reduce_left_input_radius' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.ordinary_endpoint_influential' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.cannot_reduce_right_input_radius' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.sharp_asymmetric_cone' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.ring_wave_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule110GlobalDynamics.no_wave_translation_at_least_two' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.ring_initial_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule110GlobalDynamics.ring_wave_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule110GlobalDynamics.ring_wave_at_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule110GlobalDynamics.shift_256_ringWave' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.ring_wave_384' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule110GlobalDynamics.ring_wave_no_short_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule110GlobalDynamics.ring_initial_386' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule110GlobalDynamics.ringInitial_exact_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule110GlobalDynamics.lift256_ringInitialRow' depends on axioms: [propext, Quot.sound]
+'Rule110GlobalDynamics.ringInitialRow_exact_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule110Predecessor.no_path_010k10' depends on axioms: [propext]
+'Rule110Predecessor.stepRow_ne_010k10' depends on axioms: [propext, Quot.sound]
+'Rule110Predecessor.stepRow_window_ne_010k10' depends on axioms: [propext, Quot.sound]
+'Rule110Predecessor.iterRow_window_ne_010k10' depends on axioms: [propext, Quot.sound]
+'existing_evolve_no_orphan_01010' depends on axioms: [propext, Quot.sound]
+'R110.exists_stepRow_iff_closedPath' depends on axioms: [propext, Quot.sound]
+'R110.traceNat_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R110.traceNat_eq_closed' depends on axioms: [propext, Quot.sound]
+'R110.traceNat_eq_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R110.traceNat_eq_fibre_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R110.svals_length_eq_fibre_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R110.walkOf_rowOf' depends on axioms: [propext, Quot.sound]
+'R110.rowOf_walkOf' depends on axioms: [propext, Quot.sound]
+'R110.sum_stepRow_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R110.pushforward_weighted_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R110.sum_fibre_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledState.nextPairs_pairsOf' depends on axioms: [propext, Quot.sound]
+'CoupledState.second_nextPairs' depends on axioms: [propext, Quot.sound]
+'CoupledState.pairsOf_snd_injective' depends on axioms: [propext, Quot.sound]
+'CoupledState.label_pairsOf' depends on axioms: [propext, Quot.sound]
+
+[exit 0]

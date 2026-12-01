@@ -1,0 +1,29 @@
+{
+  "claim": {
+    "claim_id": "bulk-raw-retrieval-gap",
+    "evidence": [
+      "provenance/raw-snapshot-index.json",
+      "inventory/missing_evidence.jsonl",
+      "provenance/raw-snapshot-20261127-retry-03.jsonl.gz",
+      "provenance/raw-scan-jmwyzbsx7-progress.log"
+    ],
+    "limitations": [
+      "a content hash does not supply download access",
+      "the indexed unique content amount is 6,451,017,382 bytes; caches and generated dependencies are excluded",
+      "after finalization repair, unavailable per-kind skip statistics are null, not zero"
+    ],
+    "mathematical_statement": "artifact availability boundary, not a Lean numerical result",
+    "mechanism": "deduplicated SHA-256 evidence inventory and deterministic compressed metadata, without deletion or indiscriminate upload",
+    "statement": "The retained snapshot indexes 153,564 unique content objects and 291,247 aliases. It is a local-content inventory, not proof that every byte is remotely archived.",
+    "status": "registered-incomplete-remote-archive"
+  },
+  "derivation": "Selected historical claim ledger row. Evidence paths within the row point into the frozen research donor.",
+  "donor_origins": [
+    {
+      "bytes": 11313,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "publication/inventory/claims.jsonl",
+      "sha256": "465b2d8073a49fa0350b92ab8e716de485be168c742b9809e2ed9e16b801bea9"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "kind": "portable historical evidence summary",
+  "corpus_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+  "notes": [
+    "Historical results only. Native leanchecker --fresh reports original module checks. Independent checker coverage is not inferred.",
+    "Public-root axiom sets and declaration-level audits are distinguished. A source-bound module check is not a separate per-declaration export.",
+    "Original receipt locations are private provenance; this file records scoped outcomes and source identities without private filesystem paths."
+  ],
+  "sources": {
+    "official": {
+      "family": "mertens",
+      "published_source": "evidence/theorem-sources/families/mertens/official/Submission.lean",
+      "bytes": 819,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/mertens/candidates/mertens-000-official/Submission.lean",
+      "source_sha256": "8e2890506e0449cdfecdb5f9f4c41ad7cc856c8c9dd8258ac6314aa069976dee",
+      "specification": {
+        "path": "evidence/sources/specifications/mertens/Spec.lean",
+        "sha256": "b6280d62b9b46e2c22d6df74545486702bcdee5606045c60ce6a1328de7ee645",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "odd-half-succ": {
+      "family": "mertens",
+      "published_source": "evidence/theorem-sources/families/mertens/odd-half-succ/Submission.lean",
+      "bytes": 8655,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/mertens/candidates/mertens-l2-odd-half-succ-induction/Submission.lean",
+      "source_sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9",
+      "specification": {
+        "path": "evidence/sources/specifications/mertens/Spec.lean",
+        "sha256": "b6280d62b9b46e2c22d6df74545486702bcdee5606045c60ce6a1328de7ee645",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "odd-half-filter": {
+      "family": "mertens",
+      "published_source": "evidence/theorem-sources/families/mertens/odd-half-filter/Submission.lean",
+      "bytes": 8540,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/mertens/candidates/mertens-l2-odd-half-filter-cancellation/Submission.lean",
+      "source_sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77",
+      "specification": {
+        "path": "evidence/sources/specifications/mertens/Spec.lean",
+        "sha256": "b6280d62b9b46e2c22d6df74545486702bcdee5606045c60ce6a1328de7ee645",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "per-value-2adic": {
+      "family": "mertens",
+      "published_source": "evidence/theorem-sources/families/mertens/per-value-2adic/Submission.lean",
+      "bytes": 3997,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/mertens/candidates/mertens-l3-per-value-2adic/Submission.lean",
+      "source_sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85",
+      "specification": {
+        "path": "evidence/sources/specifications/mertens/Spec.lean",
+        "sha256": "b6280d62b9b46e2c22d6df74545486702bcdee5606045c60ce6a1328de7ee645",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    }
+  },
+  "proof_receipts": {
+    "odd-half-succ": {
+      "scope": "Historical strict compilation and native fresh check of the exact module. Axioms audited on the public roots.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/mertens/odd-half-succ/Submission.lean",
+      "source_sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/stage1-baselines/mertens-odd-half-succ-induction/proof-gate/proof-gate.json",
+          "sha256": "5ae90ba663a12df1c058ec6679dcab8d1ecb0fe147951e7699aa5b8fe04d9cf0",
+          "bytes": 2227
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n : Nat, Submission.impl n = mertensSpec n"
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": [
+        "The derived sums agree on n = 0..20. A bare-rfl diagnostic for the full-range source at n = 2 required explicit unfolding."
+      ]
+    },
+    "odd-half-filter": {
+      "scope": "Historical strict compilation and native fresh check of the exact module. Axioms audited on the public roots.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/mertens/odd-half-filter/Submission.lean",
+      "source_sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/stage1-baselines/mertens-odd-half-filter-cancellation/proof-gate/proof-gate.json",
+          "sha256": "53373a9304c1a3657b7213c835986f40e7d47fe2a610f728719f024bef959767",
+          "bytes": 2262
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n : Nat, Submission.impl n = mertensSpec n"
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": [
+        "The derived sums agree on n = 0..20. A bare-rfl diagnostic for the full-range source at n = 2 required explicit unfolding."
+      ]
+    },
+    "per-value-2adic": {
+      "scope": "Historical strict compilation and native fresh check of the exact module. Axioms audited on the public roots.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/mertens/per-value-2adic/Submission.lean",
+      "source_sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/stage1-baselines/mertens-per-value-2adic/proof-gate/proof-gate.json",
+          "sha256": "7ef1b2c9497a7e47be0b5a36281a37d7f6aa9812b09979f9c681e37bf7dbda2e",
+          "bytes": 2396
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n : Nat, Submission.impl n = mertensSpec n"
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": [
+        "The derived sums agree on n = 0..20. A bare-rfl diagnostic for the full-range source at n = 2 required explicit unfolding."
+      ]
+    }
+  }
+}

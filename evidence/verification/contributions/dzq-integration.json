@@ -1,0 +1,123 @@
+{
+  "kind": "Derived contribution evidence and local comparison",
+  "frozen_test": {
+    "base": "1292c391c639ed9de90a6190209ac99e24458d37",
+    "head": "dcdeba93c47936a06e4f8271a7fbf8fa54dd2754",
+    "tree": "ae5520bdce9494742a74735c6d48df1982aba492",
+    "receipt_sha256": "ae0bd5ad708c933b8bf90093cb46b2ca3185445f69737b6b4b3155fd187623e7",
+    "run_id": "20e5ccedb2a4dc709877fc7c5eb42fed",
+    "baseline_summary_sha256": "a7138dacee00457bd4f1cf2746c5867f0cea7ee394613490d5f3e8aaf25f5fa7",
+    "status": "BLOCKED",
+    "focused_candidate_checks": {
+      "passed": 19,
+      "incomplete": 1,
+      "blocked": 2
+    },
+    "blocking_source_sha256": "3bc00782050681554187720b31087914ab979f05be620db94f938c51f01bb36f",
+    "baseline_failure": "std::bad_alloc",
+    "candidate_failure": "Lean allocator abort, exit 134",
+    "blocked_obligations": [
+      "CalPointActual build on the frozen candidate",
+      "actual_pointHalf axiom audit on the frozen candidate",
+      "full frozen baseline versus candidate axiom/signature comparison"
+    ],
+    "receipt_scope": "Retained receipt identity and source patch checked. Retained inspection reports partial focused execution. No new Lean execution; the current generic receipt reader rejected the older request layout."
+  },
+  "maintainer_scope": {
+    "request": "https://github.com/Deicyde/diophantine-z-q/pull/249#issuecomment-7230295530",
+    "policy": [
+      {
+        "source": "https://github.com/Deicyde/diophantine-z-q/blob/1292c391c639ed9de90a6190209ac99e24458d37/CONTRIBUTING.md",
+        "sha256": "864710c3e0b1314aad8bae0bac5388a8444cf29cb8d0cb6da8f503d99b7c1e06"
+      },
+      {
+        "source": "https://github.com/Deicyde/diophantine-z-q/blob/1292c391c639ed9de90a6190209ac99e24458d37/docs/one-proof/CONTRIBUTING.md",
+        "sha256": "b1014bdbe64e32095c0221a570d4a61fe4d5f1643ce93056cdad6a335269aa95"
+      },
+      {
+        "source": "https://github.com/Deicyde/diophantine-z-q/blob/1292c391c639ed9de90a6190209ac99e24458d37/.github/pull_request_template.md",
+        "sha256": "3f63e7aba4615e0aa3e622601ba13f0d79f2e601acebf6e3637aefaabe554a26"
+      },
+      {
+        "source": "https://github.com/Deicyde/diophantine-z-q/blob/1292c391c639ed9de90a6190209ac99e24458d37/.github/workflows/contrib-discharges.yml",
+        "sha256": "8fa9bbabec97fd41316180e46cce76391a5da21e0c4bacf667ba298213587b99"
+      }
+    ],
+    "authority": "Existing-file wiring explicitly requested after #249. Keep Resolution parameterised. Maintainers own the integration run. Hosted discharge check is out of scope for the wiring change."
+  },
+  "drift": {
+    "review_base": "d415070d49e1e41fc9d3cee5fa6f808b51cbc473",
+    "review_head": "3e306f7899ae04ec108710e8f495411431cd701d",
+    "outgoing_patch_sha256": "7a152b891d577604d1bb8969a7a4d0ef0b47dda49079f4a5ea88e27ae243e243",
+    "changed_files": [
+      {
+        "path": "ZInQKernel/Contrib/OneProof/RC/Wiring/CalPointBlockZ.lean",
+        "frozen_and_rebased_sha256": "8d6b7fb4a5166db3556ee4ade5177110ee2d0952b54b3c0bd320aa4029bd9d1c",
+        "maintainer_build_sha256": "85a5419cd686d30d077e29aae2a3922b79f4407304f2826787a6dec76c13a060",
+        "landed_sha256": "8d6b7fb4a5166db3556ee4ade5177110ee2d0952b54b3c0bd320aa4029bd9d1c",
+        "maintainer_comment_stripped_token_comparison": "passed"
+      },
+      {
+        "path": "ZInQKernel/Contrib/OneProof/RC/Wiring/CalPointKmIdent.lean",
+        "frozen_and_rebased_sha256": "d0932766835506b02e006cb0d5a510c293cfd6b21f838956389d03dc7e81c620",
+        "maintainer_build_sha256": "6f4d08f8d8936c3072f90ba103e3f3273d604ae19688a2cfa809d44d55417497",
+        "landed_sha256": "d0932766835506b02e006cb0d5a510c293cfd6b21f838956389d03dc7e81c620",
+        "maintainer_comment_stripped_token_comparison": "passed"
+      },
+      {
+        "path": "ZInQKernel/Contrib/OneProof/RC/Wiring/CalibrationLeafLit.lean",
+        "frozen_and_rebased_sha256": "8d13e94d5816a3647d002c6d04e03c3d47e01e6204cf3b56dd5095e47b7cab8e",
+        "maintainer_build_sha256": "8cd70427ccf8f1019af311db27273aae53fd7b3512f09710f96ac92a60bb6539",
+        "landed_sha256": "8d13e94d5816a3647d002c6d04e03c3d47e01e6204cf3b56dd5095e47b7cab8e",
+        "maintainer_comment_stripped_token_comparison": "passed"
+      },
+      {
+        "path": "ZInQKernel/Contrib/OneProof/RC/Wiring/CalibrationLeafLitMin.lean",
+        "frozen_and_rebased_sha256": "02f6ecf4a763673b8e7eb102a16772e818fd135f04a031affd7d05ebc2fc7b9f",
+        "maintainer_build_sha256": "2797b9ab5b98610bdbbcc2d87ae33eb6a4cc8d8e7e23b1e3b05c55110e0e1344",
+        "landed_sha256": "02f6ecf4a763673b8e7eb102a16772e818fd135f04a031affd7d05ebc2fc7b9f",
+        "maintainer_comment_stripped_token_comparison": "passed"
+      },
+      {
+        "path": "ZInQKernel/Contrib/OneProof/RC/Wiring/KmIdentBlock.lean",
+        "frozen_and_rebased_sha256": "1175d163864035c405c34147a232bb6b5f66b1e0f2e4672437ec1d2eebfe5381",
+        "maintainer_build_sha256": "5346d3c085619644f2c72ee54fe6b2c819b6797c4d39f61fcb3fa4d91b3a0954",
+        "landed_sha256": "1175d163864035c405c34147a232bb6b5f66b1e0f2e4672437ec1d2eebfe5381",
+        "maintainer_comment_stripped_token_comparison": "passed"
+      },
+      {
+        "path": "ZInQKernel/Contrib/OneProof/RC/Wiring/KmIdentLeaf.lean",
+        "frozen_and_rebased_sha256": "654e88ab2079f703d69e0355a8b98db5938096cf9432b137621e724068d83ca2",
+        "maintainer_build_sha256": "e4a7ec8e487965ac5fad9f433494a75f5f1f3f535a27acf26f11fd45ee10c6e1",
+        "landed_sha256": "654e88ab2079f703d69e0355a8b98db5938096cf9432b137621e724068d83ca2",
+        "maintainer_comment_stripped_token_comparison": "passed"
+      },
+      {
+        "path": "ZInQKernel/Contrib/OneProof/RC/Wiring/KmIdentPinned.lean",
+        "frozen_and_rebased_sha256": "058a0b820641273d6ac1fa2602cb3e5021960117b19e240ffc05a5e6782e9892",
+        "maintainer_build_sha256": "f1f3404f5d9f3d741261ffde8de41a3ce47d72fddb509834f450cc6bdca3d45c",
+        "landed_sha256": "058a0b820641273d6ac1fa2602cb3e5021960117b19e240ffc05a5e6782e9892",
+        "maintainer_comment_stripped_token_comparison": "passed"
+      }
+    ],
+    "pins_equal": true
+  },
+  "hosted": {
+    "head": "d706d536cf4bbc112746bd9d73bf4fceda22eeb2",
+    "job": "https://github.com/Deicyde/diophantine-z-q/actions/runs/46276928112",
+    "conclusion": "success",
+    "scope": "24 importing modules, including CalPointActual, plus OneProof.Main and OneProof.Discharges; ten reported transitive axiom audits",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "merged": "58a6fe6eeb4ea58079593120f67dfb46835a728c",
+    "merge_confirmation": "https://github.com/Deicyde/diophantine-z-q/pull/267#issuecomment-7294842390",
+    "observed_upstream_main": "2aa728fc741ab9e8280ffca8b9084966cb3f2ada",
+    "merge_ancestor_of_observed_main": true,
+    "review_status": "MERGED",
+    "frozen_contributor_integration_status": "BLOCKED",
+    "maintainer_confirmation": "https://github.com/Deicyde/diophantine-z-q/pull/267#issuecomment-7258925836"
+  }
+}

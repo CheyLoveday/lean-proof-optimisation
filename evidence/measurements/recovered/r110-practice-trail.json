@@ -1,0 +1,56 @@
+{
+  "derivation": "Retained hosted display observations and checked local source bindings. The 028 result has no run number or verified evaluator identity.",
+  "donor_origins": [
+    {
+      "bytes": 3006,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/r110-recent-profiling/practice-result.json",
+      "sha256": "29b28f7b9a1c7c3dff13b43f0c7d81bb3fd7d18ce86494287518cc4a713c694d"
+    },
+    {
+      "bytes": 2153,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/r110-032-latest-practice/receipt.json",
+      "sha256": "7c2c122952109d02bc1989e4d82abe6ceb6d1b83e2e616cf0a3fc7117e07cc74"
+    }
+  ],
+  "limitations": [
+    "These are reported practice totals. 028 has no remote run number and its current record does not cryptographically bind an upload. Earlier contract equivalence is unavailable."
+  ],
+  "receipts": [
+    {
+      "bytes": 3006,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/r110-recent-profiling/practice-result.json",
+      "public_path": "evidence/measurements/recovered/r110-practice/028.json",
+      "sha256": "29b28f7b9a1c7c3dff13b43f0c7d81bb3fd7d18ce86494287518cc4a713c694d"
+    },
+    {
+      "bytes": 2153,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/r110-032-latest-practice/receipt.json",
+      "public_path": "evidence/measurements/recovered/r110-practice/032.json",
+      "sha256": "7c2c122952109d02bc1989e4d82abe6ceb6d1b83e2e616cf0a3fc7117e07cc74"
+    }
+  ],
+  "sources": {
+    "028": {
+      "bytes": 332729,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "problems/ca-rule110/candidates/r110-028-byte-tree-direct-positive/Submission.lean",
+      "public_path": "evidence/sources/rule110-experiments/028/Submission.lean",
+      "sha256": "c6e792a8886bc645042b986c99018ab2239800059df739d0a77a17a775343cff"
+    },
+    "032": {
+      "bytes": 347847,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "problems/ca-rule110/candidates/r110-032-reverse-gather-direct-positive/Submission.lean",
+      "public_path": "evidence/sources/rule110-experiments/032/Submission.lean",
+      "sha256": "41b71e3dde0d58928fbc73ea667917609947ae3643e97bd4730531526c0d3651"
+    }
+  },
+  "totals": {
+    "028": 3636574,
+    "032": 3402805
+  }
+}

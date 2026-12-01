@@ -1,0 +1,70 @@
+{
+  "schema": "r110-032-practice-receipt-v1",
+  "run": 1327,
+  "candidate_id": "r110-032-reverse-gather-direct-positive",
+  "ui_candidate_label": "r110-032-reverse-gather",
+  "local_source_sha256": "41b71e3dde0d58928fbc73ea667917609947ae3643e97bd4730531526c0d3651",
+  "uploaded_lean_digest_exposed": false,
+  "source_attribution": "Named-run association checked against local frozen source; not a cryptographic uploaded-byte proof",
+  "status": "accepted",
+  "groups_completed": 3,
+  "measurement_kind": "public_practice_only_not_official",
+  "aggregate_three_public_cases": 3402805,
+  "cases": [
+    {
+      "group": "C1",
+      "steps": 2,
+      "input": 12551916119,
+      "median_instructions": 878218,
+      "median_wall_ms": 0.084991,
+      "attempt_instructions": [
+        878218,
+        893338,
+        877614
+      ]
+    },
+    {
+      "group": "C2",
+      "steps": 4,
+      "input": 18550129185,
+      "median_instructions": 1071173,
+      "median_wall_ms": 0.092595,
+      "attempt_instructions": [
+        1071173,
+        1071552,
+        1063468
+      ]
+    },
+    {
+      "group": "C3",
+      "steps": 8,
+      "input": 34820276714,
+      "median_instructions": 1453414,
+      "median_wall_ms": 0.11099,
+      "attempt_instructions": [
+        1453414,
+        1452801,
+        1454900
+      ]
+    }
+  ],
+  "overall_displayed_peak_memory_mib": 89.8,
+  "elapsed_seconds": 42.151,
+  "created_utc": "2026-11-19T08:56:07Z",
+  "completed_utc": "2026-11-19T08:56:49Z",
+  "solution_revision": 1,
+  "measurement_protocol": "KTP/3",
+  "evaluation_contract": "ddd9cae8db44a2ace1adea86e908263087aae499",
+  "comparison_to_028_practice": {
+    "old_three_case_sum": 3636574,
+    "saved_instructions": 233769,
+    "change_percent": -6.428275624255142
+  },
+  "official_evaluation": "absent",
+  "official_rank": null,
+  "official_computation_instructions": null,
+  "receipt_sha256": "d39cd6f226e03b5a023edcda32529e69f20e3ebc949a94e8fe4122b81e2826c4",
+  "leaderboard_sha256": "f6c153ab105d757d48069d146027aab51bca191c6b552d4d5343d29da9688933",
+  "submissions_through_utc": "2026-11-19T00:00:00Z",
+  "leaderboard_published_utc": "2026-11-19T08:28:00Z"
+}

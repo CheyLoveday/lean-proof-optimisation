@@ -1,0 +1,5 @@
+'R110Compression.iter_preserves' does not depend on any axioms
+'R110Compression.map_iter_on' does not depend on any axioms
+'R110Compression.decode_iter_on' does not depend on any axioms
+'R110Compression.observe_iter_on' does not depend on any axioms
+'R110Compression.decoded_state_forces_injective' does not depend on any axioms

@@ -1,0 +1,126 @@
+{
+  "scope": "Finite computational controls using independently encoded local Rule 110, no Lean execution",
+  "command": "python3 evidence/theorem-sources/rule110/finite_controls.py",
+  "compiled_lean_gate": "NOT_RUN",
+  "extinction": {
+    "carrier_input_sites": {
+      "1": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "2": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "3": [
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "compared_output_sites": {
+      "1": [
+        -1,
+        0,
+        1
+      ],
+      "2": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "3": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "compared_context_counts": {
+      "1": 32,
+      "2": 512,
+      "3": 8192
+    },
+    "extinction_context_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 16
+    },
+    "exact_three_step_contexts": [
+      "0101110100000",
+      "0101110100001",
+      "0101110100010",
+      "0101110100011",
+      "0101111100000",
+      "0101111100001",
+      "0101111100010",
+      "0101111100011",
+      "1101110100000",
+      "1101110100001",
+      "1101110100010",
+      "1101110100011",
+      "1101111100000",
+      "1101111100001",
+      "1101111100010",
+      "1101111100011"
+    ],
+    "wildcard_pattern": "?10111?1000??",
+    "adverse_control_context": "0101100100000"
+  },
+  "width_8_cyclic_image": {
+    "input_rows": 256,
+    "distinct_output_rows": 154,
+    "rows_avoiding_01010": 206,
+    "counterexamples_to_converse": 52
+  },
+  "affine_obstruction": {
+    "two_step_anf_top_degree_5_coefficient": 1,
+    "one_step_image_5_window_count": 31,
+    "fourth_parity_of_cubes_e_1_a_1_b_0": [
+      1,
+      1,
+      0
+    ]
+  },
+  "fold": {
+    "widths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "rows_checked": 2046,
+    "all_one_modulus_distinction_checked": true
+  }
+}

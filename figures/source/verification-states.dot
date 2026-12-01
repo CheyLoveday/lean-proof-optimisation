@@ -1,0 +1,18 @@
+digraph VerificationStates {
+  graph [rankdir=LR, bgcolor="#ffffff", fontname="Helvetica", pad="0.25", nodesep="0.36", ranksep="0.58", labelloc=t, label="odProof verification decisions for the selected source packages", fontsize=19, fontcolor="#173043"];
+  node [shape=box, style="rounded,filled", fillcolor="#e8f2f4", color="#648895", fontcolor="#172d3a", fontname="Helvetica", fontsize=13, margin="0.13,0.10"];
+  edge [color="#4b6670", fontcolor="#364f5a", fontname="Helvetica", fontsize=11];
+
+  freeze [label="Freeze source, roots,\ntoolchain and policy"];
+  build [label="Build and export\nReconcile declaration coverage"];
+  check [label="Six checker outcomes\nStrict transitive axiom audit"];
+  receipt [label="Retain evidence\nConfirm cleanup and reinspect"];
+  result [label="Scoped verification result\nTwo new packages passed", fillcolor="#d7efe7"];
+  failed [label="Retain failure or missing evidence\nUnexecuted stages remain open", fillcolor="#fff1d5", color="#9b732c"];
+  compare [label="Independent reference comparison\nSeparate gate, unrun here", style="rounded,filled,dashed", fillcolor="#f1f3f4"];
+
+  freeze -> build -> check -> receipt -> result;
+  build -> failed [label="blocked / failed"];
+  check -> failed [label="blocked / failed"];
+  freeze -> compare [style=dashed, label="reference plan"];
+}

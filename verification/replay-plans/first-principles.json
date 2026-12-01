@@ -1,0 +1,111 @@
+{
+  "id": "first_principles",
+  "donor_revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "odproof_commit": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "sources": [
+    {
+      "path": "evidence/theorem-sources/rule110/Spec.lean",
+      "module": "Spec",
+      "sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0"
+    },
+    {
+      "path": "evidence/theorem-sources/rule110/first-principles/Rule110CausalCones.lean",
+      "module": "Rule110CausalCones",
+      "sha256": "6c3371e594cc8c53c335d4e45d1c13050b4fef0cff15654b6301ad921310d17c"
+    },
+    {
+      "path": "evidence/theorem-sources/rule110/first-principles/Rule110DamageMemory.lean",
+      "module": "Rule110DamageMemory",
+      "sha256": "efea90c91339ab3725f6b21adcf04dac2d2463f143f3731ae9985551eaa4c647"
+    },
+    {
+      "path": "evidence/theorem-sources/rule110/first-principles/Rule110LocalCalculus.lean",
+      "module": "Rule110LocalCalculus",
+      "sha256": "7fa1c0c0ccdc5e64b449ecb3ed4d1843c24d2015b2f46564f8496261a9d1f1f7"
+    },
+    {
+      "path": "evidence/theorem-sources/rule110/first-principles/Rule110SpecCausal.lean",
+      "module": "Rule110SpecCausal",
+      "sha256": "6b35b2ac4af31695cb614c77d16ac046d13dd885e38ea7ac6e68a09a3692fffb"
+    }
+  ],
+  "targets": [
+    {
+      "theorem_id": "rule110.Rule110FirstPrinciples.damage_identity",
+      "declaration": "Rule110FirstPrinciples.damage_identity",
+      "historical_statement": "theorem damage_identity (l c r dl dc dr : Bool) :\n    Bool.xor (rule110 l c r)\n      (rule110 (Bool.xor l dl) (Bool.xor c dc) (Bool.xor r dr)) =\n        Bool.xor (tangent l c r dl dc dr)\n          (nonlinear l c r dl dc dr)",
+      "historical_axiom_status": {
+        "status": "Historical transitive audit",
+        "axioms": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "theorem_id": "rule110.Rule110Causal.single_flip_influence_bounds",
+      "declaration": "Rule110Causal.single_flip_influence_bounds",
+      "historical_statement": "theorem single_flip_influence_bounds (x : Row) (j : Int) (t : Nat) (i : Int)\n    (hne : evolve t x i \u2260 evolve t (Rule110FirstPrinciples.flipAt x j) i) :\n    j - (t : Int) \u2264 i \u2227 i \u2264 j + (leftBound t : Int)",
+      "historical_axiom_status": {
+        "status": "Historical transitive audit",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "theorem_id": "rule110.Rule110Damage.one_flip_persists_two_global",
+      "declaration": "Rule110Damage.one_flip_persists_two_global",
+      "historical_statement": "theorem one_flip_persists_two_global (x : InfiniteRow) (j : Int) :\n    stepInfinite (stepInfinite x) (j - 2) \u2260\n        stepInfinite (stepInfinite (flipAt x j)) (j - 2) \u2228\n    stepInfinite (stepInfinite x) (j - 1) \u2260\n        stepInfinite (stepInfinite (flipAt x j)) (j - 1) \u2228\n    stepInfinite (stepInfinite x) j \u2260\n        stepInfinite (stepInfinite (flipAt x j)) j \u2228\n    stepInfinite (stepInfinite x) (j + 1) \u2260\n        stepInfinite (stepInfinite (flipAt x j)) (j + 1) \u2228\n    stepInfinite (stepInfinite x) (j + 2) \u2260\n        stepInfinite (stepInfinite (flipAt x j)) (j + 2)",
+      "historical_axiom_status": {
+        "status": "Historical transitive audit",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "theorem_id": "rule110.Rule110Damage.spec_single_flip_annihilates_three",
+      "declaration": "Rule110Damage.spec_single_flip_annihilates_three",
+      "historical_statement": "theorem spec_single_flip_annihilates_three :\n    iterRow 3 (rowOfNat256 annihilationA) = iterRow 3 (rowOfNat256 annihilationB)",
+      "historical_axiom_status": {
+        "status": "Historical transitive audit",
+        "axioms": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "theorem_id": "rule110.Rule110SpecCausal.iterRow_getD_eq_of_window",
+      "declaration": "Rule110SpecCausal.iterRow_getD_eq_of_window",
+      "historical_statement": "theorem iterRow_getD_eq_of_window (t : Nat) (rowA rowB : List Bool) (k : Nat)\n    (hlenA : rowA.length = 256) (hlenB : rowB.length = 256) (hk : k < 256)\n    (h : \u2200 j : Int, (k : Int) - (leftBound t : Int) \u2264 j \u2192\n      j \u2264 (k : Int) + (t : Int) \u2192 lift256 rowA j = lift256 rowB j) :\n    (iterRow t rowA).getD k false = (iterRow t rowB).getD k false",
+      "historical_axiom_status": {
+        "status": "Historical transitive audit",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    }
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "requested_checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "requested_comparison": "proof-only check of exact historical source. No independent specification project was selected.",
+  "controls": {
+    "scope": "Named historical negative theorem stays separately bound if selected. Hash mismatch and changed-package controls are offline checks.",
+    "axiom_free": []
+  }
+}

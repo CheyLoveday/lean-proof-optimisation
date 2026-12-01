@@ -1,0 +1,27 @@
+{
+  "claim": {
+    "claim_id": "publication-controlled-benchmark-pending",
+    "evidence": [
+      "benchmarks/manifests/cohort.json",
+      "LIMITATIONS.md",
+      "METHODOLOGY.md"
+    ],
+    "limitations": [
+      "all original/stable/RC compile, checking and measurement outcomes remain unexecuted in this consolidation",
+      "no claim is derived solely from source or certificate size"
+    ],
+    "mathematical_statement": "public interfaces and permitted axiom sets are checked within each selected toolchain before any effect is reported",
+    "mechanism": "run only recovered existing pairs through explicit source, statement, axiom, fresh-checker and equivalence gates",
+    "statement": "Cross-version transfer and relative payoff remain to be established by fresh measurements under the owner’s controlled Linux protocols.",
+    "status": "hypothesis-awaiting-owner-measurements"
+  },
+  "derivation": "Selected historical claim ledger row. Evidence paths within the row point into the frozen research donor.",
+  "donor_origins": [
+    {
+      "bytes": 11313,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "publication/inventory/claims.jsonl",
+      "sha256": "465b2d8073a49fa0350b92ab8e716de485be168c742b9809e2ed9e16b801bea9"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "kind": "portable historical evidence summary",
+  "corpus_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+  "notes": [
+    "Historical results only. Native leanchecker --fresh reports original module checks. Independent checker coverage is not inferred.",
+    "Public-root axiom sets and declaration-level audits are distinguished. A source-bound module check is not a separate per-declaration export.",
+    "Original receipt locations are private provenance; this file records scoped outcomes and source identities without private filesystem paths."
+  ],
+  "sources": {
+    "fd": {
+      "family": "fibonacci",
+      "published_source": "evidence/theorem-sources/families/fibonacci/fd/Submission.lean",
+      "bytes": 2739,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/fib/candidates/fib-l1-fast-doubling-readable/Submission.lean",
+      "source_sha256": "d7a034fabb9857265ca22cf67a575cd8bf26308deee9ff736af5f435f90ada4f",
+      "specification": {
+        "path": "evidence/sources/specifications/fib/Spec.lean",
+        "sha256": "105f8f1753f7de0550aeea05e6f7867567620b46c041da47c1d333b44575d47b",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "fd-shared": {
+      "family": "fibonacci",
+      "published_source": "evidence/theorem-sources/families/fibonacci/fd-shared/Submission.lean",
+      "bytes": 2733,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/fib/candidates/fib-l2-shared-odd-doubling/Submission.lean",
+      "source_sha256": "1ebc86456f82f924c47b9458fd589468bdb52c10663cf4a0e6cd62347d189bbe",
+      "specification": {
+        "path": "evidence/sources/specifications/fib/Spec.lean",
+        "sha256": "105f8f1753f7de0550aeea05e6f7867567620b46c041da47c1d333b44575d47b",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    }
+  },
+  "proof_receipts": {
+    "fd": {
+      "scope": "Historical source verification at the locked 4.33.1 pin. The theorem pair invariant is explicit in the source.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/fibonacci/fd/Submission.lean",
+      "source_sha256": "d7a034fabb9857265ca22cf67a575cd8bf26308deee9ff736af5f435f90ada4f",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/fib-l1-fast-doubling-readable/20261121T-fib-fast-doubling-proof-gate/proof-gate.json",
+          "sha256": "c242dfcb0412310567a6bf7c4a4a09e7a97f89c049063d3a40a087143d5955e7",
+          "bytes": 2410
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n, Submission.impl n = Nat.fib n"
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": []
+    },
+    "fd-shared": {
+      "scope": "Historical source verification at the locked 4.33.1 pin. The theorem pair invariant is explicit in the source.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/fibonacci/fd-shared/Submission.lean",
+      "source_sha256": "1ebc86456f82f924c47b9458fd589468bdb52c10663cf4a0e6cd62347d189bbe",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/fib-l2-shared-odd-doubling/proof-gate/proof-gate.json",
+          "sha256": "44a0422105597ca9e790256e3fc20ec4fa7e864aa2d27983bb80cc1d0c973f8a",
+          "bytes": 1684
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n, Submission.impl n = Nat.fib n"
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": [
+        "Closed reduction: Submission.impl 20 = 6765."
+      ]
+    }
+  }
+}

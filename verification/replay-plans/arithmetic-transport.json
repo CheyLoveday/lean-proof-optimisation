@@ -1,0 +1,114 @@
+{
+  "id": "arithmetic_transport",
+  "donor_revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "odproof_commit": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "sources": [
+    {
+      "path": "evidence/theorem-sources/arithmetic/kernel/Transport.lean",
+      "module": "Transport",
+      "sha256": "b457b113987adf7adaf62f98301a9f4f1adfd34ec90703c33006b2c01f3b8e0f"
+    },
+    {
+      "path": "evidence/theorem-sources/arithmetic/kernel/Phase.lean",
+      "module": "Phase",
+      "sha256": "ebe08e6fe958e1d7c5541a5ecf009446d070aa9f502991e3a01bfe3c812dd4e1"
+    },
+    {
+      "path": "evidence/theorem-sources/arithmetic/kernel/ProductWindow.lean",
+      "module": "ProductWindow",
+      "sha256": "f961ddcf37698ff01e883501cdf3e93bdd332f7a55ce91179f7ea330ae21fff9"
+    },
+    {
+      "path": "evidence/theorem-sources/arithmetic/kernel/Projection.lean",
+      "module": "Projection",
+      "sha256": "dd0299866b93c256114c518103f33597e738a00b3e78f0cb00eb29b5d9777454"
+    }
+  ],
+  "targets": [
+    {
+      "theorem_id": "arithmetic.R110Compression.map_iter_on",
+      "declaration": "R110Compression.map_iter_on",
+      "historical_statement": "theorem map_iter_on {\u03b1 : Type u} {\u03b2 : Type v}\n    (f : \u03b1 \u2192 \u03b1) (g : \u03b2 \u2192 \u03b2) (encode : \u03b1 \u2192 \u03b2) (P : \u03b1 \u2192 Prop)\n    (closed : \u2200 x, P x \u2192 P (f x))\n    (step_ok : \u2200 x, P x \u2192 encode (f x) = g (encode x))\n    (n : Nat) (x : \u03b1) (hx : P x) :\n    encode (iter f n x) = iter g n (encode x)",
+      "historical_axiom_status": {
+        "status": "Historical transitive audit",
+        "axioms": []
+      }
+    },
+    {
+      "theorem_id": "arithmetic.R110Compression.decoded_state_forces_injective",
+      "declaration": "R110Compression.decoded_state_forces_injective",
+      "historical_statement": "theorem decoded_state_forces_injective {\u03b1 : Type u} {\u03b2 : Type v}\n    (encode : \u03b1 \u2192 \u03b2) (decode : \u03b2 \u2192 \u03b1) (P : \u03b1 \u2192 Prop)\n    (round_trip : \u2200 x, P x \u2192 decode (encode x) = x)\n    (x y : \u03b1) (hx : P x) (hy : P y) (h : encode x = encode y) : x = y",
+      "historical_axiom_status": {
+        "status": "Historical transitive audit",
+        "axioms": []
+      }
+    },
+    {
+      "theorem_id": "arithmetic.R110CompressionPhase.phase_conjugacy",
+      "declaration": "R110CompressionPhase.phase_conjugacy",
+      "historical_statement": "theorem phase_conjugacy (e multiplier highMultiplier modulus bias mask k x : Nat)\n    (hcoef : 2 ^ e * highMultiplier = multiplier + k * modulus)\n    (hmask : mask % 2 ^ e = 0) :\n    highStep highMultiplier modulus bias mask (2 ^ e * x) =\n      2 ^ e * shiftedStep e multiplier modulus bias mask x",
+      "historical_axiom_status": {
+        "status": "Historical transitive audit",
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "theorem_id": "arithmetic.R110Compression.product_window_decomposition",
+      "declaration": "R110Compression.product_window_decomposition",
+      "historical_statement": "theorem product_window_decomposition (x a base width : Nat) (hb : 0 < base) :\n    ((x * a) / base) % width =\n      ((x / base) * a + ((x % base) * a) / base) % width",
+      "historical_axiom_status": {
+        "status": "Historical transitive audit",
+        "axioms": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "theorem_id": "arithmetic.R110Compression.dropping_low_product_is_unsound",
+      "declaration": "R110Compression.dropping_low_product_is_unsound",
+      "historical_statement": "theorem dropping_low_product_is_unsound :\n    (3 * 3 : Nat) / 4 \u2260 (3 / 4) * 3",
+      "historical_axiom_status": {
+        "status": "Historical transitive audit",
+        "axioms": []
+      }
+    },
+    {
+      "theorem_id": "arithmetic.R110Compression.Projection.masked_mul_shift_fusion",
+      "declaration": "R110Compression.Projection.masked_mul_shift_fusion",
+      "historical_statement": "theorem masked_mul_shift_fusion (x mask factor shift finalShift : Nat) :\n    ((((x >>> shift) &&& mask) * factor) >>> finalShift) =\n      (((x &&& (mask <<< shift)) * factor) >>> (shift + finalShift))",
+      "historical_axiom_status": {
+        "status": "Historical transitive audit",
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "requested_checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "requested_comparison": "proof-only check of exact historical source. No independent specification project was selected.",
+  "controls": {
+    "scope": "Named historical negative theorem stays separately bound if selected. Hash mismatch and changed-package controls are offline checks.",
+    "axiom_free": [
+      "R110Compression.map_iter_on",
+      "R110Compression.decoded_state_forces_injective",
+      "R110Compression.dropping_low_product_is_unsound"
+    ]
+  }
+}

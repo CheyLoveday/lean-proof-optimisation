@@ -1,0 +1,265 @@
+{
+  "kind": "portable historical evidence summary",
+  "corpus_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+  "notes": [
+    "Historical results only. Native leanchecker --fresh reports original module checks. Independent checker coverage is not inferred.",
+    "Public-root axiom sets and declaration-level audits are distinguished. A source-bound module check is not a separate per-declaration export.",
+    "Original receipt locations are private provenance; this file records scoped outcomes and source identities without private filesystem paths."
+  ],
+  "sources": {
+    "factorial": {
+      "family": "primecount",
+      "published_source": "evidence/theorem-sources/families/primecount/factorial/Submission.lean",
+      "bytes": 8820,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/primecount/candidates/primecount-007-running-factorial/Submission.lean",
+      "source_sha256": "cf2bad9df1ac1fde8cba9d5baa6b1c279c9db90bdcab32e17e32f7219e3beede",
+      "specification": {
+        "path": "evidence/sources/specifications/primecount/Spec.lean",
+        "sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "packed-blocks": {
+      "family": "primecount",
+      "published_source": "evidence/theorem-sources/families/primecount/packed-blocks/Submission.lean",
+      "bytes": 18583,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/primecount/candidates/primecount-008-packed-blocks/Submission.lean",
+      "source_sha256": "7178e6eeec953f32c42b9c60bd4d3957bf5fe7f53fef5987569b84abf9225ced",
+      "specification": {
+        "path": "evidence/sources/specifications/primecount/Spec.lean",
+        "sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "wheel30": {
+      "family": "primecount",
+      "published_source": "evidence/theorem-sources/families/primecount/wheel30/Submission.lean",
+      "bytes": 36030,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/primecount/candidates/primecount-009-fused-wheel30/Submission.lean",
+      "source_sha256": "42d69f925483d02ac1a99768da4e128e0810b631f211a89755b9b6da134e1651",
+      "specification": {
+        "path": "evidence/sources/specifications/primecount/Spec.lean",
+        "sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "offset-a": {
+      "family": "primecount",
+      "published_source": "evidence/sources/primecount/a/Submission.lean",
+      "bytes": 41458,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/primecount/candidates/primecount-l3-offset-mask-construction/Submission.lean",
+      "source_sha256": "0aa0cbb571d50d141cf4ac1895e96a4ff2bcd0b42bc73fe469dd97fb6a50eaf6",
+      "specification": {
+        "path": "evidence/sources/specifications/primecount/Spec.lean",
+        "sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "offset-b": {
+      "family": "primecount",
+      "published_source": "evidence/sources/primecount/b/Submission.lean",
+      "bytes": 42359,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/primecount/candidates/primecount-l3-offset-mask-explicit-subset/Submission.lean",
+      "source_sha256": "2282d1b7ab6f7bb0c9c55dec61e64bdd3ee8150d24fda53353043330f9b2aea9",
+      "specification": {
+        "path": "evidence/sources/specifications/primecount/Spec.lean",
+        "sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "lor-guard": {
+      "family": "primecount",
+      "published_source": "evidence/theorem-sources/families/primecount/lor-guard/Submission.lean",
+      "bytes": 36660,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "publication/provenance/sources/primecount/primecount-cand-lor-negative__ca8a1157786ebd93/Submission.lean",
+      "source_sha256": "ca8a1157786ebd93947b00b87cafe4f04b3cbf3dc5666b5d23964a1e135eb31c",
+      "specification": {
+        "path": "evidence/sources/specifications/primecount/Spec.lean",
+        "sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    }
+  },
+  "proof_receipts": {
+    "factorial": {
+      "scope": "Retained candidate metadata binds the exact source. No standalone raw checker or axiom log in this evidence extract.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/primecount/factorial/Submission.lean",
+      "source_sha256": "cf2bad9df1ac1fde8cba9d5baa6b1c279c9db90bdcab32e17e32f7219e3beede",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "problems/primecount/candidates/primecount-007-running-factorial/candidate.toml",
+          "sha256": "fbe2129200bd151d7e6d17820585d9c642cf5fd6bdfc9e9a4e4487c24c636154",
+          "bytes": 1449
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": null,
+        "native_leanchecker_fresh_exit": null,
+        "source_record": "member-pinned Lean 4.33.1 elaboration pass"
+      },
+      "root_axioms": null,
+      "named_axioms": {},
+      "negative_and_boundary_controls": []
+    },
+    "packed-blocks": {
+      "scope": "Retained candidate metadata binds the exact source. No standalone raw checker or axiom log in this evidence extract.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/primecount/packed-blocks/Submission.lean",
+      "source_sha256": "7178e6eeec953f32c42b9c60bd4d3957bf5fe7f53fef5987569b84abf9225ced",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "problems/primecount/candidates/primecount-008-packed-blocks/candidate.toml",
+          "sha256": "ff00342f15ea739fa47d43f9a51a8e893e7bcfd565b69ded1d9723710326b182",
+          "bytes": 1481
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": null,
+        "native_leanchecker_fresh_exit": null,
+        "source_record": "pinned Lean 4.33.1 full evaluator pass"
+      },
+      "root_axioms": null,
+      "named_axioms": {},
+      "negative_and_boundary_controls": []
+    },
+    "wheel30": {
+      "scope": "Historical exact-source proof verification. The separate v7 elaboration runs establish a measurement, with separate compiled-object identities.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/primecount/wheel30/Submission.lean",
+      "source_sha256": "42d69f925483d02ac1a99768da4e128e0810b631f211a89755b9b6da134e1651",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/primecount-l2-fused-wheel30-existing/proof-gate/proof-gate.json",
+          "sha256": "5fea708fecafbbc444da56a314348f97ea6d8a8b9de1031e6a671a63293869d6",
+          "bytes": 1845
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n : Nat, Submission.impl n = primeCountSpec n",
+        "specification_sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02",
+        "compiled_olean_sha256": null
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": []
+    },
+    "offset-a": {
+      "scope": "Historical exact-source proof verification. The separate v7 elaboration runs establish a measurement, with separate compiled-object identities.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/sources/primecount/a/Submission.lean",
+      "source_sha256": "0aa0cbb571d50d141cf4ac1895e96a4ff2bcd0b42bc73fe469dd97fb6a50eaf6",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/primecount-offset-mask/matched-public-v1/proof-receipt.json",
+          "sha256": "b656aa2b0755217f3613e0aabff38712e134778fa3201d66fb6a3742848676dc",
+          "bytes": 2253
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "∀ (n : ℕ), Submission.impl n = primeCountSpec n",
+        "specification_sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02",
+        "compiled_olean_sha256": "18a1fcb4ca04bcb39cfbd087c57a914642c179664eb4f4846689b4d70657a572"
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": [
+        "The A receipt reports rejection of the false goal Submission.impl 1 = 1."
+      ]
+    },
+    "offset-b": {
+      "scope": "Historical exact-source proof verification. The separate v7 elaboration runs establish a measurement, with separate compiled-object identities.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/sources/primecount/b/Submission.lean",
+      "source_sha256": "2282d1b7ab6f7bb0c9c55dec61e64bdd3ee8150d24fda53353043330f9b2aea9",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/primecount-explicit-subset/proof-receipt.json",
+          "sha256": "01935b507c7eda5747df09b6620eebd03c02d093e7d7c0047c5d0fa67ae66c4e",
+          "bytes": 4874
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "∀ (n : ℕ), Submission.impl n = primeCountSpec n",
+        "specification_sha256": "78627faea292ca728dc833cdfe4ffc5694a59587c325d6f57e9dee88fd7cbb02",
+        "compiled_olean_sha256": "84029a54f5958212e2a41935a4e702352ed551547299c292790b158c43e3e584"
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": []
+    },
+    "lor-guard": {
+      "scope": "Historical B-arm proof checking and axiom readback as reported by the operation. The resource result covers n = 1000 only.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/primecount/lor-guard/Submission.lean",
+      "source_sha256": "ca8a1157786ebd93947b00b87cafe4f04b3cbf3dc5666b5d23964a1e135eb31c",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m3/experiments/op-m3-prime-cand-lor-v2/source_traits.json",
+          "sha256": "67f02a3e2ce7221f7d3139cb62e873bd019c23aa51ab250cea5ca8270ec86c7c",
+          "bytes": 2659
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "matched_fresh_checker_performance": "incomplete; timed-out combined measurement is null"
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {
+        "Submission.cand_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "negative_and_boundary_controls": []
+    }
+  }
+}

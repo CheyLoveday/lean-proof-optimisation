@@ -1,0 +1,92 @@
+{
+  "schema": "r110-028-practice-result-v1",
+  "run_id": "20261119T041814000000Z-playground-practice-ca-rule110-complete-attempts-unknown-run",
+  "remote_run_number": null,
+  "candidate": "r110-028-byte-tree-direct-positive",
+  "source_sha256": "c6e792a8886bc645042b986c99018ab2239800059df739d0a77a17a775343cff",
+  "raw_receipt": "source-result.txt",
+  "raw_receipt_sha256": "d4b36978a10f44996d6106b1fea78305a4b064ad4ae16afb6440256573065889",
+  "raw_receipt_bytes": 2075,
+  "attempts_supplement": "attempts-c2-c3.txt",
+  "attempts_supplement_sha256": "ce9e1e970695838dea0a11869a84c6e49d7878362320c8fdecc2285bc47592f2",
+  "attempts_supplement_bytes": 740,
+  "all_attempts_supplied": true,
+  "prior_incomplete_record": "20261119T041814000000Z-playground-practice-ca-rule110-unknown-run",
+  "prior_manifest_unchanged": true,
+  "provenance": "person-supplied UI transcript, not an agent-operated upload",
+  "created_utc": "2026-11-19T04:18:14Z",
+  "completed_utc": "2026-11-19T04:18:53Z",
+  "elapsed_seconds_from_timestamps": 39,
+  "public_groups_successful": 3,
+  "overall_accepted_label_supplied": false,
+  "per_case_median_instructions": [
+    952761,
+    1147914,
+    1535899
+  ],
+  "per_case_median_wall_ms": [
+    0.096953,
+    0.114897,
+    0.12686
+  ],
+  "per_case_max_peak_memory_mib": [
+    65.5,
+    65.5,
+    65.3
+  ],
+  "sum_of_three_practice_medians": 3636574,
+  "comparison_with_previous_run": {
+    "candidate": "r110-016",
+    "run": "#1243",
+    "past_sum_of_medians": 5858120,
+    "actual_saved": 2221546,
+    "actual_change_percent": -37.922507562153044
+  },
+  "comparison_history": [
+    {
+      "candidate": "r110-005",
+      "run": "#1172",
+      "past_sum_of_medians": 10095748,
+      "actual_saved": 6459174,
+      "actual_change_percent": -63.97915241149046
+    },
+    {
+      "candidate": "r110-010",
+      "run": "#1174",
+      "past_sum_of_medians": 9191526,
+      "actual_saved": 5554952,
+      "actual_change_percent": -60.43557946743554
+    },
+    {
+      "candidate": "r110-011",
+      "run": "#1197",
+      "past_sum_of_medians": 8048673,
+      "actual_saved": 4412099,
+      "actual_change_percent": -54.81771964148624
+    },
+    {
+      "candidate": "r110-014",
+      "run": "#1237",
+      "past_sum_of_medians": 6309853,
+      "actual_saved": 2673279,
+      "actual_change_percent": -42.366739763984995
+    },
+    {
+      "candidate": "r110-016",
+      "run": "#1243",
+      "past_sum_of_medians": 5858120,
+      "actual_saved": 2221546,
+      "actual_change_percent": -37.922507562153044
+    }
+  ],
+  "previous_estimate": 3860662.204656256,
+  "rounded_previous_estimate": 3860662,
+  "estimate_minus_actual_instructions": 224088,
+  "actual_below_estimate_percent_of_estimate": 5.804393132576744,
+  "official_computation_instructions": null,
+  "official_score": null,
+  "official_rank": null,
+  "formal_submission": "not-recorded",
+  "hidden_second_seed_measurements": null,
+  "record_binding": "Local source identity, not a hosted cryptographic digest of supplied bytes"
+}

@@ -1,0 +1,77 @@
+{
+  "type": "Source-checked reconstruction of a historical q3 Lean gate",
+  "run_id": "20261117T165524986209Z-q3-decoder-and-cyclic-product-d1d5e700614f",
+  "lean_toolchain": "4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "historical_result": "evidence/verification/arithmetic/q3/q3-decoder-cyclic-product.json",
+  "historical_source_manifest": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "runs/20261117T165524986209Z-q3-decoder-and-cyclic-product-d1d5e700614f/manifest.json",
+    "source_sha256": "5df38c71c7feef550f035ca46035550c9005fd1ddc7a4d2e98f1ee8774423495",
+    "bytes": 30990
+  },
+  "verified_source_files_sha256": {
+    "evidence/theorem-sources/arithmetic/q3/Submission.lean": "9b6881eb62a0f7feb91c1424096975405d05c0bae29707a793fe67c212d51515",
+    "evidence/theorem-sources/arithmetic/q3/DeepReviewLocal.lean": "dae6d97b8e82bb610b4431ef37c8ea5295953f8e2510ddff1a2b23316f7f19f7",
+    "evidence/theorem-sources/arithmetic/q3/BitDisjoint.lean": "d7d3f22da79c5547a8e660edfdf5e28301c9feb504635ce41d432ac4ab52aa54",
+    "evidence/theorem-sources/arithmetic/q3/R110Mul2Probes.lean": "35c84da6631b7803d2889709f372326fb9855c7aa78dc20968887af8502c3983",
+    "evidence/theorem-sources/arithmetic/q3/R110CoupledCarryProbes.lean": "3ae6140ade6b7000bd5dd11edd8655ed9771e640a6782613fd90476472a21dbe",
+    "evidence/theorem-sources/arithmetic/q3/Product.lean": "a74fd890431ba9b6f05427ad432584882241dbad68ef6b94fc3f353c6f1de66e",
+    "evidence/theorem-sources/arithmetic/q3/Products.lean": "b0fea890aa6c77436d783a1851a5ba688de16862c5cfcbb4bcd91d586de652f9",
+    "evidence/theorem-sources/arithmetic/q3/Extraction.lean": "92ccfb1098253f45e070a8539214d3fff76afb108f919daf498ea29e94f5da29",
+    "evidence/theorem-sources/arithmetic/q3/Fusion.lean": "d5c771b974126a1d6fdcc80feab8666ddafdfe716ca7946cadde8dd17c1f054d",
+    "evidence/theorem-sources/arithmetic/q3/Q3Geometry.lean": "544e072a571efebdef2a8dc808aa5cb338005bd651703ddafb32bcc366709028",
+    "evidence/theorem-sources/arithmetic/q3/Q3Extraction.lean": "a7d218bc6b6c39148591b260d269caf9e86123e19d00f11c08330d29e8ce0cff",
+    "evidence/theorem-sources/arithmetic/q3/Q3Decoder.lean": "1b5d64e4388f8c84c9f133502742eeaef63b48cbcb597f06c373d91c45ad3ef0",
+    "evidence/theorem-sources/arithmetic/q3/Q3Phase.lean": "de5da5591d6d8c795dfd8fda6719d3d60dfe51c78920c6dc359e30a1f8c23f75",
+    "evidence/theorem-sources/arithmetic/q3/Q3IndexSwap.lean": "669aafc9f749e853057626b044d1dded963399567962690b669290e7361f128c",
+    "evidence/theorem-sources/arithmetic/q3/Q3SecondFold.lean": "065453ffae04b51424875902d59c09696a9503ae13ec02f3b98681e81af520b8",
+    "evidence/theorem-sources/arithmetic/q3/Q3RegularFold.lean": "9d6f1545fb3a93473c8d6ebc4f88f5fc5e5cc70d606a2496bff132c9f7aa7536",
+    "evidence/theorem-sources/arithmetic/q3/Q3Carry.lean": "de13720b8c1e39e01ec863f265ec16c1b7c76ac04ef113f29b19e2729a6ff76f",
+    "evidence/theorem-sources/arithmetic/q3/Q3DecoderBounds.lean": "634580b6f7b5a84877d6691c9b364b1f1b1aa0da642bd4a2aa0aa60c5665325e",
+    "evidence/theorem-sources/arithmetic/q3/Q3Product.lean": "0a6a22a39b3a1a82a7e0e4b4bf768e57b2732d97a59ae9d69001a677f5eede0b"
+  },
+  "declaration_axioms": {
+    "Q3Product.cyclic_product_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Q3Product.q3_product_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Q3Product.cyclic_next_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Q3Product.cyclic_coefficient_decomposition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Q3Product.cyclic_previous_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Q3RegularDecoder.decodeQ3_lt_256": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Q3RegularDecoder.compactWord_eq_word": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Q3RegularDecoder.decodeQ3_eq_word": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Q3Product.compactWord_weighted": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "new_lean_execution": "NOT_RUN",
+  "independent_checker": "NOT_RUN",
+  "competition_lock": "evidence/verification/rule110/historical-competition-lock.json",
+  "original_lean_logs": "Not retained with these result records. Historical source identity, per-command status and log SHA-256 are bound in the original manifest."
+}

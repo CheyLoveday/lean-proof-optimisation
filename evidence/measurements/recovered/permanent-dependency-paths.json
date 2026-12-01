@@ -1,0 +1,102 @@
+{
+  "l5": {
+    "after": {
+      "export_path": "evidence/exports/permanent/l5-correctness-after.ndjson",
+      "export_sha256": "564c2f1233c428adbcfd443c803472e05ba72c78bcd5969ced1b637e0701448a",
+      "receipt_census": {
+        "axiom": 2,
+        "def": 578,
+        "opaque": 1,
+        "thm": 478
+      },
+      "shortest_dependency_path": [
+        "Submission.impl_correct",
+        "PermanentBitmaskPruning.permanentRows_eq_pruned",
+        "PermanentBitmaskPruning.pruned_eq_permE",
+        "PermanentBitmaskPruning.pruned_eq_permE._f",
+        "PermanentBitmaskPruning.permE_eq_zero_of_masked",
+        "PermanentBitmaskPruning.permE_eq_zero_of_masked._f",
+        "PermanentBitmaskPruning.mask_all_used_iff",
+        "PermanentBitmaskPruning.testBit_maskOf",
+        "PermanentBitmaskPruning.testBit_maskOf._f",
+        "PermanentBitmaskPruning.testBit_two_pow'"
+      ]
+    },
+    "before": {
+      "export_path": "evidence/exports/permanent/l5-correctness-before.ndjson",
+      "export_sha256": "e84f968373ae9e4514e1b5005c28b3228284056fa5af3009a2475ebc6a4fa75b",
+      "receipt_census": {
+        "axiom": 2,
+        "def": 829,
+        "opaque": 1,
+        "thm": 843
+      },
+      "shortest_dependency_path": [
+        "Submission.impl_correct",
+        "PermanentBitmaskPruning.permanentRows_eq_pruned",
+        "PermanentBitmaskPruning.pruned_eq_permE",
+        "PermanentBitmaskPruning.pruned_eq_permE._f",
+        "PermanentBitmaskPruning.permE_eq_zero_of_masked",
+        "PermanentBitmaskPruning.permE_eq_zero_of_masked._f",
+        "PermanentBitmaskPruning.mask_all_used_iff",
+        "PermanentBitmaskPruning.testBit_maskOf",
+        "PermanentBitmaskPruning.testBit_maskOf._f",
+        "Nat.testBit_two_pow"
+      ]
+    }
+  },
+  "l6": {
+    "after": {
+      "export_path": "evidence/exports/permanent/l6-correctness-after.ndjson",
+      "export_sha256": "45c74ed70425c3fd141209760c6254da090d8ae6616caf9e32d016e3803a98f7",
+      "receipt_census": {
+        "axiom": 2,
+        "def": 582,
+        "opaque": 1,
+        "thm": 482
+      },
+      "shortest_dependency_path": [
+        "Submission.impl_correct",
+        "PermanentBitmaskPruning.permanentRows_eq_alternating",
+        "PermanentBitmaskPruning.alternating_eq_pruned",
+        "PermanentBitmaskPruning.alternating_eq_permE",
+        "PermanentBitmaskPruning.alternating_eq_permE._f",
+        "PermanentBitmaskPruning.permE_eq_zero_of_masked",
+        "PermanentBitmaskPruning.permE_eq_zero_of_masked._f",
+        "PermanentBitmaskPruning.mask_all_used_iff",
+        "PermanentBitmaskPruning.testBit_maskOf",
+        "PermanentBitmaskPruning.testBit_maskOf._f",
+        "PermanentBitmaskPruning.testBit_two_pow'"
+      ]
+    },
+    "before": {
+      "export_path": "evidence/exports/permanent/l6-correctness-before.ndjson",
+      "export_sha256": "f66c282c498476583a1ec2db7fb9e2c71070bc0a39f4f527003059cb1b19f2e6",
+      "receipt_census": {
+        "axiom": 2,
+        "def": 833,
+        "opaque": 1,
+        "thm": 848
+      },
+      "shortest_dependency_path": [
+        "Submission.impl_correct",
+        "PermanentBitmaskPruning.permanentRows_eq_alternating",
+        "PermanentBitmaskPruning.alternating_eq_pruned",
+        "PermanentBitmaskPruning.alternating_eq_permE",
+        "PermanentBitmaskPruning.alternating_eq_permE._f",
+        "PermanentBitmaskPruning.permE_eq_zero_of_masked",
+        "PermanentBitmaskPruning.permE_eq_zero_of_masked._f",
+        "PermanentBitmaskPruning.mask_all_used_iff",
+        "PermanentBitmaskPruning.testBit_maskOf",
+        "PermanentBitmaskPruning.testBit_maskOf._f",
+        "Nat.testBit_two_pow"
+      ]
+    }
+  },
+  "parser_origin": {
+    "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "path": "publication/analysis/dependencies/graph.py",
+    "sha256": "04cc7dbcb043224741fa61e3777a9e03655b6f7beafe53e6b455239de5e03988"
+  },
+  "scope": "One shortest directed dependency path per export. Adjacent nodes are actual edges of the enriched declaration graph. Projection omits branches and other paths."
+}

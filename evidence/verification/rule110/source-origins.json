@@ -1,0 +1,164 @@
+{
+  "evidence/theorem-sources/rule110/Spec.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "intake/2026-11-20-r110-integrated-handoff/candidate/Spec.lean",
+    "source_sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0",
+    "bytes": 2187
+  },
+  "evidence/theorem-sources/rule110/first-principles/Audit.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/first-principles/Audit.lean",
+    "source_sha256": "9f5fca3cc88a127ac71960c89625aa27e78812313e8473b4cfadbe1b0c21214d",
+    "bytes": 882
+  },
+  "evidence/theorem-sources/rule110/first-principles/Rule110CausalCones.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/first-principles/Rule110CausalCones.lean",
+    "source_sha256": "6c3371e594cc8c53c335d4e45d1c13050b4fef0cff15654b6301ad921310d17c",
+    "bytes": 8802
+  },
+  "evidence/theorem-sources/rule110/first-principles/Rule110DamageMemory.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/first-principles/Rule110DamageMemory.lean",
+    "source_sha256": "efea90c91339ab3725f6b21adcf04dac2d2463f143f3731ae9985551eaa4c647",
+    "bytes": 5112
+  },
+  "evidence/theorem-sources/rule110/first-principles/Rule110LocalCalculus.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/first-principles/Rule110LocalCalculus.lean",
+    "source_sha256": "7fa1c0c0ccdc5e64b449ecb3ed4d1843c24d2015b2f46564f8496261a9d1f1f7",
+    "bytes": 6552
+  },
+  "evidence/theorem-sources/rule110/first-principles/Rule110SpecCausal.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/first-principles/Rule110SpecCausal.lean",
+    "source_sha256": "6b35b2ac4af31695cb614c77d16ac046d13dd885e38ea7ac6e68a09a3692fffb",
+    "bytes": 3716
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Audit.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Audit.lean",
+    "source_sha256": "9af4fb1d55ff8909cce72823e88bc0ef74170e97226efad3440a0f2e18d2ef11",
+    "bytes": 4741
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110ConeSharpness.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110ConeSharpness.lean",
+    "source_sha256": "a341f505053118b4b8a427f72feaf4c2e6d5a59c73eeb8435eeda74f2afe3008",
+    "bytes": 3898
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110CoupledState.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110CoupledState.lean",
+    "source_sha256": "d12808d8efb6b033421393ed9d495f653a94948aab1c13cb6d64720ab187bb36",
+    "bytes": 1602
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110Cycle384.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110Cycle384.lean",
+    "source_sha256": "c9a00d987341a7b6d2dd90c9c8a3dccbaacbd6b783de1ca84f625492c9585833",
+    "bytes": 4632
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110CyclePeriod.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110CyclePeriod.lean",
+    "source_sha256": "261897750e691e46a3b660cb03c82f94b59ecc091bde7bc7dd65e1409f4e0433",
+    "bytes": 16584
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110CyclicPredecessor.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110CyclicPredecessor.lean",
+    "source_sha256": "0c56099f5e9a588104936fce806a85d3251c0c12a79721190eb9b09b72aeeffe",
+    "bytes": 16575
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110ForbiddenWord.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110ForbiddenWord.lean",
+    "source_sha256": "011251515b4f8b9c8a45eb2abbada016f182f9e12790f54b28510201a840c8b2",
+    "bytes": 20917
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110ForbiddenWordLink.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110ForbiddenWordLink.lean",
+    "source_sha256": "9eb0dae3e28c7ba4d225d7e60b147224a539353a7441bb52707132065a45984a",
+    "bytes": 2228
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110ImageInvariant.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110ImageInvariant.lean",
+    "source_sha256": "84b04ad64441e5d6fe405c00b3762222d525f05eaea8ba627ff1dcb74687638b",
+    "bytes": 3551
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110PeriodObstruction.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110PeriodObstruction.lean",
+    "source_sha256": "4306190af6ef82259abb856190dc977fbb43eaf717491c5b801d722bed9c5974",
+    "bytes": 1930
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110SharpCone.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110SharpCone.lean",
+    "source_sha256": "92bf0afbd3c96ea0c33da7c285c5ab9cbfa2ea7728e772e484ad2c254c84365b",
+    "bytes": 3877
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110SpecBridge.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110SpecBridge.lean",
+    "source_sha256": "90ec2d954ef3f16d743bd0921ee4bad85328c8fc2f52ad79be9a3732edb4e689",
+    "bytes": 25678
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110TraceFibre.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110TraceFibre.lean",
+    "source_sha256": "275ae3a2de366967cd7ce6d5fd4973ccfb60ac3f384f0e3330012d850a64abbb",
+    "bytes": 36087
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/Rule110Travelling.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/Rule110Travelling.lean",
+    "source_sha256": "476f9a564556180bb967256d96b9d0b5446872f21428c1c2f1ad6598cf1eef64",
+    "bytes": 5740
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/cost_controls.py": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/cost_controls.py",
+    "source_sha256": "b6c62fb4609339d1727ef976d80ef2b43f0f6bdefefd1550ab6fca2eca57da70",
+    "bytes": 21044
+  },
+  "evidence/theorem-sources/rule110/global-dynamics/verify_global.py": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/verify_global.py",
+    "source_sha256": "52b6949722401f5b54fa590a2dde2397a6c666bfce4045531c08db5e7bc563a0",
+    "bytes": 5208
+  },
+  "evidence/verification/rule110/first-principles/historical-result.json": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "runs/20261117T090650690137Z-first-principles-ca-rule110-8a7d94ad67bc/result.json",
+    "source_sha256": "03ce1fe49c1e94a3370d174552b821fdd5c39a93388c9f2c9a9c5db3dddd9c7c",
+    "bytes": 1981
+  },
+  "evidence/verification/rule110/global-dynamics/audit-macro-results.json": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/audit-macro-results.json",
+    "source_sha256": "736206e8fb1c63ffd768a0f0ff05aade0624e389d9b08bc10f9f2285071f9f8a",
+    "bytes": 10178
+  },
+  "evidence/verification/rule110/global-dynamics/finite-audit-replay.json": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/global-dynamics/finite-audit-replay.json",
+    "source_sha256": "89f6ba7a689b83488388049efdb54fd7e8cec7f255f9e992c13ea6646243a2c6",
+    "bytes": 1040
+  },
+  "evidence/verification/rule110/global-dynamics/historical-result.json": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "runs/20261117T020605290588Z-global-dynamics-c03c6c1c997f/result.json",
+    "source_sha256": "cbadb0e1531e8cb13c1727e2720ab940fa333947d9c5f660556d985b66bb6c4c",
+    "bytes": 7520
+  },
+  "evidence/verification/rule110/historical-competition-lock.json": {
+    "source_commit": "bdf066a0ac6b7cb6970c100ecf42009ea55ba0cd",
+    "source_path": "competition/lock.json",
+    "source_sha256": "2eae179a8bef496ba3b2319c9425ea2e9087fd536697e819b271266439fddcee",
+    "bytes": 3760
+  }
+}

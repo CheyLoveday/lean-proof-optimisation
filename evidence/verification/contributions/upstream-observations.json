@@ -1,0 +1,502 @@
+{
+  "retrieval": "1 December 2026",
+  "kind": "Derived extract of public pull request metadata, raw paired observations, and reported verification",
+  "records": [
+    {
+      "id": "rh-942",
+      "title": "Apply the restriction isomorphism directly in RelativeSerre",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/942",
+      "merged": true,
+      "merged_at": "2026-11-24T11:34:42Z",
+      "upstream_reported_base": "d27f71347abceb76cd37dc8a5fccbe556ec2be90",
+      "head": "8bbe475fad7f59f095cb6fcbc9b83006301f33a7",
+      "merge_commit": "a6341bd6c51f8ec28e0ca84e813d0219959faf77",
+      "evidence_path": "evidence/verification/contributions/upstream-observations.json",
+      "proof_or_change": "Apply the existing restriction-map isomorphism with local unfolding enabled for target matching.",
+      "measurement": {
+        "kind": "Historical worker-matched Lean compiler processes",
+        "toolchain": "leanprover/lean4:v4.37.0-rc1",
+        "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+        "standalone_base": "343b1de38bbe4c5c66f1c1c0afd7c34e8645acdf",
+        "held_changes": [],
+        "run_id": "a370e9f48030bface1686d45a33e9ebb",
+        "target": {
+          "name": "RelativeSerre",
+          "raw": [
+            {
+              "pair": "p1",
+              "order": "AB",
+              "user_mode_instructions": [
+                1133108153356,
+                1083389555666
+              ],
+              "child_cpu_seconds": [
+                202.83,
+                197.21
+              ],
+              "wall_seconds": [
+                202.84,
+                197.2
+              ],
+              "peak_rss_kib": [
+                4769064,
+                4768808
+              ]
+            },
+            {
+              "pair": "p2",
+              "order": "BA",
+              "user_mode_instructions": [
+                1133180930718,
+                1083438244865
+              ],
+              "child_cpu_seconds": [
+                200.82,
+                194.83
+              ],
+              "wall_seconds": [
+                200.85,
+                194.85
+              ],
+              "peak_rss_kib": [
+                4769240,
+                4770320
+              ]
+            },
+            {
+              "pair": "p3",
+              "order": "AB",
+              "user_mode_instructions": [
+                1133022485348,
+                1083367502118
+              ],
+              "child_cpu_seconds": [
+                202.15,
+                195.37
+              ],
+              "wall_seconds": [
+                202.17,
+                195.38
+              ],
+              "peak_rss_kib": [
+                4769896,
+                4771936
+              ]
+            }
+          ],
+          "statistics": {
+            "user_mode_instructions_median_paired_delta": -49718597690,
+            "user_mode_instructions_median_paired_relative_change": -0.04387806895815302,
+            "child_cpu_seconds_median_paired_delta": -5.989999999999981,
+            "child_cpu_seconds_median_paired_relative_change": -0.02982770640374455,
+            "wall_seconds_median_paired_delta": -6,
+            "wall_seconds_median_paired_relative_change": -0.029873039581777446,
+            "peak_rss_kib_median_paired_delta": 1080,
+            "peak_rss_kib_median_paired_relative_change": 0.0002264511746106298
+          }
+        },
+        "direct_importer": {
+          "name": "FinitenessStep",
+          "raw": [
+            {
+              "pair": "p1",
+              "order": "AB",
+              "user_mode_instructions": [
+                107308377329,
+                107309265976
+              ],
+              "child_cpu_seconds": [
+                18.62,
+                18.37
+              ],
+              "wall_seconds": [
+                18.57,
+                18.31
+              ],
+              "peak_rss_kib": [
+                2842616,
+                2843996
+              ]
+            },
+            {
+              "pair": "p2",
+              "order": "BA",
+              "user_mode_instructions": [
+                107303966156,
+                107309383520
+              ],
+              "child_cpu_seconds": [
+                18.21,
+                18.3
+              ],
+              "wall_seconds": [
+                18.15,
+                18.24
+              ],
+              "peak_rss_kib": [
+                2840356,
+                2842460
+              ]
+            },
+            {
+              "pair": "p3",
+              "order": "AB",
+              "user_mode_instructions": [
+                107308600249,
+                107304949178
+              ],
+              "child_cpu_seconds": [
+                18.45,
+                18.33
+              ],
+              "wall_seconds": [
+                18.39,
+                18.28
+              ],
+              "peak_rss_kib": [
+                2842644,
+                2842592
+              ]
+            }
+          ],
+          "statistics": {
+            "user_mode_instructions_median_paired_delta": 888647,
+            "user_mode_instructions_median_paired_relative_change": 0.000008281245342807396,
+            "child_cpu_seconds_median_paired_delta": -0.120000000000001,
+            "child_cpu_seconds_median_paired_relative_change": -0.00650406504065046,
+            "wall_seconds_median_paired_delta": -0.10999999999999943,
+            "wall_seconds_median_paired_relative_change": -0.005981511691136456,
+            "peak_rss_kib_median_paired_delta": 1380,
+            "peak_rss_kib_median_paired_relative_change": 0.00048546831510130103
+          }
+        }
+      },
+      "full_main_measurement": "NOT_RUN"
+    },
+    {
+      "id": "rh-962",
+      "title": "Reuse the Galois reduction proof in Mo.rhoSys_ex",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/962",
+      "merged": true,
+      "merged_at": "2026-11-24T11:34:42Z",
+      "upstream_reported_base": "b37b32c236352418f6edf1ed85dd2e4b14420686",
+      "head": "cc43fc18f2b5366a2a0ab17df625bfc6af3af5b1",
+      "merge_commit": "8ae448a5617b333c9f5dc6aef49bc32880ff6537",
+      "evidence_path": "evidence/verification/contributions/upstream-observations.json",
+      "proof_or_change": "Construct Mo.rhoSys_ex.act with the existing good-reduction action lemma and an explicit coefficient map.",
+      "measurement": {
+        "kind": "Historical worker-matched Lean compiler processes",
+        "toolchain": "leanprover/lean4:v4.37.0-rc1",
+        "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+        "standalone_base": "343b1de38bbe4c5c66f1c1c0afd7c34e8645acdf",
+        "held_changes": [
+          "5c637a62fe8ca5a32395644c0a3d3e067bff3649",
+          "8c90337140983eaaf7fb8756d58ba717db24c2f0",
+          "64843da6c119c127f59500b21cf4c077f6c25bd5"
+        ],
+        "run_id": "440b90f23da50fa43a6b12b59d9ce52a",
+        "target": {
+          "name": "CrystallineDeRhamFirstChernExists",
+          "raw": [
+            {
+              "pair": "v1",
+              "order": "BA",
+              "user_mode_instructions": [
+                979357740130,
+                931113299320
+              ],
+              "child_cpu_seconds": [
+                77.68,
+                72.69
+              ],
+              "wall_seconds": [
+                77.66,
+                72.67
+              ],
+              "peak_rss_kib": [
+                2380384,
+                2377892
+              ]
+            },
+            {
+              "pair": "v2",
+              "order": "AB",
+              "user_mode_instructions": [
+                979325255111,
+                931159787509
+              ],
+              "child_cpu_seconds": [
+                76.86,
+                72.79
+              ],
+              "wall_seconds": [
+                76.84,
+                72.77
+              ],
+              "peak_rss_kib": [
+                2384196,
+                2378980
+              ]
+            },
+            {
+              "pair": "v3",
+              "order": "BA",
+              "user_mode_instructions": [
+                979331408010,
+                931148672037
+              ],
+              "child_cpu_seconds": [
+                76.72,
+                72.78
+              ],
+              "wall_seconds": [
+                76.71,
+                72.77
+              ],
+              "peak_rss_kib": [
+                2379852,
+                2377876
+              ]
+            },
+            {
+              "pair": "v4",
+              "order": "AB",
+              "user_mode_instructions": [
+                979262972826,
+                931149455034
+              ],
+              "child_cpu_seconds": [
+                76.49,
+                72.84
+              ],
+              "wall_seconds": [
+                76.49,
+                72.81
+              ],
+              "peak_rss_kib": [
+                2383596,
+                2380104
+              ]
+            },
+            {
+              "pair": "v5",
+              "order": "BA",
+              "user_mode_instructions": [
+                979293002621,
+                931145849283
+              ],
+              "child_cpu_seconds": [
+                84.94,
+                74.63
+              ],
+              "wall_seconds": [
+                84.92,
+                74.6
+              ],
+              "peak_rss_kib": [
+                2380436,
+                2378424
+              ]
+            },
+            {
+              "pair": "v6",
+              "order": "AB",
+              "user_mode_instructions": [
+                979316988903,
+                931184490952
+              ],
+              "child_cpu_seconds": [
+                80.97,
+                76.85
+              ],
+              "wall_seconds": [
+                80.94,
+                76.82
+              ],
+              "peak_rss_kib": [
+                2384452,
+                2378612
+              ]
+            }
+          ],
+          "statistics": {
+            "user_mode_instructions_median_paired_delta": -48156310470,
+            "user_mode_instructions_median_paired_relative_change": -0.049173758226915554,
+            "child_cpu_seconds_median_paired_delta": -4.094999999999999,
+            "child_cpu_seconds_median_paired_relative_change": -0.0521545002668611,
+            "wall_seconds_median_paired_delta": -4.095000000000006,
+            "wall_seconds_median_paired_relative_change": -0.05216473903926791,
+            "peak_rss_kib_median_paired_delta": -2992,
+            "peak_rss_kib_median_paired_relative_change": -0.0012559516399596148
+          }
+        },
+        "direct_importer": {
+          "name": "SumCoord",
+          "raw": [
+            {
+              "pair": "v1",
+              "order": "BA",
+              "user_mode_instructions": [
+                367861599285,
+                367863002976
+              ],
+              "child_cpu_seconds": [
+                27.61,
+                28.19
+              ],
+              "wall_seconds": [
+                27.56,
+                28.15
+              ],
+              "peak_rss_kib": [
+                2194380,
+                2194380
+              ]
+            },
+            {
+              "pair": "v2",
+              "order": "AB",
+              "user_mode_instructions": [
+                367861448513,
+                367835619318
+              ],
+              "child_cpu_seconds": [
+                27.44,
+                27.69
+              ],
+              "wall_seconds": [
+                27.4,
+                27.64
+              ],
+              "peak_rss_kib": [
+                2194560,
+                2194236
+              ]
+            },
+            {
+              "pair": "v3",
+              "order": "BA",
+              "user_mode_instructions": [
+                367868080868,
+                367832156296
+              ],
+              "child_cpu_seconds": [
+                27.65,
+                28.23
+              ],
+              "wall_seconds": [
+                27.61,
+                28.19
+              ],
+              "peak_rss_kib": [
+                2194692,
+                2194964
+              ]
+            },
+            {
+              "pair": "v4",
+              "order": "AB",
+              "user_mode_instructions": [
+                367864029174,
+                367841211462
+              ],
+              "child_cpu_seconds": [
+                27.36,
+                27.62
+              ],
+              "wall_seconds": [
+                27.32,
+                27.58
+              ],
+              "peak_rss_kib": [
+                2194380,
+                2194564
+              ]
+            },
+            {
+              "pair": "v5",
+              "order": "BA",
+              "user_mode_instructions": [
+                367844480995,
+                367893060246
+              ],
+              "child_cpu_seconds": [
+                29.89,
+                29.89
+              ],
+              "wall_seconds": [
+                29.83,
+                29.85
+              ],
+              "peak_rss_kib": [
+                2194328,
+                2194716
+              ]
+            },
+            {
+              "pair": "v6",
+              "order": "AB",
+              "user_mode_instructions": [
+                367837185686,
+                367827821138
+              ],
+              "child_cpu_seconds": [
+                28.64,
+                31.21
+              ],
+              "wall_seconds": [
+                28.6,
+                31.16
+              ],
+              "peak_rss_kib": [
+                2194576,
+                2193956
+              ]
+            }
+          ],
+          "statistics": {
+            "user_mode_instructions_median_paired_delta": -16091130,
+            "user_mode_instructions_median_paired_relative_change": -0.00004374298768032455,
+            "child_cpu_seconds_median_paired_delta": 0.4200000000000017,
+            "child_cpu_seconds_median_paired_relative_change": 0.01523970791958806,
+            "wall_seconds_median_paired_delta": 0.41999999999999993,
+            "wall_seconds_median_paired_relative_change": 0.015261859523174437,
+            "peak_rss_kib_median_paired_delta": 92,
+            "peak_rss_kib_median_paired_relative_change": 0.000041925281856378565
+          }
+        }
+      },
+      "full_main_measurement": "NOT_RUN"
+    },
+    {
+      "id": "dzq-249",
+      "title": "Prove the Milne finite Tate cohomological degree bound",
+      "url": "https://github.com/Deicyde/diophantine-z-q/pull/249",
+      "merged": true,
+      "merged_at": "2026-11-27T23:57:58Z",
+      "upstream_reported_base": "fbe27312ab9a4788800e9ddc36a3277b05570e61",
+      "head": "708937c4c214b45bcf3499f00c21ee872c9aa87d",
+      "merge_commit": "0352785a3c46090edbeb17b9546cff0db9fea1e6",
+      "evidence_path": "evidence/verification/contributions/upstream-observations.json",
+      "declaration": "ZInQ.Contrib.RC53Assist.DerivedKummerActual.FiniteLocalDegreeBound.milneFiniteDegreeBoundPrint_proof",
+      "source_path": "ZInQKernel/Contrib/OneProof/MilneFiniteDegreeBound.lean",
+      "source_sha256": "b40d0b3d25b1b1a000a4b8ac4f1b85105673a62c9e34e9023569e7e1d13d9100",
+      "verification": {
+        "scope": "historical focused native build and axiom audit for the contribution, plus maintainer-confirmed hosted build",
+        "run_base": "439cb860a95af6482bd5ffcfe07b740578050b75",
+        "toolchain": "leanprover/lean4:v4.35.0",
+        "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "native_build_exit": 0,
+        "axiom_audit_exit": 0,
+        "contributor_independent_checker": "NOT_RUN"
+      },
+      "authority_source": "https://github.com/Deicyde/diophantine-z-q/pull/249#issuecomment-7230295530",
+      "merge_source": "https://github.com/Deicyde/diophantine-z-q/pull/249#issuecomment-7230619733"
+    }
+  ]
+}

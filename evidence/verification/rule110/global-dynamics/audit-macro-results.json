@@ -1,0 +1,682 @@
+[
+  {
+    "depth": 1,
+    "patterns": 8,
+    "support": [
+      {
+        "offset": -1,
+        "witness": 6
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 0
+      }
+    ],
+    "degree": 3,
+    "monomials": 4
+  },
+  {
+    "depth": 2,
+    "patterns": 32,
+    "support": [
+      {
+        "offset": -2,
+        "witness": 22
+      },
+      {
+        "offset": -1,
+        "witness": 8
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 0
+      },
+      {
+        "offset": 2,
+        "witness": 0
+      }
+    ],
+    "degree": 5,
+    "monomials": 8
+  },
+  {
+    "depth": 3,
+    "patterns": 128,
+    "support": [
+      {
+        "offset": -2,
+        "witness": 28
+      },
+      {
+        "offset": -1,
+        "witness": 16
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 4
+      },
+      {
+        "offset": 2,
+        "witness": 0
+      },
+      {
+        "offset": 3,
+        "witness": 0
+      }
+    ],
+    "degree": 6,
+    "monomials": 20
+  },
+  {
+    "depth": 4,
+    "patterns": 512,
+    "support": [
+      {
+        "offset": -3,
+        "witness": 44
+      },
+      {
+        "offset": -2,
+        "witness": 42
+      },
+      {
+        "offset": -1,
+        "witness": 38
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 0
+      },
+      {
+        "offset": 2,
+        "witness": 0
+      },
+      {
+        "offset": 3,
+        "witness": 0
+      },
+      {
+        "offset": 4,
+        "witness": 0
+      }
+    ],
+    "degree": 8,
+    "monomials": 72
+  },
+  {
+    "depth": 5,
+    "patterns": 2048,
+    "support": [
+      {
+        "offset": -4,
+        "witness": 236
+      },
+      {
+        "offset": -3,
+        "witness": 88
+      },
+      {
+        "offset": -2,
+        "witness": 64
+      },
+      {
+        "offset": -1,
+        "witness": 72
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 8
+      },
+      {
+        "offset": 2,
+        "witness": 8
+      },
+      {
+        "offset": 3,
+        "witness": 16
+      },
+      {
+        "offset": 4,
+        "witness": 0
+      },
+      {
+        "offset": 5,
+        "witness": 0
+      }
+    ],
+    "degree": 10,
+    "monomials": 192
+  },
+  {
+    "depth": 6,
+    "patterns": 8192,
+    "support": [
+      {
+        "offset": -4,
+        "witness": 184
+      },
+      {
+        "offset": -3,
+        "witness": 176
+      },
+      {
+        "offset": -2,
+        "witness": 128
+      },
+      {
+        "offset": -1,
+        "witness": 144
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 0
+      },
+      {
+        "offset": 2,
+        "witness": 16
+      },
+      {
+        "offset": 3,
+        "witness": 40
+      },
+      {
+        "offset": 4,
+        "witness": 0
+      },
+      {
+        "offset": 5,
+        "witness": 0
+      },
+      {
+        "offset": 6,
+        "witness": 0
+      }
+    ],
+    "degree": 11,
+    "monomials": 580
+  },
+  {
+    "depth": 7,
+    "patterns": 32768,
+    "support": [
+      {
+        "offset": -5,
+        "witness": 472
+      },
+      {
+        "offset": -4,
+        "witness": 368
+      },
+      {
+        "offset": -3,
+        "witness": 256
+      },
+      {
+        "offset": -2,
+        "witness": 272
+      },
+      {
+        "offset": -1,
+        "witness": 288
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 0
+      },
+      {
+        "offset": 2,
+        "witness": 0
+      },
+      {
+        "offset": 3,
+        "witness": 64
+      },
+      {
+        "offset": 4,
+        "witness": 0
+      },
+      {
+        "offset": 5,
+        "witness": 64
+      },
+      {
+        "offset": 6,
+        "witness": 0
+      },
+      {
+        "offset": 7,
+        "witness": 0
+      }
+    ],
+    "degree": 12,
+    "monomials": 1724
+  },
+  {
+    "depth": 8,
+    "patterns": 131072,
+    "support": [
+      {
+        "offset": -6,
+        "witness": 1496
+      },
+      {
+        "offset": -5,
+        "witness": 736
+      },
+      {
+        "offset": -4,
+        "witness": 576
+      },
+      {
+        "offset": -3,
+        "witness": 512
+      },
+      {
+        "offset": -2,
+        "witness": 528
+      },
+      {
+        "offset": -1,
+        "witness": 576
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 32
+      },
+      {
+        "offset": 2,
+        "witness": 0
+      },
+      {
+        "offset": 3,
+        "witness": 0
+      },
+      {
+        "offset": 4,
+        "witness": 0
+      },
+      {
+        "offset": 5,
+        "witness": 0
+      },
+      {
+        "offset": 6,
+        "witness": 0
+      },
+      {
+        "offset": 7,
+        "witness": 0
+      },
+      {
+        "offset": 8,
+        "witness": 0
+      }
+    ],
+    "degree": 15,
+    "monomials": 5136
+  },
+  {
+    "depth": 9,
+    "patterns": 524288,
+    "support": [
+      {
+        "offset": -6,
+        "witness": 1136
+      },
+      {
+        "offset": -5,
+        "witness": 1088
+      },
+      {
+        "offset": -4,
+        "witness": 1088
+      },
+      {
+        "offset": -3,
+        "witness": 1024
+      },
+      {
+        "offset": -2,
+        "witness": 1056
+      },
+      {
+        "offset": -1,
+        "witness": 1088
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 0
+      },
+      {
+        "offset": 2,
+        "witness": 0
+      },
+      {
+        "offset": 3,
+        "witness": 128
+      },
+      {
+        "offset": 4,
+        "witness": 128
+      },
+      {
+        "offset": 5,
+        "witness": 128
+      },
+      {
+        "offset": 6,
+        "witness": 128
+      },
+      {
+        "offset": 7,
+        "witness": 256
+      },
+      {
+        "offset": 8,
+        "witness": 0
+      },
+      {
+        "offset": 9,
+        "witness": 0
+      }
+    ],
+    "degree": 15,
+    "monomials": 16614
+  },
+  {
+    "depth": 10,
+    "patterns": 2097152,
+    "support": [
+      {
+        "offset": -7,
+        "witness": 2992
+      },
+      {
+        "offset": -6,
+        "witness": 2272
+      },
+      {
+        "offset": -5,
+        "witness": 2176
+      },
+      {
+        "offset": -4,
+        "witness": 2176
+      },
+      {
+        "offset": -3,
+        "witness": 2048
+      },
+      {
+        "offset": -2,
+        "witness": 2048
+      },
+      {
+        "offset": -1,
+        "witness": 2048
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 128
+      },
+      {
+        "offset": 2,
+        "witness": 0
+      },
+      {
+        "offset": 3,
+        "witness": 0
+      },
+      {
+        "offset": 4,
+        "witness": 256
+      },
+      {
+        "offset": 5,
+        "witness": 256
+      },
+      {
+        "offset": 6,
+        "witness": 256
+      },
+      {
+        "offset": 7,
+        "witness": 512
+      },
+      {
+        "offset": 8,
+        "witness": 0
+      },
+      {
+        "offset": 9,
+        "witness": 0
+      },
+      {
+        "offset": 10,
+        "witness": 0
+      }
+    ],
+    "degree": 18,
+    "monomials": 47872
+  },
+  {
+    "depth": 11,
+    "patterns": 8388608,
+    "support": [
+      {
+        "offset": -8,
+        "witness": 9136
+      },
+      {
+        "offset": -7,
+        "witness": 4544
+      },
+      {
+        "offset": -6,
+        "witness": 4352
+      },
+      {
+        "offset": -5,
+        "witness": 4352
+      },
+      {
+        "offset": -4,
+        "witness": 4352
+      },
+      {
+        "offset": -3,
+        "witness": 4096
+      },
+      {
+        "offset": -2,
+        "witness": 4096
+      },
+      {
+        "offset": -1,
+        "witness": 4096
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 0
+      },
+      {
+        "offset": 2,
+        "witness": 0
+      },
+      {
+        "offset": 3,
+        "witness": 0
+      },
+      {
+        "offset": 4,
+        "witness": 0
+      },
+      {
+        "offset": 5,
+        "witness": 512
+      },
+      {
+        "offset": 6,
+        "witness": 512
+      },
+      {
+        "offset": 7,
+        "witness": 1088
+      },
+      {
+        "offset": 8,
+        "witness": 0
+      },
+      {
+        "offset": 9,
+        "witness": 1024
+      },
+      {
+        "offset": 10,
+        "witness": 0
+      },
+      {
+        "offset": 11,
+        "witness": 0
+      }
+    ],
+    "degree": 20,
+    "monomials": 156910
+  },
+  {
+    "depth": 12,
+    "patterns": 33554432,
+    "support": [
+      {
+        "offset": -8,
+        "witness": 12000
+      },
+      {
+        "offset": -7,
+        "witness": 9088
+      },
+      {
+        "offset": -6,
+        "witness": 8704
+      },
+      {
+        "offset": -5,
+        "witness": 8704
+      },
+      {
+        "offset": -4,
+        "witness": 8192
+      },
+      {
+        "offset": -3,
+        "witness": 8192
+      },
+      {
+        "offset": -2,
+        "witness": 8192
+      },
+      {
+        "offset": -1,
+        "witness": 8192
+      },
+      {
+        "offset": 0,
+        "witness": 0
+      },
+      {
+        "offset": 1,
+        "witness": 256
+      },
+      {
+        "offset": 2,
+        "witness": 256
+      },
+      {
+        "offset": 3,
+        "witness": 512
+      },
+      {
+        "offset": 4,
+        "witness": 0
+      },
+      {
+        "offset": 5,
+        "witness": 0
+      },
+      {
+        "offset": 6,
+        "witness": 1024
+      },
+      {
+        "offset": 7,
+        "witness": 2048
+      },
+      {
+        "offset": 8,
+        "witness": 0
+      },
+      {
+        "offset": 9,
+        "witness": 0
+      },
+      {
+        "offset": 10,
+        "witness": 0
+      },
+      {
+        "offset": 11,
+        "witness": 0
+      },
+      {
+        "offset": 12,
+        "witness": 0
+      }
+    ],
+    "degree": 20,
+    "monomials": 486196
+  }
+]

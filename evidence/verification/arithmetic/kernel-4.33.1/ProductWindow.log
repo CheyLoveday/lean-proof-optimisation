@@ -1,0 +1,5 @@
+'R110Compression.high_product_decomposition' depends on axioms: [propext]
+'R110Compression.product_window_decomposition' depends on axioms: [propext]
+'R110Compression.drop_low_product_of_small' depends on axioms: [propext]
+'R110Compression.drop_low_product_window_of_zero_correction' depends on axioms: [propext]
+'R110Compression.dropping_low_product_is_unsound' does not depend on any axioms

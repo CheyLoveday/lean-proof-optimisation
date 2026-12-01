@@ -1,0 +1,8 @@
+'R110CompressionPhase.masked_shift_roundtrip' depends on axioms: [propext, Quot.sound]
+'R110CompressionPhase.scaled_product_mod' depends on axioms: [propext, Quot.sound]
+'R110CompressionPhase.phase_conjugacy' depends on axioms: [propext, Quot.sound]
+'R110CompressionPhase.multiplierHigh_identity' does not depend on any axioms
+'R110CompressionPhase.plane3_mod_four' does not depend on any axioms
+'R110CompressionPhase.stepHigh_four_mul' depends on axioms: [propext, Quot.sound]
+'R110CompressionPhase.high_iter_four_mul' depends on axioms: [propext, Quot.sound]
+'R110CompressionPhase.decode_high_iter' depends on axioms: [propext, Quot.sound]

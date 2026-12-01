@@ -1,0 +1,1042 @@
+{
+  "aggregates": {
+    "mertens-000-official": {
+      "callgrind_ir_sum": 6986856160,
+      "correctness_export_bytes": null,
+      "max_per_case_target_export_bytes": 11956854,
+      "max_replay_rss_kib": 206928,
+      "wall_ns_sum_of_integer_medians": 665071066
+    },
+    "mertens-l2-odd-half-filter-cancellation": {
+      "callgrind_ir_sum": 2776312584,
+      "correctness_export_bytes": null,
+      "max_per_case_target_export_bytes": 11958023,
+      "max_replay_rss_kib": 128428,
+      "wall_ns_sum_of_integer_medians": 252712954
+    },
+    "mertens-l2-odd-half-succ-induction": {
+      "callgrind_ir_sum": 2774904278,
+      "correctness_export_bytes": null,
+      "max_per_case_target_export_bytes": 11958066,
+      "max_replay_rss_kib": 128704,
+      "wall_ns_sum_of_integer_medians": 235842845
+    },
+    "mertens-l3-per-value-2adic": {
+      "callgrind_ir_sum": 5053429792,
+      "correctness_export_bytes": null,
+      "max_per_case_target_export_bytes": 10824603,
+      "max_replay_rss_kib": 167956,
+      "wall_ns_sum_of_integer_medians": 458050235
+    }
+  },
+  "derivation": "Portable projection of the 24 retained target-replay rows, same-export controls, and proof receipts. Absolute command paths and diagnostic plumbing omitted.",
+  "donor_origins": [
+    {
+      "bytes": 107438,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/profile.json",
+      "sha256": "09ccf1159c439ac7dd428f7c29539eebf6d75a3e08e742258cffb7043c0d0eb2"
+    },
+    {
+      "bytes": 2227,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-odd-half-succ-induction/proof-gate/proof-gate.json",
+      "sha256": "5ae90ba663a12df1c058ec6679dcab8d1ecb0fe147951e7699aa5b8fe04d9cf0"
+    },
+    {
+      "bytes": 2262,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-odd-half-filter-cancellation/proof-gate/proof-gate.json",
+      "sha256": "53373a9304c1a3657b7213c835986f40e7d47fe2a610f728719f024bef959767"
+    },
+    {
+      "bytes": 2396,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-per-value-2adic/proof-gate/proof-gate.json",
+      "sha256": "7ef1b2c9497a7e47be0b5a36281a37d7f6aa9812b09979f9c681e37bf7dbda2e"
+    },
+    {
+      "bytes": 1720,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000025.json",
+      "sha256": "9122b3e884b6cc49829f4da58f9a2016fc44d7a7bc21955aff58be0648af587d"
+    },
+    {
+      "bytes": 1747,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000025.json",
+      "sha256": "2330c32f0f9d3c6bfbe988878328ecca69a575b83e178f1e9a73d8d091994c43"
+    },
+    {
+      "bytes": 1757,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000025.json",
+      "sha256": "d1895682f0a50b00ebe1568e1e3822277d9c3f28cc8252c4f59829e0bb62d421"
+    },
+    {
+      "bytes": 1731,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000025.json",
+      "sha256": "09432b73a16d56ead294db67f538a3a97916bd26285f39f7651922eee31519bd"
+    },
+    {
+      "bytes": 1723,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000050.json",
+      "sha256": "7af82547b3b4ea60ec56b9349e9496c801b9fb4cb255404536eaa12cadb049e9"
+    },
+    {
+      "bytes": 1747,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000050.json",
+      "sha256": "031b141724e48c2d32513861263850ae129f654eccd3d863f1e88794a7e192d2"
+    },
+    {
+      "bytes": 1757,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000050.json",
+      "sha256": "bc3fbabd70fb42cd28a0e0e01dfeaf22a264e0ee90942faa5120012f5826d357"
+    },
+    {
+      "bytes": 1736,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000050.json",
+      "sha256": "1502eade40b92627810e07130e7f561b9e986bea1c0e9f12a1b1fac6c8796c86"
+    },
+    {
+      "bytes": 1723,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000080.json",
+      "sha256": "4534c2213a3e9b27648f6e4bd82675009d9484efa7aa1fbe8e964b4f73f818b4"
+    },
+    {
+      "bytes": 1752,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000080.json",
+      "sha256": "921f96dc71230a581e7bd662c0c983fcda00d45afe4bda9fbfd80e195fe84034"
+    },
+    {
+      "bytes": 1762,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000080.json",
+      "sha256": "c5682ec25e7249a8839a2e915721b19275ee1fd378d4de7805ae283bb1760fde"
+    },
+    {
+      "bytes": 1736,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000080.json",
+      "sha256": "432a6b6ed86b7ca4b08cd73ee482bb3faa1208b00eb739a8af699a1839b7b7b2"
+    },
+    {
+      "bytes": 1728,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000150.json",
+      "sha256": "dc4ee667c1f58ce626ea2c2edeb7b51365a11b4ee9f810abfc85a093467febcd"
+    },
+    {
+      "bytes": 1754,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000150.json",
+      "sha256": "911742cc0495a8e28fb373e41e228667b7756b42cbb70a97529f913c74b5ac42"
+    },
+    {
+      "bytes": 1764,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000150.json",
+      "sha256": "39d98418ab08d086809f514875681c13d2abedbce6a3d92dd5bc8eb5a64a854f"
+    },
+    {
+      "bytes": 1740,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000150.json",
+      "sha256": "02ec8d51362bd86fd86e4d3d4513c1dfec5ce9027288eb0ab398ea8b741a2441"
+    },
+    {
+      "bytes": 1733,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000300.json",
+      "sha256": "79eecc925af4f503febdab7c7cf47661753bf53d0504aa4618837cba6064b141"
+    },
+    {
+      "bytes": 1757,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000300.json",
+      "sha256": "fc69937022d87a5828cf267f213fe18b58f1004993cfda9001453467f708f820"
+    },
+    {
+      "bytes": 1767,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000300.json",
+      "sha256": "05920beb674b8e3481b782466d0bfb2739757f44dbeffa5e2e50670c1ea81167"
+    },
+    {
+      "bytes": 1746,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000300.json",
+      "sha256": "c8eb681829454aa817685b27c136b08867093b78d89314ce0d72fece37647573"
+    },
+    {
+      "bytes": 1733,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000500.json",
+      "sha256": "3e63e7b2a5a791606fe34ca63771fbc2b832c02876948e0a01a8ca58e427c1b1"
+    },
+    {
+      "bytes": 1762,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000500.json",
+      "sha256": "ded4faf1d976ef34811c5cb7fc14eff78854e718206aa10f03b1bcbd79e781ad"
+    },
+    {
+      "bytes": 1772,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000500.json",
+      "sha256": "d901a413d5e719c31ef42b16c851845d41ae97f16d6192028045c668acd883e6"
+    },
+    {
+      "bytes": 1746,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000500.json",
+      "sha256": "df7ff46b4a855f36d5d667024705126860849ac7553b9c226da9b862a3eda7b7"
+    }
+  ],
+  "historical_proof_receipts": {
+    "odd-half-filter-cancellation": {
+      "compile_exit": 0,
+      "finite_kernel_probes": {
+        "bare_rfl": [
+          0,
+          2
+        ],
+        "with_unfolding_all": "at 1, 3, 10; full-range n=2 also uses this route because its sum actually calls primeFactorsList"
+      },
+      "fresh_checker_exit": 0,
+      "lean_version": "4.33.1",
+      "printed_axioms": {
+        "impl": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "impl_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "source": {
+        "bytes": 8540,
+        "sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77"
+      },
+      "statement": "Submission.impl_correct : ∀ n : Nat, Submission.impl n = mertensSpec n"
+    },
+    "odd-half-succ-induction": {
+      "compile_exit": 0,
+      "finite_kernel_probes": {
+        "bare_rfl": [
+          0,
+          2
+        ],
+        "with_unfolding_all": "at 1, 3, 10; full-range n=2 also uses this route because its sum actually calls primeFactorsList"
+      },
+      "fresh_checker_exit": 0,
+      "lean_version": "4.33.1",
+      "printed_axioms": {
+        "impl": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "impl_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "source": {
+        "bytes": 8655,
+        "sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9"
+      },
+      "statement": "Submission.impl_correct : ∀ n : Nat, Submission.impl n = mertensSpec n"
+    },
+    "per-value-2adic": {
+      "compile_exit": 0,
+      "finite_kernel_probes": {
+        "bare_rfl": [
+          0,
+          1
+        ],
+        "with_unfolding_all": "at 1, 3, 10; full-range n=2 also uses this route because its sum actually calls primeFactorsList"
+      },
+      "fresh_checker_exit": 0,
+      "lean_version": "4.33.1",
+      "printed_axioms": {
+        "impl": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "impl_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "source": {
+        "bytes": 3997,
+        "sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85"
+      },
+      "statement": "Submission.impl_correct : ∀ n : Nat, Submission.impl n = mertensSpec n"
+    }
+  },
+  "limitations": [
+    "One local software-instrumented instruction sample and two native time/RSS samples per source and input.",
+    "Target-export size describes the selected per-case value target. Universal correctness-certificate size is unavailable in this cohort.",
+    "Raw profiler output and exact target exports are identified by digest and omitted here."
+  ],
+  "official_computation_instructions": null,
+  "pareto": {
+    "objectives_minimise": [
+      "callgrind_ir_sum",
+      "max_replay_rss_kib",
+      "max_per_case_target_export_bytes"
+    ],
+    "observed_nondominated": [
+      "mertens-l2-odd-half-filter-cancellation",
+      "mertens-l2-odd-half-succ-induction",
+      "mertens-l3-per-value-2adic"
+    ]
+  },
+  "records": [
+    {
+      "answer_sha256": "cf3bae39dd692048a8bf961182e6a34dfd323eeb0748e162eaf055107f1cb873",
+      "candidate": "mertens-000-official",
+      "group": "M1",
+      "input": 25,
+      "local_callgrind_ir_samples": [
+        125475613
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        8754487,
+        8793260
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        89756,
+        89572
+      ],
+      "recorded_wall_median_ns": 8773874,
+      "source_sha256": "8e2890506e0449cdfecdb5f9f4c41ad7cc856c8c9dd8258ac6314aa069976dee",
+      "target": "LeanKernelChallengeJudge.Generated_5da972fdaa6bce8ef772e311.check",
+      "target_export": {
+        "bytes": 11956852,
+        "sha256": "f45260d31ab5765c92d099c760a4a4ee2b56b92404f9d100001539084451a141"
+      }
+    },
+    {
+      "answer_sha256": "cf3bae39dd692048a8bf961182e6a34dfd323eeb0748e162eaf055107f1cb873",
+      "candidate": "mertens-l2-odd-half-succ-induction",
+      "group": "M1",
+      "input": 25,
+      "local_callgrind_ir_samples": [
+        51044897
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        3680451,
+        3704666
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        89928,
+        89476
+      ],
+      "recorded_wall_median_ns": 3692559,
+      "source_sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9",
+      "target": "LeanKernelChallengeJudge.Generated_ff5a0f94e139c9119fbf036e.check",
+      "target_export": {
+        "bytes": 11958064,
+        "sha256": "28d4b9709febc9c485990a2fcf139fb6b2a06b2a51fe2fc9b9d6e9110dd46838"
+      }
+    },
+    {
+      "answer_sha256": "cf3bae39dd692048a8bf961182e6a34dfd323eeb0748e162eaf055107f1cb873",
+      "candidate": "mertens-l2-odd-half-filter-cancellation",
+      "group": "M1",
+      "input": 25,
+      "local_callgrind_ir_samples": [
+        50980392
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        3651615,
+        3791170
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        89556,
+        89496
+      ],
+      "recorded_wall_median_ns": 3721393,
+      "source_sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77",
+      "target": "LeanKernelChallengeJudge.Generated_40cab5b8a80dd6c44e4f051c.check",
+      "target_export": {
+        "bytes": 11958021,
+        "sha256": "533b071f14958150ea464c520dae44536e883bc99b6950ff4f6a3678c8d21e13"
+      }
+    },
+    {
+      "answer_sha256": "cf3bae39dd692048a8bf961182e6a34dfd323eeb0748e162eaf055107f1cb873",
+      "candidate": "mertens-l3-per-value-2adic",
+      "group": "M1",
+      "input": 25,
+      "local_callgrind_ir_samples": [
+        89714266
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        6489305,
+        6452584
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        85412,
+        85352
+      ],
+      "recorded_wall_median_ns": 6470945,
+      "source_sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85",
+      "target": "LeanKernelChallengeJudge.Generated_d9864f0b05d230734789c0f0.check",
+      "target_export": {
+        "bytes": 10824601,
+        "sha256": "bcff8706ff0a36e22f477707e8c2c1a22955ca139c15252e7e84a998cf819d35"
+      }
+    },
+    {
+      "answer_sha256": "615bdd17c2556f82f384392ea8557f8cc88b03501c759e23093ab0b2a9b5cd48",
+      "candidate": "mertens-000-official",
+      "group": "M1",
+      "input": 50,
+      "local_callgrind_ir_samples": [
+        265820585
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        18503512,
+        18554399
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        89704,
+        89268
+      ],
+      "recorded_wall_median_ns": 18528956,
+      "source_sha256": "8e2890506e0449cdfecdb5f9f4c41ad7cc856c8c9dd8258ac6314aa069976dee",
+      "target": "LeanKernelChallengeJudge.Generated_0af36efba5be1d0f4b2c1135.check",
+      "target_export": {
+        "bytes": 11956822,
+        "sha256": "ace5389586f529ce6118aa176d2f827a0a890f7f7c3d570e85a7e0147ea74846"
+      }
+    },
+    {
+      "answer_sha256": "615bdd17c2556f82f384392ea8557f8cc88b03501c759e23093ab0b2a9b5cd48",
+      "candidate": "mertens-l2-odd-half-succ-induction",
+      "group": "M1",
+      "input": 50,
+      "local_callgrind_ir_samples": [
+        97870340
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        6950570,
+        6988663
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        89332,
+        89008
+      ],
+      "recorded_wall_median_ns": 6969617,
+      "source_sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9",
+      "target": "LeanKernelChallengeJudge.Generated_67194f127897facead90cc95.check",
+      "target_export": {
+        "bytes": 11958034,
+        "sha256": "1db41559ce4408e34f95b0bdad61db2e2b4b6cfcc37e1f0f7a68ad8cd9e1a309"
+      }
+    },
+    {
+      "answer_sha256": "615bdd17c2556f82f384392ea8557f8cc88b03501c759e23093ab0b2a9b5cd48",
+      "candidate": "mertens-l2-odd-half-filter-cancellation",
+      "group": "M1",
+      "input": 50,
+      "local_callgrind_ir_samples": [
+        97895693
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        6935332,
+        6912059
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        89012,
+        89004
+      ],
+      "recorded_wall_median_ns": 6923696,
+      "source_sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77",
+      "target": "LeanKernelChallengeJudge.Generated_e568cd33f5b7190c452ddb68.check",
+      "target_export": {
+        "bytes": 11957991,
+        "sha256": "b29cffcd9043e618de3f5fb9d749665bb79d9a62847e15ab7e3003a6ca768bd6"
+      }
+    },
+    {
+      "answer_sha256": "615bdd17c2556f82f384392ea8557f8cc88b03501c759e23093ab0b2a9b5cd48",
+      "candidate": "mertens-l3-per-value-2adic",
+      "group": "M1",
+      "input": 50,
+      "local_callgrind_ir_samples": [
+        188939801
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        13270594,
+        13232743
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        85668,
+        84960
+      ],
+      "recorded_wall_median_ns": 13251669,
+      "source_sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85",
+      "target": "LeanKernelChallengeJudge.Generated_9fae636d47083a7908730c69.check",
+      "target_export": {
+        "bytes": 10824572,
+        "sha256": "e97ed2720b308465df913f7ffdc5f61ee3d10b8093b84ebe6f7e8d49562a14c8"
+      }
+    },
+    {
+      "answer_sha256": "e5e0093f285a4fb94c3fcc2ad7fd04edd10d429ccda87a9aa5e4718efadf182e",
+      "candidate": "mertens-000-official",
+      "group": "M2",
+      "input": 80,
+      "local_callgrind_ir_samples": [
+        447750330
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        31852632,
+        31444127
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        95780,
+        95744
+      ],
+      "recorded_wall_median_ns": 31648380,
+      "source_sha256": "8e2890506e0449cdfecdb5f9f4c41ad7cc856c8c9dd8258ac6314aa069976dee",
+      "target": "LeanKernelChallengeJudge.Generated_6d3524b4d711382164125b26.check",
+      "target_export": {
+        "bytes": 11956853,
+        "sha256": "0fe4daacae9ae3ec3b5df99de7c4cffd0a681a36c4cc9c09a2c21e357746bd0d"
+      }
+    },
+    {
+      "answer_sha256": "e5e0093f285a4fb94c3fcc2ad7fd04edd10d429ccda87a9aa5e4718efadf182e",
+      "candidate": "mertens-l2-odd-half-succ-induction",
+      "group": "M2",
+      "input": 80,
+      "local_callgrind_ir_samples": [
+        166301978
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        11857881,
+        11716622
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        89016,
+        89964
+      ],
+      "recorded_wall_median_ns": 11787252,
+      "source_sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9",
+      "target": "LeanKernelChallengeJudge.Generated_391406d671f6a5dfa5d5204f.check",
+      "target_export": {
+        "bytes": 11958065,
+        "sha256": "8ad11f116d7fa7031acdfec6d31e85970c0b710bbf074164a4599a250a2a09f0"
+      }
+    },
+    {
+      "answer_sha256": "e5e0093f285a4fb94c3fcc2ad7fd04edd10d429ccda87a9aa5e4718efadf182e",
+      "candidate": "mertens-l2-odd-half-filter-cancellation",
+      "group": "M2",
+      "input": 80,
+      "local_callgrind_ir_samples": [
+        166391760
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        11828525,
+        11845717
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        89684,
+        89928
+      ],
+      "recorded_wall_median_ns": 11837121,
+      "source_sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77",
+      "target": "LeanKernelChallengeJudge.Generated_79b1c73c4fd6a85ac310e719.check",
+      "target_export": {
+        "bytes": 11958022,
+        "sha256": "97984494cd753aeb628e9a5112078d551a63f4661beff940e221ce92db32079e"
+      }
+    },
+    {
+      "answer_sha256": "e5e0093f285a4fb94c3fcc2ad7fd04edd10d429ccda87a9aa5e4718efadf182e",
+      "candidate": "mertens-l3-per-value-2adic",
+      "group": "M2",
+      "input": 80,
+      "local_callgrind_ir_samples": [
+        317618633
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        23198608,
+        22176746
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        87664,
+        87368
+      ],
+      "recorded_wall_median_ns": 22687677,
+      "source_sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85",
+      "target": "LeanKernelChallengeJudge.Generated_85e661b12507859c4c11a05e.check",
+      "target_export": {
+        "bytes": 10824602,
+        "sha256": "88c31f508a04c8c0eff5904f038b83bec10ca3efef8251c5ca4f70d64f19da89"
+      }
+    },
+    {
+      "answer_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "candidate": "mertens-000-official",
+      "group": "M2",
+      "input": 150,
+      "local_callgrind_ir_samples": [
+        893169199
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        74708716,
+        73909176
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        112096,
+        112300
+      ],
+      "recorded_wall_median_ns": 74308946,
+      "source_sha256": "8e2890506e0449cdfecdb5f9f4c41ad7cc856c8c9dd8258ac6314aa069976dee",
+      "target": "LeanKernelChallengeJudge.Generated_a9cde81458e27f4a13e3f63f.check",
+      "target_export": {
+        "bytes": 11956764,
+        "sha256": "1f86666d4f69feba19be3342d65d611b4134991e8ffbfd985a876060cda65c3d"
+      }
+    },
+    {
+      "answer_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "candidate": "mertens-l2-odd-half-succ-induction",
+      "group": "M2",
+      "input": 150,
+      "local_callgrind_ir_samples": [
+        347476989
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        24353812,
+        24008657
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        89368,
+        89508
+      ],
+      "recorded_wall_median_ns": 24181235,
+      "source_sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9",
+      "target": "LeanKernelChallengeJudge.Generated_1c4742d70bdd69acaf5386a5.check",
+      "target_export": {
+        "bytes": 11957976,
+        "sha256": "d17f406198ce179d5193f553d3c0f1dbdca400961e86dafc1bbf591a4da2b98f"
+      }
+    },
+    {
+      "answer_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "candidate": "mertens-l2-odd-half-filter-cancellation",
+      "group": "M2",
+      "input": 150,
+      "local_callgrind_ir_samples": [
+        347444767
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        24280895,
+        24754092
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        89716,
+        89960
+      ],
+      "recorded_wall_median_ns": 24517494,
+      "source_sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77",
+      "target": "LeanKernelChallengeJudge.Generated_815a75c379227001524642d1.check",
+      "target_export": {
+        "bytes": 11957933,
+        "sha256": "9485ff7a5d47e13e369f31d20e687a031077cb08cafe95d5489c9acbec5981b3"
+      }
+    },
+    {
+      "answer_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "candidate": "mertens-l3-per-value-2adic",
+      "group": "M2",
+      "input": 150,
+      "local_callgrind_ir_samples": [
+        641422685
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        51025888,
+        51139913
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        100052,
+        99956
+      ],
+      "recorded_wall_median_ns": 51082901,
+      "source_sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85",
+      "target": "LeanKernelChallengeJudge.Generated_63e9ee104532da6af23de7a8.check",
+      "target_export": {
+        "bytes": 10824513,
+        "sha256": "501173f03d13b8a58a6c10184f75215261d504b86d24747f548c62749217ccf7"
+      }
+    },
+    {
+      "answer_sha256": "37aa1ccf80e481832b2db282d4d4f895ee1e31219b7d0f6aee8dc8968828341b",
+      "candidate": "mertens-000-official",
+      "group": "M3",
+      "input": 300,
+      "local_callgrind_ir_samples": [
+        1902080202
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        180268901,
+        181184252
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        151076,
+        151196
+      ],
+      "recorded_wall_median_ns": 180726577,
+      "source_sha256": "8e2890506e0449cdfecdb5f9f4c41ad7cc856c8c9dd8258ac6314aa069976dee",
+      "target": "LeanKernelChallengeJudge.Generated_801c6a425fdf3f0e7b212922.check",
+      "target_export": {
+        "bytes": 11956854,
+        "sha256": "a9c8c730acd11583e14dc4cd5efcb4715da92d8b7e1c56e0af979bfa1f544fba"
+      }
+    },
+    {
+      "answer_sha256": "37aa1ccf80e481832b2db282d4d4f895ee1e31219b7d0f6aee8dc8968828341b",
+      "candidate": "mertens-l2-odd-half-succ-induction",
+      "group": "M3",
+      "input": 300,
+      "local_callgrind_ir_samples": [
+        754638100
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        62920297,
+        65407760
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        105872,
+        106028
+      ],
+      "recorded_wall_median_ns": 64164029,
+      "source_sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9",
+      "target": "LeanKernelChallengeJudge.Generated_a2fd1a5896aa07f76c6dfcac.check",
+      "target_export": {
+        "bytes": 11958066,
+        "sha256": "63ffaea09a08f0442addbc127ed5a8f4b12b823ad8f7928c865e2d6e7877b1d5"
+      }
+    },
+    {
+      "answer_sha256": "37aa1ccf80e481832b2db282d4d4f895ee1e31219b7d0f6aee8dc8968828341b",
+      "candidate": "mertens-l2-odd-half-filter-cancellation",
+      "group": "M3",
+      "input": 300,
+      "local_callgrind_ir_samples": [
+        754771477
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        68866770,
+        90403742
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        105384,
+        106032
+      ],
+      "recorded_wall_median_ns": 79635256,
+      "source_sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77",
+      "target": "LeanKernelChallengeJudge.Generated_efdb9e256c1dc4aff15f2e38.check",
+      "target_export": {
+        "bytes": 11958023,
+        "sha256": "959ce5f1e5a16b451bca689c574e1bad7385ab02edf421391d8801ef3b5ab192"
+      }
+    },
+    {
+      "answer_sha256": "37aa1ccf80e481832b2db282d4d4f895ee1e31219b7d0f6aee8dc8968828341b",
+      "candidate": "mertens-l3-per-value-2adic",
+      "group": "M3",
+      "input": 300,
+      "local_callgrind_ir_samples": [
+        1376546269
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        126143758,
+        124180591
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        128924,
+        128444
+      ],
+      "recorded_wall_median_ns": 125162175,
+      "source_sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85",
+      "target": "LeanKernelChallengeJudge.Generated_ab2b223332adebe657cb0adf.check",
+      "target_export": {
+        "bytes": 10824603,
+        "sha256": "96c9c87d77bfc9a14ee33aa015f5a015faf2ace41d56d12daa670b8ff2b5a672"
+      }
+    },
+    {
+      "answer_sha256": "03b26944890929ff751653acb2f2af795cee38f937f379f52ed654a68ce91216",
+      "candidate": "mertens-000-official",
+      "group": "M3",
+      "input": 500,
+      "local_callgrind_ir_samples": [
+        3352560231
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        354536915,
+        347631751
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        206928,
+        206124
+      ],
+      "recorded_wall_median_ns": 351084333,
+      "source_sha256": "8e2890506e0449cdfecdb5f9f4c41ad7cc856c8c9dd8258ac6314aa069976dee",
+      "target": "LeanKernelChallengeJudge.Generated_224aed3b10c4bb022026dee8.check",
+      "target_export": {
+        "bytes": 11956854,
+        "sha256": "4bb3518f0d58071801adfc0160b88aa54e7cd5570d109b7fc7372940f172c6c4"
+      }
+    },
+    {
+      "answer_sha256": "03b26944890929ff751653acb2f2af795cee38f937f379f52ed654a68ce91216",
+      "candidate": "mertens-l2-odd-half-succ-induction",
+      "group": "M3",
+      "input": 500,
+      "local_callgrind_ir_samples": [
+        1357571974
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        124793574,
+        125302731
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        128640,
+        128704
+      ],
+      "recorded_wall_median_ns": 125048153,
+      "source_sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9",
+      "target": "LeanKernelChallengeJudge.Generated_9f558b2c32ad2db55e5eb604.check",
+      "target_export": {
+        "bytes": 11958066,
+        "sha256": "0bf12c61eb99042a1c4a42edb6a55d9b8c1067e9f5233e8eed308947d19b193c"
+      }
+    },
+    {
+      "answer_sha256": "03b26944890929ff751653acb2f2af795cee38f937f379f52ed654a68ce91216",
+      "candidate": "mertens-l2-odd-half-filter-cancellation",
+      "group": "M3",
+      "input": 500,
+      "local_callgrind_ir_samples": [
+        1358828495
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        127858696,
+        124297292
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        128428,
+        127856
+      ],
+      "recorded_wall_median_ns": 126077994,
+      "source_sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77",
+      "target": "LeanKernelChallengeJudge.Generated_8946cab6681aae7c511209f8.check",
+      "target_export": {
+        "bytes": 11958023,
+        "sha256": "d7e8867d666ba85a84c4115645489905f67b451404ebd91e29a3dd1f95df6b1d"
+      }
+    },
+    {
+      "answer_sha256": "03b26944890929ff751653acb2f2af795cee38f937f379f52ed654a68ce91216",
+      "candidate": "mertens-l3-per-value-2adic",
+      "group": "M3",
+      "input": 500,
+      "local_callgrind_ir_samples": [
+        2439188138
+      ],
+      "local_kernel_replay_wall_ns_samples": [
+        239932764,
+        238856971
+      ],
+      "missing": {},
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        167880,
+        167956
+      ],
+      "recorded_wall_median_ns": 239394868,
+      "source_sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85",
+      "target": "LeanKernelChallengeJudge.Generated_b9565077536f69c2ca3c605e.check",
+      "target_export": {
+        "bytes": 10824603,
+        "sha256": "c4574665451e73d62562bf33fbbceab70b10325a55e46c33eb8ab853624d74a1"
+      }
+    }
+  ],
+  "same_export_AA": [
+    {
+      "callgrind_ir": 125288109,
+      "callgrind_log_sha256": "917dbbda415d99db58eeeb8c3c9da41121b0e23ef612df2e8ccda39f668b2a43",
+      "candidate": "mertens-000-official",
+      "input": 25,
+      "of_export_sha256": "f45260d31ab5765c92d099c760a4a4ee2b56b92404f9d100001539084451a141",
+      "scope": "software-instrumented Ir including small measureReplay wrapper; not official PMU"
+    },
+    {
+      "callgrind_ir": 265326091,
+      "callgrind_log_sha256": "a74c0f6a666bac34430cdf244f64216c7e09fcc0ebc3c2962835a0ce14d73ca0",
+      "candidate": "mertens-000-official",
+      "input": 50,
+      "of_export_sha256": "ace5389586f529ce6118aa176d2f827a0a890f7f7c3d570e85a7e0147ea74846",
+      "scope": "software-instrumented Ir including small measureReplay wrapper; not official PMU"
+    },
+    {
+      "callgrind_ir": 447792529,
+      "callgrind_log_sha256": "74e038e8a0a9c7c83bdb8527c6ddeb077abd8b3f50116e22338642f7b52cd101",
+      "candidate": "mertens-000-official",
+      "input": 80,
+      "of_export_sha256": "0fe4daacae9ae3ec3b5df99de7c4cffd0a681a36c4cc9c09a2c21e357746bd0d",
+      "scope": "software-instrumented Ir including small measureReplay wrapper; not official PMU"
+    },
+    {
+      "callgrind_ir": 893048829,
+      "callgrind_log_sha256": "b1eab82a2561a021872014d77dac56267c5142ba148f148305804b4cfc107d54",
+      "candidate": "mertens-000-official",
+      "input": 150,
+      "of_export_sha256": "1f86666d4f69feba19be3342d65d611b4134991e8ffbfd985a876060cda65c3d",
+      "scope": "software-instrumented Ir including small measureReplay wrapper; not official PMU"
+    },
+    {
+      "callgrind_ir": 1902030194,
+      "callgrind_log_sha256": "dd546654c22c6553dede04c4c2b33eb5c75d1b5b070bf76bae64d48feed5e27c",
+      "candidate": "mertens-000-official",
+      "input": 300,
+      "of_export_sha256": "a9c8c730acd11583e14dc4cd5efcb4715da92d8b7e1c56e0af979bfa1f544fba",
+      "scope": "software-instrumented Ir including small measureReplay wrapper; not official PMU"
+    },
+    {
+      "callgrind_ir": 3346876058,
+      "callgrind_log_sha256": "64cc0914434c80bade53df05135adf989639c18db9f53629a4aff01617c3c723",
+      "candidate": "mertens-000-official",
+      "input": 500,
+      "of_export_sha256": "4bb3518f0d58071801adfc0160b88aa54e7cd5570d109b7fc7372940f172c6c4",
+      "scope": "software-instrumented Ir including small measureReplay wrapper; not official PMU"
+    }
+  ],
+  "scope": {
+    "boundary": "target-declaration-replay-v1",
+    "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "measurement_semantics": {
+      "local_callgrind_ir": "separate Callgrind process, collection toggled at measureReplay, same export and target; software-instrumented Ir of the same window plus the wrapper, never official PMU instructions",
+      "local_kernel_replay_wall_ns": "timer-internal monotonic window around the single replay of the exported target declaration; export parsing and dependency replay occur outside this window, not as a measured ratio",
+      "peak_rss_kb": "procfs VmHWM reset (clear_refs 5) immediately before that window, so it is the window high-water mark of a process that already holds the parsed export and its replayed closure: baseline-inclusive, not the target's incremental footprint"
+    },
+    "official_commit": "940f0a2ead23ef70ab1387edabb347e629111edd",
+    "plan_scope": "unseeded-public-full",
+    "repetitions": {
+      "local_callgrind_ir": 1,
+      "same_export_AA": 1,
+      "wall": 2
+    },
+    "run_id": "stage1-mertens-fourway-public-20261121-v1",
+    "target_proof_encoding": "direct-rfl-v1-experimental",
+    "tool_sha256": {
+      "config": "9d528bd3996064e6cc50208a43236b57b0e786100f147dc92301b6b6595d9031",
+      "exporter": "805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5",
+      "profile_stage1": "bd1a5aade746cc146d9415b76210c337b981926b728030fa8b63d7e3f7daed1a",
+      "spec": "b6280d62b9b46e2c22d6df74545486702bcdee5606045c60ce6a1328de7ee645",
+      "timer": "11935a7534b21302a2b860331e6e82a41397cdfbeb7e942e88d0bb4ec148d58f",
+      "valgrind": "4652774bd116cb49951ef74115ad4237cad5021b2bd4d80002f09d986ec438b9"
+    }
+  },
+  "sources": {
+    "mertens-000-official": {
+      "bytes": 819,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "problems/mertens/candidates/mertens-000-official/Submission.lean",
+      "public_path": "evidence/theorem-sources/families/mertens/official/Submission.lean",
+      "sha256": "8e2890506e0449cdfecdb5f9f4c41ad7cc856c8c9dd8258ac6314aa069976dee"
+    },
+    "mertens-l2-odd-half-filter-cancellation": {
+      "bytes": 8540,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "problems/mertens/candidates/mertens-l2-odd-half-filter-cancellation/Submission.lean",
+      "public_path": "evidence/theorem-sources/families/mertens/odd-half-filter/Submission.lean",
+      "sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77"
+    },
+    "mertens-l2-odd-half-succ-induction": {
+      "bytes": 8655,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "problems/mertens/candidates/mertens-l2-odd-half-succ-induction/Submission.lean",
+      "public_path": "evidence/theorem-sources/families/mertens/odd-half-succ/Submission.lean",
+      "sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9"
+    },
+    "mertens-l3-per-value-2adic": {
+      "bytes": 3997,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "problems/mertens/candidates/mertens-l3-per-value-2adic/Submission.lean",
+      "public_path": "evidence/theorem-sources/families/mertens/per-value-2adic/Submission.lean",
+      "sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85"
+    }
+  }
+}

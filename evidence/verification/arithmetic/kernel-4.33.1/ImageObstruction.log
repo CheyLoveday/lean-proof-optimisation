@@ -1,0 +1,13 @@
+'ArithmeticCompression.ImageObstruction.second_factored' does not depend on any axioms
+'ArithmeticCompression.ImageObstruction.image5_iff_not_orphan' does not depend on any axioms
+'ArithmeticCompression.ImageObstruction.every_four_window' does not depend on any axioms
+'ArithmeticCompression.ImageObstruction.cube_abcd_e_one' does not depend on any axioms
+'ArithmeticCompression.ImageObstruction.cube_bcde_a_one' does not depend on any axioms
+'ArithmeticCompression.ImageObstruction.cube_acde_b_zero' does not depend on any axioms
+'ArithmeticCompression.ImageObstruction.cube_abcd_in_image' depends on axioms: [propext]
+'ArithmeticCompression.ImageObstruction.cube_bcde_in_image' depends on axioms: [propext]
+'ArithmeticCompression.ImageObstruction.cube_acde_in_image' depends on axioms: [propext]
+'ArithmeticCompression.ImageObstruction.incompatible_quartics' depends on axioms: [propext]
+'ArithmeticCompression.ImageObstruction.no_image_agreement_of_fourth_parity_law' depends on axioms: [propext,
+ Quot.sound]
+'ArithmeticCompression.ImageObstruction.output_from_spatial_difference' does not depend on any axioms

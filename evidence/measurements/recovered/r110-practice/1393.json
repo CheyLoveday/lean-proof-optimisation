@@ -1,0 +1,95 @@
+{
+  "source": "owner-supplied Playground result view",
+  "source_transcript_path": "source-transcript.txt",
+  "source_transcript_sha256": "dc64a7f843d47e91427e88f3b6fa12f8958540e88ba332e522458ebccfcfbcc3",
+  "source_transcript_format": "transcribed visible result fields, layout normalized, navigation omitted",
+  "channel": "public-practice",
+  "run_number": 1393,
+  "candidate": "r110-halo4-frozen",
+  "name_attribution": "displayed run label and owner identification of Halo4",
+  "displayed_date_time": "Nov 20, 2026, 08:44 PM",
+  "created_utc": null,
+  "revision": null,
+  "contract_version": null,
+  "toolchain_image": null,
+  "candidate_path": "intake/2026-11-20-r110-halo4/packet/push2_evolution/halo_candidate/Submission.lean",
+  "local_candidate_bytes": 549153,
+  "local_candidate_sha256": "b50f94c80cd01da4a615598ea1a997eaa965cf7a89c3f42c7e5993b9735c5e54",
+  "uploaded_bytes_sha256": null,
+  "groups_completed": 3,
+  "groups_total": 3,
+  "elapsed_seconds": 52.46,
+  "overall_peak_mib": 127.7,
+  "stages": [
+    {
+      "name": "Waiting for evaluator capacity",
+      "status": "done",
+      "elapsed_ms": 4
+    },
+    {
+      "name": "Comparator",
+      "status": "done",
+      "elapsed_ms": 38897
+    },
+    {
+      "name": "Axiom audit",
+      "status": "done",
+      "elapsed_ms": 530
+    },
+    {
+      "name": "Preparing performance cases",
+      "status": "done",
+      "elapsed_ms": 8296
+    },
+    {
+      "name": "Waiting for performance measurement",
+      "status": "done",
+      "elapsed_ms": 3
+    },
+    {
+      "name": "Performance measurement",
+      "status": "done",
+      "elapsed_ms": 4356
+    }
+  ],
+  "cases": [
+    {
+      "group": "C1",
+      "n": 12551916119,
+      "steps": 2,
+      "median_instructions": 533046,
+      "median_wall_ms": 0.058109,
+      "max_peak_mib": 65.3,
+      "status": "success",
+      "repetitions": 3,
+      "attempts": null
+    },
+    {
+      "group": "C2",
+      "n": 18550129185,
+      "steps": 4,
+      "median_instructions": 561638,
+      "median_wall_ms": 0.05821,
+      "max_peak_mib": 65.4,
+      "status": "success",
+      "repetitions": 3,
+      "attempts": null
+    },
+    {
+      "group": "C3",
+      "n": 34820276714,
+      "steps": 8,
+      "median_instructions": 661535,
+      "median_wall_ms": 0.064131,
+      "max_peak_mib": 65.3,
+      "status": "success",
+      "repetitions": 3,
+      "attempts": null
+    }
+  ],
+  "sum_of_three_case_medians": 1756219,
+  "owner_selection": "Halo4 selected by owner as final submission",
+  "official_submission_receipt": null,
+  "official_computation_instructions": null,
+  "official_rank": null
+}

@@ -1,0 +1,162 @@
+{
+  "kind": "portable historical evidence summary",
+  "corpus_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+  "notes": [
+    "Historical results only. Native leanchecker --fresh reports original module checks. Independent checker coverage is not inferred.",
+    "Public-root axiom sets and declaration-level audits are distinguished. A source-bound module check is not a separate per-declaration export.",
+    "Original receipt locations are private provenance; this file records scoped outcomes and source identities without private filesystem paths."
+  ],
+  "sources": {
+    "baseline": {
+      "family": "polydisc",
+      "published_source": "evidence/theorem-sources/families/polydisc/baseline/Submission.lean",
+      "bytes": 450,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/polydisc/candidates/polydisc-l0-subresultant-readable/Submission.lean",
+      "source_sha256": "8cf361a14699c741916e8664320937867a78320053cc49ce79da3920b6a4768e",
+      "specification": {
+        "path": "evidence/sources/specifications/polydisc/Spec.lean",
+        "sha256": "2ae3e1a2d8972346f1a191cee945b8b7023f11238fc45a015f3d6130887bc1e0",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "lcg-shift": {
+      "family": "polydisc",
+      "published_source": "evidence/theorem-sources/families/polydisc/lcg-shift/Submission.lean",
+      "bytes": 2189,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/polydisc/candidates/polydisc-l2-shifted-lcgwords/Submission.lean",
+      "source_sha256": "56ac31880fae71220fae375643436aa39255fcfad5421f268496782daa191a96",
+      "specification": {
+        "path": "evidence/sources/specifications/polydisc/Spec.lean",
+        "sha256": "2ae3e1a2d8972346f1a191cee945b8b7023f11238fc45a015f3d6130887bc1e0",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "fused-defs": {
+      "family": "polydisc",
+      "published_source": "evidence/theorem-sources/families/polydisc/fused-defs/FusedDefs.lean",
+      "bytes": 5044,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m4/experiments/op-m4-polydisc-fusedtrim-d1-v1/src/FusedDefs.lean",
+      "source_sha256": "4962698392b550f7a47c84de6dddccad4b14e6af695a30fc8622e5cf09716de2",
+      "specification": {
+        "path": "evidence/sources/specifications/polydisc/Spec.lean",
+        "sha256": "2ae3e1a2d8972346f1a191cee945b8b7023f11238fc45a015f3d6130887bc1e0",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "d1-targets": {
+      "family": "polydisc",
+      "published_source": "evidence/theorem-sources/families/polydisc/d1-targets/Targets.lean",
+      "bytes": 1250,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m4/experiments/op-m4-polydisc-fusedtrim-d1-v1/src/Targets.lean",
+      "source_sha256": "cbca08baf0ca4f2398c279e672995c7c13277827f4f9ddecd81ceb8a017ab3fe"
+    }
+  },
+  "proof_receipts": {
+    "lcg-shift": {
+      "scope": "Historical source proof verification. The polynomial generator is related to the same locked PRS and Bareiss fallback.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/polydisc/lcg-shift/Submission.lean",
+      "source_sha256": "56ac31880fae71220fae375643436aa39255fcfad5421f268496782daa191a96",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/polydisc-l2-shifted-lcgwords/proof-gate/proof-gate.json",
+          "sha256": "acb5e41b1bd7c8699c5083150b5fab5b548abd4663ecac1c4d4d7a7ea66607cb",
+          "bytes": 2134
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n, Submission.impl n = discSpec n"
+      },
+      "root_axioms": [
+        "propext"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": []
+    },
+    "fused-defs": {
+      "scope": "Historical compilation and printed axioms on general helper equivalences. No candidate-specific native fresh result was reported.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/polydisc/fused-defs/FusedDefs.lean",
+      "source_sha256": "4962698392b550f7a47c84de6dddccad4b14e6af695a30fc8622e5cf09716de2",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m4/experiments/op-m4-polydisc-fusedtrim-d1-v1/report.md",
+          "sha256": "3d87151ed28c621f67b303ce1db2a1066d03e26ef20c17867838b8ca9aecba65",
+          "bytes": 8659
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": null
+      },
+      "root_axioms": null,
+      "named_axioms": {
+        "PolyFused.cancelPseudoLeadingTrim_eq": [
+          "propext"
+        ],
+        "PolyFused.pseudoRemainderGoTrimmed_eq": [
+          "propext"
+        ],
+        "PolyFused.pseudoRemainderTrimmed_eq": [
+          "propext"
+        ],
+        "PolyFused.normalResultantGoTrimmed_eq": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PolyFused.normalResultantTrimmed_eq": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "negative_and_boundary_controls": [
+        "Empty dividend and empty divisor branches preserved. A concrete cancellation produces [2] from [1,2] and [1]."
+      ]
+    },
+    "d1-targets": {
+      "scope": "Historical finite D1 target result for .isSome at n=19337098. This target does not supply the value of the resultant.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/polydisc/d1-targets/Targets.lean",
+      "source_sha256": "cbca08baf0ca4f2398c279e672995c7c13277827f4f9ddecd81ceb8a017ab3fe",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m4/experiments/op-m4-polydisc-fusedtrim-d1-v1/report.md",
+          "sha256": "3d87151ed28c621f67b303ce1db2a1066d03e26ef20c17867838b8ca9aecba65",
+          "bytes": 8659
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": null,
+        "plain_target_replay": "A and B passed"
+      },
+      "root_axioms": null,
+      "named_axioms": {
+        "TargetA.check": [
+          "propext"
+        ],
+        "TargetB.check": [
+          "propext"
+        ]
+      },
+      "negative_and_boundary_controls": [
+        "False expected B target rejected by pinned Lean; no olean resulted."
+      ]
+    }
+  }
+}

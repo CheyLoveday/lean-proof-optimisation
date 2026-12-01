@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 550 398">
+<title>Labelled pair predecessor graph</title>
+<desc>Four nodes represent pairs. Every binary triple gives a directed edge from its first pair to its second pair, labelled with the Rule 110 value.</desc>
+<metadata>Generated view. Source figures/source/rule110_figures.py SHA-256 64e0e4ca03d2faff83c0346d70fd21c00c67b5ec97a343c77f2d78190f3f0a41. Command: python3 figures/source/rule110_figures.py.</metadata>
+<rect x="0" y="0" width="550" height="398" rx="12" fill="#fbfdfe" stroke="none"/>
+<g font-family="system-ui, sans-serif">
+<defs>
+<marker id="arr-zero" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#bb400d"/></marker>
+<marker id="arr-one" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#006f79"/></marker>
+</defs>
+<text x="29" y="34" font-size="20" fill="#12283a" text-anchor="start" font-weight="700">Four-state predecessor automaton</text>
+<text x="29" y="59" font-size="14" fill="#506678" text-anchor="start" font-weight="400">A triple abc gives an edge ab → bc labelled by the Rule 110 output.</text>
+<path d="M105,134 C49,92 130,65 132,130" fill="none" stroke="#bb400d" stroke-width="2.2" marker-end="url(#arr-zero)"/>
+<text x="94" y="87" font-size="16" fill="#bb400d" text-anchor="middle" font-weight="700">0</text>
+<path d="M148,151 L331,151" fill="none" stroke="#006f79" stroke-width="2.2" marker-end="url(#arr-one)"/>
+<text x="239" y="142" font-size="16" fill="#006f79" text-anchor="middle" font-weight="700">1</text>
+<path d="M338,175 C282,245 215,270 147,292" fill="none" stroke="#006f79" stroke-width="2.2" marker-end="url(#arr-one)"/>
+<text x="252" y="248" font-size="16" fill="#006f79" text-anchor="middle" font-weight="700">1</text>
+<path d="M361,181 L361,274" fill="none" stroke="#006f79" stroke-width="2.2" marker-end="url(#arr-one)"/>
+<text x="377" y="232" font-size="16" fill="#006f79" text-anchor="middle" font-weight="700">1</text>
+<path d="M120,274 L120,181" fill="none" stroke="#bb400d" stroke-width="2.2" marker-end="url(#arr-zero)"/>
+<text x="104" y="232" font-size="16" fill="#bb400d" text-anchor="middle" font-weight="700">0</text>
+<path d="M146,285 C209,241 269,199 332,166" fill="none" stroke="#006f79" stroke-width="2.2" marker-end="url(#arr-one)"/>
+<text x="218" y="224" font-size="16" fill="#006f79" text-anchor="middle" font-weight="700">1</text>
+<path d="M331,302 L148,302" fill="none" stroke="#006f79" stroke-width="2.2" marker-end="url(#arr-one)"/>
+<text x="239" y="327" font-size="16" fill="#006f79" text-anchor="middle" font-weight="700">1</text>
+<path d="M380,316 C435,362 471,275 384,287" fill="none" stroke="#bb400d" stroke-width="2.2" marker-end="url(#arr-zero)"/>
+<text x="450" y="319" font-size="16" fill="#bb400d" text-anchor="middle" font-weight="700">0</text>
+<circle cx="122" cy="155" r="25" fill="#fbfdfe" stroke="#12283a" stroke-width="2"/>
+<text x="122" y="161" font-size="17" fill="#12283a" text-anchor="middle" font-weight="700">00</text>
+<circle cx="357" cy="155" r="25" fill="#fbfdfe" stroke="#12283a" stroke-width="2"/>
+<text x="357" y="161" font-size="17" fill="#12283a" text-anchor="middle" font-weight="700">01</text>
+<circle cx="122" cy="300" r="25" fill="#fbfdfe" stroke="#12283a" stroke-width="2"/>
+<text x="122" y="306" font-size="17" fill="#12283a" text-anchor="middle" font-weight="700">10</text>
+<circle cx="357" cy="300" r="25" fill="#fbfdfe" stroke="#12283a" stroke-width="2"/>
+<text x="357" y="306" font-size="17" fill="#12283a" text-anchor="middle" font-weight="700">11</text>
+<text x="29" y="376" font-size="15" fill="#bb400d" text-anchor="start" font-weight="700">0-edge</text>
+<text x="105" y="376" font-size="15" fill="#006f79" text-anchor="start" font-weight="700">1-edge</text>
+<text x="186" y="376" font-size="14" fill="#506678" text-anchor="start" font-weight="400">A cyclic predecessor corresponds to a closed walk.</text>
+</g>
+</svg>

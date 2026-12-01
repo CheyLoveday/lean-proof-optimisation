@@ -1,0 +1,255 @@
+{
+  "type": "Source-checked reconstruction of a historical Lean gate",
+  "run_id": "20261117T020605290588Z-global-dynamics-c03c6c1c997f",
+  "lean_toolchain": "4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "runtime": "Historical Lean compile with autoImplicit=false, warningAsError=true",
+  "exit_code": 0,
+  "result": "evidence/verification/rule110/global-dynamics/historical-result.json",
+  "historical_source_manifest": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "runs/20261117T020605290588Z-global-dynamics-c03c6c1c997f/manifest.json",
+    "source_sha256": "8d924d3bbd03d74dcb6bae41037a158816f2a64a0eb71483997f23564659e285",
+    "bytes": 27830
+  },
+  "historical_axiom_log": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "runs/20261117T020605290588Z-global-dynamics-c03c6c1c997f/logs/lean-audit.log",
+    "source_sha256": "7b8e8a6c13969adb92f9e8960b3e691ca2c3348f8919d9e56e70e7f234db1306",
+    "bytes": 12896
+  },
+  "retained_stdout": "evidence/verification/rule110/global-dynamics/axiom-and-statement-output.txt",
+  "theorem_roster_matched": 47,
+  "source_files_sha256": {
+    "evidence/theorem-sources/rule110/first-principles/Rule110CausalCones.lean": "6c3371e594cc8c53c335d4e45d1c13050b4fef0cff15654b6301ad921310d17c",
+    "evidence/theorem-sources/rule110/first-principles/Rule110DamageMemory.lean": "efea90c91339ab3725f6b21adcf04dac2d2463f143f3731ae9985551eaa4c647",
+    "evidence/theorem-sources/rule110/first-principles/Rule110LocalCalculus.lean": "7fa1c0c0ccdc5e64b449ecb3ed4d1843c24d2015b2f46564f8496261a9d1f1f7",
+    "evidence/theorem-sources/rule110/first-principles/Rule110SpecCausal.lean": "6b35b2ac4af31695cb614c77d16ac046d13dd885e38ea7ac6e68a09a3692fffb",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110ConeSharpness.lean": "a341f505053118b4b8a427f72feaf4c2e6d5a59c73eeb8435eeda74f2afe3008",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110CoupledState.lean": "d12808d8efb6b033421393ed9d495f653a94948aab1c13cb6d64720ab187bb36",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110Cycle384.lean": "c9a00d987341a7b6d2dd90c9c8a3dccbaacbd6b783de1ca84f625492c9585833",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110CyclePeriod.lean": "261897750e691e46a3b660cb03c82f94b59ecc091bde7bc7dd65e1409f4e0433",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110CyclicPredecessor.lean": "0c56099f5e9a588104936fce806a85d3251c0c12a79721190eb9b09b72aeeffe",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110ForbiddenWord.lean": "011251515b4f8b9c8a45eb2abbada016f182f9e12790f54b28510201a840c8b2",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110ForbiddenWordLink.lean": "9eb0dae3e28c7ba4d225d7e60b147224a539353a7441bb52707132065a45984a",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110ImageInvariant.lean": "84b04ad64441e5d6fe405c00b3762222d525f05eaea8ba627ff1dcb74687638b",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110PeriodObstruction.lean": "4306190af6ef82259abb856190dc977fbb43eaf717491c5b801d722bed9c5974",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110SharpCone.lean": "92bf0afbd3c96ea0c33da7c285c5ab9cbfa2ea7728e772e484ad2c254c84365b",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110SpecBridge.lean": "90ec2d954ef3f16d743bd0921ee4bad85328c8fc2f52ad79be9a3732edb4e689",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110TraceFibre.lean": "275ae3a2de366967cd7ce6d5fd4973ccfb60ac3f384f0e3330012d850a64abbb",
+    "evidence/theorem-sources/rule110/global-dynamics/Rule110Travelling.lean": "476f9a564556180bb967256d96b9d0b5446872f21428c1c2f1ad6598cf1eef64",
+    "evidence/theorem-sources/rule110/global-dynamics/Audit.lean": "9af4fb1d55ff8909cce72823e88bc0ef74170e97226efad3440a0f2e18d2ef11"
+  },
+  "specification": {
+    "file": "evidence/theorem-sources/rule110/Spec.lean",
+    "sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0",
+    "upstream_revision": "940f0a2ead23ef70ab1387edabb347e629111edd"
+  },
+  "competition_lock": "evidence/verification/rule110/historical-competition-lock.json",
+  "declaration_axioms": {
+    "Rule110GlobalDynamics.evolve_no_orphan_01010": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.iterRow_no_orphan_01010": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.imageTail_step_eq_evolve": [
+      "propext"
+    ],
+    "Rule110GlobalDynamics.phase_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.phase_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.phase_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.wave_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.wave_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.singleOne_far_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.singleOne_boundary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.reduced_endpoint_influential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.cannot_reduce_left_input_radius": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ordinary_endpoint_influential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.cannot_reduce_right_input_radius": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.sharp_asymmetric_cone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_wave_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.no_wave_translation_at_least_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_initial_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_wave_blocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_wave_at_mod_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.shift_256_ringWave": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_wave_384": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_wave_no_short_return": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_initial_386": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ringInitial_exact_cycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.lift256_ringInitialRow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ringInitialRow_exact_cycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110Predecessor.no_path_010k10": [
+      "propext"
+    ],
+    "Rule110Predecessor.stepRow_ne_010k10": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Predecessor.stepRow_window_ne_010k10": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Predecessor.iterRow_window_ne_010k10": [
+      "propext",
+      "Quot.sound"
+    ],
+    "existing_evolve_no_orphan_01010": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R110.exists_stepRow_iff_closedPath": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R110.traceNat_pos_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.traceNat_eq_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R110.traceNat_eq_fibre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.traceNat_eq_fibre_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.svals_length_eq_fibre_part": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.walkOf_rowOf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R110.rowOf_walkOf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R110.sum_stepRow_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.pushforward_weighted_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.sum_fibre_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CoupledState.nextPairs_pairsOf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CoupledState.second_nextPairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CoupledState.pairsOf_snd_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CoupledState.label_pairsOf": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "independent_checker": "NOT_RUN",
+  "new_lean_execution": "NOT_RUN"
+}

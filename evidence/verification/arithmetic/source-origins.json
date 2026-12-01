@@ -1,0 +1,218 @@
+{
+  "evidence/theorem-sources/arithmetic/kernel/ImageObstruction.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/arithmetic-compression/ImageObstruction.lean",
+    "source_sha256": "1fdee29637c70ec7b50ccc2d12e04811aace5bae40dd0cd97bf4f5834e80bef2",
+    "bytes": 6274
+  },
+  "evidence/theorem-sources/arithmetic/kernel/Phase.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/arithmetic-compression/Phase.lean",
+    "source_sha256": "ebe08e6fe958e1d7c5541a5ecf009446d070aa9f502991e3a01bfe3c812dd4e1",
+    "bytes": 6081
+  },
+  "evidence/theorem-sources/arithmetic/kernel/ProductWindow.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/arithmetic-compression/ProductWindow.lean",
+    "source_sha256": "f961ddcf37698ff01e883501cdf3e93bdd332f7a55ce91179f7ea330ae21fff9",
+    "bytes": 2001
+  },
+  "evidence/theorem-sources/arithmetic/kernel/Projection.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/arithmetic-compression/Projection.lean",
+    "source_sha256": "dd0299866b93c256114c518103f33597e738a00b3e78f0cb00eb29b5d9777454",
+    "bytes": 5677
+  },
+  "evidence/theorem-sources/arithmetic/kernel/Transport.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/arithmetic-compression/Transport.lean",
+    "source_sha256": "b457b113987adf7adaf62f98301a9f4f1adfd34ec90703c33006b2c01f3b8e0f",
+    "bytes": 3137
+  },
+  "evidence/theorem-sources/arithmetic/q3/BitDisjoint.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/probes/fused-h3/BitDisjoint.lean",
+    "source_sha256": "d7d3f22da79c5547a8e660edfdf5e28301c9feb504635ce41d432ac4ab52aa54",
+    "bytes": 7173
+  },
+  "evidence/theorem-sources/arithmetic/q3/Bridge.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/fused-h3/Bridge.lean",
+    "source_sha256": "556e3534d48d90f8171cb70c7cca7f941a94fe24b5108c11da25861e124f35b1",
+    "bytes": 4909
+  },
+  "evidence/theorem-sources/arithmetic/q3/DeepReviewLocal.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/probes/deep-review/DeepReviewLocal.lean",
+    "source_sha256": "dae6d97b8e82bb610b4431ef37c8ea5295953f8e2510ddff1a2b23316f7f19f7",
+    "bytes": 7036
+  },
+  "evidence/theorem-sources/arithmetic/q3/Extraction.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/fused-h3/Extraction.lean",
+    "source_sha256": "92ccfb1098253f45e070a8539214d3fff76afb108f919daf498ea29e94f5da29",
+    "bytes": 7614
+  },
+  "evidence/theorem-sources/arithmetic/q3/Fusion.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/fused-h3/Fusion.lean",
+    "source_sha256": "d5c771b974126a1d6fdcc80feab8666ddafdfe716ca7946cadde8dd17c1f054d",
+    "bytes": 5013
+  },
+  "evidence/theorem-sources/arithmetic/q3/Product.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/fused-h3/Product.lean",
+    "source_sha256": "a74fd890431ba9b6f05427ad432584882241dbad68ef6b94fc3f353c6f1de66e",
+    "bytes": 7014
+  },
+  "evidence/theorem-sources/arithmetic/q3/Products.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/fused-h3/Products.lean",
+    "source_sha256": "b0fea890aa6c77436d783a1851a5ba688de16862c5cfcbb4bcd91d586de652f9",
+    "bytes": 3104
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3Carry.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3Carry.lean",
+    "source_sha256": "de13720b8c1e39e01ec863f265ec16c1b7c76ac04ef113f29b19e2729a6ff76f",
+    "bytes": 14455
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3Decoder.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3Decoder.lean",
+    "source_sha256": "1b5d64e4388f8c84c9f133502742eeaef63b48cbcb597f06c373d91c45ad3ef0",
+    "bytes": 11257
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3DecoderBounds.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3DecoderBounds.lean",
+    "source_sha256": "634580b6f7b5a84877d6691c9b364b1f1b1aa0da642bd4a2aa0aa60c5665325e",
+    "bytes": 3852
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3Extraction.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3Extraction.lean",
+    "source_sha256": "a7d218bc6b6c39148591b260d269caf9e86123e19d00f11c08330d29e8ce0cff",
+    "bytes": 6971
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3Geometry.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3Geometry.lean",
+    "source_sha256": "544e072a571efebdef2a8dc808aa5cb338005bd651703ddafb32bcc366709028",
+    "bytes": 2712
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3IndexSwap.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3IndexSwap.lean",
+    "source_sha256": "669aafc9f749e853057626b044d1dded963399567962690b669290e7361f128c",
+    "bytes": 659
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3Initializer.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3Initializer.lean",
+    "source_sha256": "3d9e2e95d6d0a357f734bf39ccf1a03228d2a6b7e1186a5b4257a37d22335f37",
+    "bytes": 10501
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3MaskedStep.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3MaskedStep.lean",
+    "source_sha256": "36d26d349da7a3c92137860f13c441f5802cbedd509ddcc2f2b06746905e76c7",
+    "bytes": 14936
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3Phase.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3Phase.lean",
+    "source_sha256": "de5da5591d6d8c795dfd8fda6719d3d60dfe51c78920c6dc359e30a1f8c23f75",
+    "bytes": 1220
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3Product.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3Product.lean",
+    "source_sha256": "0a6a22a39b3a1a82a7e0e4b4bf768e57b2732d97a59ae9d69001a677f5eede0b",
+    "bytes": 15330
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3RegularFold.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3RegularFold.lean",
+    "source_sha256": "9d6f1545fb3a93473c8d6ebc4f88f5fc5e5cc70d606a2496bff132c9f7aa7536",
+    "bytes": 12064
+  },
+  "evidence/theorem-sources/arithmetic/q3/Q3SecondFold.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/proofs/q3/Q3SecondFold.lean",
+    "source_sha256": "065453ffae04b51424875902d59c09696a9503ae13ec02f3b98681e81af520b8",
+    "bytes": 5075
+  },
+  "evidence/theorem-sources/arithmetic/q3/R110CoupledCarryProbes.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "intake/2026-11-17-r110-deep-review/packet/R110CoupledCarryProbes.lean",
+    "source_sha256": "3ae6140ade6b7000bd5dd11edd8655ed9771e640a6782613fd90476472a21dbe",
+    "bytes": 28419
+  },
+  "evidence/theorem-sources/arithmetic/q3/R110Mul2Probes.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/probes/fused-h3/R110Mul2Probes.lean",
+    "source_sha256": "35c84da6631b7803d2889709f372326fb9855c7aa78dc20968887af8502c3983",
+    "bytes": 47326
+  },
+  "evidence/theorem-sources/arithmetic/q3/Submission.lean": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "problems/ca-rule110/candidates/r110-010-one-block-direct-positive/Submission.lean",
+    "source_sha256": "9b6881eb62a0f7feb91c1424096975405d05c0bae29707a793fe67c212d51515",
+    "bytes": 205882
+  },
+  "evidence/verification/arithmetic/image_obstruction_checks.json": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "results/arithmetic-compression/image_obstruction_checks.json",
+    "source_sha256": "7f049b3d87e4fceddca17301673e8b8faa7193908a727b9e9ce233ab35150d63",
+    "bytes": 1539
+  },
+  "evidence/verification/arithmetic/kernel-4.33.1/ImageObstruction.log": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "results/arithmetic-compression/kernel-20261118/ImageObstruction.log",
+    "source_sha256": "65002a05d9796649479374122ab71fc0abc1f08e978bcf24a12877dcdaf75ada",
+    "bytes": 1115
+  },
+  "evidence/verification/arithmetic/kernel-4.33.1/Phase.log": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "results/arithmetic-compression/kernel-20261118/Phase.log",
+    "source_sha256": "165f3b838769b1d6c43eb322ce21a8b73ad2827e287414c3822fc2fb940ecf53",
+    "bytes": 642
+  },
+  "evidence/verification/arithmetic/kernel-4.33.1/ProductWindow.log": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "results/arithmetic-compression/kernel-20261118/ProductWindow.log",
+    "source_sha256": "02f7bad0f0295184dec2615f4cc2eb42813bb3a44a48cd4789b3043f1b2a4053",
+    "bytes": 393
+  },
+  "evidence/verification/arithmetic/kernel-4.33.1/Projection.log": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "results/arithmetic-compression/kernel-20261118/Projection.log",
+    "source_sha256": "e067e8f43c6fab7b874cfe0a27a395fa0f6c235f131acc97c39280ce25658a50",
+    "bytes": 916
+  },
+  "evidence/verification/arithmetic/kernel-4.33.1/Transport.log": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "results/arithmetic-compression/kernel-20261118/Transport.log",
+    "source_sha256": "78526e4f288c36a0c8961c96e6aedef776249e10506aeaed1bab602855ceff75",
+    "bytes": 329
+  },
+  "evidence/verification/arithmetic/q3/q3-decoder-cyclic-product.json": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "results/q3-decoder-cyclic-product/result.json",
+    "source_sha256": "b3856c02c7e1f3a10cd9eaaf3d47a95f20b336ec89f5b59534a3102423c34c2f",
+    "bytes": 3261
+  },
+  "evidence/verification/arithmetic/q3/q3-initializer-to-spec.json": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "results/q3-initializer-to-spec/result.json",
+    "source_sha256": "15f7978a4f8a3b6f0763d628a96968d1ac98855041038384daa7ab070d0be6d2",
+    "bytes": 6651
+  },
+  "evidence/verification/arithmetic/q3/q3-masked-step.json": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "results/q3-masked-step/result.json",
+    "source_sha256": "77c10a40b8678bff26ee31541e069e0964a930dc64865425b95c42455f1efd7e",
+    "bytes": 5071
+  }
+}

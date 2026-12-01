@@ -1,0 +1,77 @@
+{
+  "schema": "lkc-first-principles-research-result-v1",
+  "status": "pass",
+  "exit_code": 0,
+  "lean_toolchain": "4.33.1",
+  "lean_modules_compiled": [
+    "Rule110LocalCalculus.lean",
+    "Rule110CausalCones.lean",
+    "Rule110DamageMemory.lean",
+    "Rule110SpecCausal.lean"
+  ],
+  "warning_as_error": true,
+  "auto_implicit": false,
+  "audited_declarations": 15,
+  "expected_audited_declarations": 15,
+  "axiom_whitelist_pass": true,
+  "declaration_axioms": {
+    "Rule110FirstPrinciples.rule110_anf": [
+      "propext"
+    ],
+    "Rule110FirstPrinciples.damage_identity": [
+      "propext"
+    ],
+    "Rule110FirstPrinciples.one_flip_persists_global": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Causal.macro3_eq_three_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Causal.iterate3_eq_evolve": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Causal.evolve_local": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Causal.single_flip_influence_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Damage.one_flip_persists_two_global": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Damage.cyclic_single_flip_annihilates_three": [
+      "propext"
+    ],
+    "Rule110Damage.spec_single_flip_annihilates_three": [
+      "propext"
+    ],
+    "Rule110Damage.spec_annihilation_rows_differ_at_one_cell": [
+      "propext"
+    ],
+    "Rule110Damage.spec_two_site_collision_one_step": [
+      "propext"
+    ],
+    "Rule110SpecCausal.lift256_stepRow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110SpecCausal.lift256_iterRow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110SpecCausal.iterRow_getD_eq_of_window": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "python_first_principles_tests": 12,
+  "official_evaluation": "absent",
+  "performance_measurement": "absent",
+  "scope_note": "Kernel-checked universal theorems and finite certificates are distinguished in the research report."
+}

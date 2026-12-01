@@ -6,11 +6,72 @@
     "registered_artifacts": 124
   },
   "donor": {
-    "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+    "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
     "title": "Lean Kernel Workbench",
-    "tree": "b3bfaaa227bd7b49c141efa9c824780318873d62"
+    "tree": "43c820cdea6d881bcb78018f4d882fe479b7ddb6"
   },
   "entries": [
+    {
+      "bytes": 6433,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/EXPERIMENT-SCOPE.md",
+      "role": "registry or evidence document",
+      "sha256": "2c9d423e5c4044f898d1ad9f98c583280270ee597dae5c1695ee76992d8a6839"
+    },
+    {
+      "bytes": 2179,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/contribution-registry.jsonl",
+      "role": "registry or evidence document",
+      "sha256": "460ce3afbaf83cbc1281ff5b8c4162b60bb51a1ea052168613a16683c2a0ce9d",
+      "source_records": [
+        "evidence/verification/contributions/upstream-observations.json",
+        "evidence/verification/contributions/dzq-integration.json"
+      ]
+    },
+    {
+      "bytes": 134,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/corpus-lean-declaration-coverage.json",
+      "role": "registry or evidence document",
+      "sha256": "2414345a5a8c196470aa273ce62c67c4638e4921cc20e9b08891d577ce73f06f",
+      "source_records": [
+        "evidence/corpus-refs.tsv"
+      ]
+    },
+    {
+      "bytes": 877853,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/corpus-lean-declaration-index.jsonl",
+      "role": "registry or evidence document",
+      "sha256": "c75c8a1ab7efa0deee5b9422082ba3704761f35cb5eb558264e9020b106db361",
+      "source_records": [
+        "evidence/corpus-refs.tsv"
+      ]
+    },
+    {
+      "bytes": 3538,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/corpus-refs.tsv",
+      "role": "registry or evidence document",
+      "sha256": "67a2c455a52d298f0a92cb01fa5bc2cf105913dc7412d6b5ab25a8c8cc9fd67a"
+    },
+    {
+      "bytes": 424593,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/experiment-registry.jsonl",
+      "role": "registry or evidence document",
+      "sha256": "05bc19fc8542ea3b29e9f7822e1628d0cc060ebb2a4568056edec97ae08b6eb5",
+      "source_records": [
+        "evidence/EXPERIMENT-SCOPE.md"
+      ]
+    },
     {
       "bytes": 3586568,
       "licence_basis": "Workbench exports with attributed Lean, SAIR and, where present, Mathlib content; see NOTICE.md",
@@ -254,6 +315,1022 @@
       "transformation": "Preserve complete numeric per-run observations, phases, exits, versions and digests. Remove host paths and separate traced runs from median inputs."
     },
     {
+      "bytes": 1424,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 11313,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "publication/inventory/claims.jsonl",
+          "sha256": "465b2d8073a49fa0350b92ab8e716de485be168c742b9809e2ed9e16b801bea9"
+        }
+      ],
+      "path": "evidence/measurements/recovered/bulk-raw-retrieval-gap.json",
+      "role": "registry or evidence document",
+      "sha256": "576f90ea55e630d90c054cdba209e2d1d7bf33acabbdb93671852264fff91611"
+    },
+    {
+      "bytes": 8700,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/measurements/recovered/candidate-lineage-coverage.json",
+      "role": "registry or evidence document",
+      "sha256": "443d05ae88394dbba634a170d68f8d8d2ab7b85bb01b96254e28ee2867b8c279"
+    },
+    {
+      "bytes": 38927,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 107438,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/profile.json",
+          "sha256": "09ccf1159c439ac7dd428f7c29539eebf6d75a3e08e742258cffb7043c0d0eb2"
+        },
+        {
+          "bytes": 2227,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-odd-half-succ-induction/proof-gate/proof-gate.json",
+          "sha256": "5ae90ba663a12df1c058ec6679dcab8d1ecb0fe147951e7699aa5b8fe04d9cf0"
+        },
+        {
+          "bytes": 2262,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-odd-half-filter-cancellation/proof-gate/proof-gate.json",
+          "sha256": "53373a9304c1a3657b7213c835986f40e7d47fe2a610f728719f024bef959767"
+        },
+        {
+          "bytes": 2396,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-per-value-2adic/proof-gate/proof-gate.json",
+          "sha256": "7ef1b2c9497a7e47be0b5a36281a37d7f6aa9812b09979f9c681e37bf7dbda2e"
+        },
+        {
+          "bytes": 1720,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000025.json",
+          "sha256": "9122b3e884b6cc49829f4da58f9a2016fc44d7a7bc21955aff58be0648af587d"
+        },
+        {
+          "bytes": 1747,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000025.json",
+          "sha256": "2330c32f0f9d3c6bfbe988878328ecca69a575b83e178f1e9a73d8d091994c43"
+        },
+        {
+          "bytes": 1757,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000025.json",
+          "sha256": "d1895682f0a50b00ebe1568e1e3822277d9c3f28cc8252c4f59829e0bb62d421"
+        },
+        {
+          "bytes": 1731,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000025.json",
+          "sha256": "09432b73a16d56ead294db67f538a3a97916bd26285f39f7651922eee31519bd"
+        },
+        {
+          "bytes": 1723,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000050.json",
+          "sha256": "7af82547b3b4ea60ec56b9349e9496c801b9fb4cb255404536eaa12cadb049e9"
+        },
+        {
+          "bytes": 1747,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000050.json",
+          "sha256": "031b141724e48c2d32513861263850ae129f654eccd3d863f1e88794a7e192d2"
+        },
+        {
+          "bytes": 1757,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000050.json",
+          "sha256": "bc3fbabd70fb42cd28a0e0e01dfeaf22a264e0ee90942faa5120012f5826d357"
+        },
+        {
+          "bytes": 1736,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000050.json",
+          "sha256": "1502eade40b92627810e07130e7f561b9e986bea1c0e9f12a1b1fac6c8796c86"
+        },
+        {
+          "bytes": 1723,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000080.json",
+          "sha256": "4534c2213a3e9b27648f6e4bd82675009d9484efa7aa1fbe8e964b4f73f818b4"
+        },
+        {
+          "bytes": 1752,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000080.json",
+          "sha256": "921f96dc71230a581e7bd662c0c983fcda00d45afe4bda9fbfd80e195fe84034"
+        },
+        {
+          "bytes": 1762,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000080.json",
+          "sha256": "c5682ec25e7249a8839a2e915721b19275ee1fd378d4de7805ae283bb1760fde"
+        },
+        {
+          "bytes": 1736,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000080.json",
+          "sha256": "432a6b6ed86b7ca4b08cd73ee482bb3faa1208b00eb739a8af699a1839b7b7b2"
+        },
+        {
+          "bytes": 1728,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000150.json",
+          "sha256": "dc4ee667c1f58ce626ea2c2edeb7b51365a11b4ee9f810abfc85a093467febcd"
+        },
+        {
+          "bytes": 1754,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000150.json",
+          "sha256": "911742cc0495a8e28fb373e41e228667b7756b42cbb70a97529f913c74b5ac42"
+        },
+        {
+          "bytes": 1764,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000150.json",
+          "sha256": "39d98418ab08d086809f514875681c13d2abedbce6a3d92dd5bc8eb5a64a854f"
+        },
+        {
+          "bytes": 1740,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000150.json",
+          "sha256": "02ec8d51362bd86fd86e4d3d4513c1dfec5ce9027288eb0ab398ea8b741a2441"
+        },
+        {
+          "bytes": 1733,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000300.json",
+          "sha256": "79eecc925af4f503febdab7c7cf47661753bf53d0504aa4618837cba6064b141"
+        },
+        {
+          "bytes": 1757,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000300.json",
+          "sha256": "fc69937022d87a5828cf267f213fe18b58f1004993cfda9001453467f708f820"
+        },
+        {
+          "bytes": 1767,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000300.json",
+          "sha256": "05920beb674b8e3481b782466d0bfb2739757f44dbeffa5e2e50670c1ea81167"
+        },
+        {
+          "bytes": 1746,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000300.json",
+          "sha256": "c8eb681829454aa817685b27c136b08867093b78d89314ce0d72fece37647573"
+        },
+        {
+          "bytes": 1733,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-l1-factor-list-readable-000500.json",
+          "sha256": "3e63e7b2a5a791606fe34ca63771fbc2b832c02876948e0a01a8ca58e427c1b1"
+        },
+        {
+          "bytes": 1762,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-succ-induction-000500.json",
+          "sha256": "ded4faf1d976ef34811c5cb7fc14eff78854e718206aa10f03b1bcbd79e781ad"
+        },
+        {
+          "bytes": 1772,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-odd-half-filter-cancellation-000500.json",
+          "sha256": "d901a413d5e719c31ef42b16c851845d41ae97f16d6192028045c668acd883e6"
+        },
+        {
+          "bytes": 1746,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/mertens-fourway-public-20261121-v1/measurements/mertens-per-value-2adic-000500.json",
+          "sha256": "df7ff46b4a855f36d5d667024705126860849ac7553b9c226da9b862a3eda7b7"
+        }
+      ],
+      "path": "evidence/measurements/recovered/mertens-fourway.json",
+      "role": "registry or evidence document",
+      "sha256": "b9f54bc20d4252a680635f21200368d547de55ed7a15bce1a68e1850dca1ef80"
+    },
+    {
+      "bytes": 4046,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/measurements/recovered/permanent-dependency-paths.json",
+      "role": "registry or evidence document",
+      "sha256": "33b06937e073acb000b35a3d450d063f3fe08240336f23247370befc72287b7f"
+    },
+    {
+      "bytes": 29039,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 27213,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/local-evaluation.json",
+          "sha256": "c3980b31f41df5e0ef99c3ec184ba77a86b81187f3203cbefb110143f3a76d1e"
+        },
+        {
+          "bytes": 1470,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-72835838140.json",
+          "sha256": "83aa6bd3265db2360073d23d86c36c4eaa162356e63420be0dd72872bcd4e52f"
+        },
+        {
+          "bytes": 1460,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-28361232070.json",
+          "sha256": "71db4105832bffb3da1eee58978a022931db9456ceffbec29a8105387a9703f4"
+        },
+        {
+          "bytes": 1470,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-71077100717.json",
+          "sha256": "155ff5e4d2af0c20e4d0231db3ea781c8481dda22e151aa9666e99230b890f19"
+        },
+        {
+          "bytes": 1464,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-54751654040.json",
+          "sha256": "2c5a0acaf94c96f0afa153a08d29d8e09a516e638b70cef4d384bd6715b8d72f"
+        },
+        {
+          "bytes": 1466,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-54079857374.json",
+          "sha256": "826cd58bffab9266f32c546f51840e5aa4a171f66b0be5188e7b2a4f69008d60"
+        },
+        {
+          "bytes": 1466,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-54224806958.json",
+          "sha256": "1849b500989e5b745e5dcfc4e464757fa9e5446e98ca7d12fc1648b2f6d042c6"
+        },
+        {
+          "bytes": 1468,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-69508517010.json",
+          "sha256": "ce139e4daa452d749af9ff380ba384b033ddd9043accd54145b1e7e2b57218bf"
+        },
+        {
+          "bytes": 1470,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-72703668916.json",
+          "sha256": "d44dae2d4ed883764190e3a6c1538ad1a190e1d749279e24649b18a0f9ac2ade"
+        },
+        {
+          "bytes": 1460,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-26230790088.json",
+          "sha256": "16f87633aabfda66aed902552d1bab81fb9a73d139164e8feb4d5c62989c7a2d"
+        },
+        {
+          "bytes": 1460,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-26754739663.json",
+          "sha256": "f07e5f20f5ad48c8488cd9d58afeb450b8415186c8a4475d1aa6865e976a58d6"
+        },
+        {
+          "bytes": 1470,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-70268834944.json",
+          "sha256": "6b5b11b98f4335ea24f2a094858d719d1b5a110b1264d5c778a9055692f98ac4"
+        },
+        {
+          "bytes": 1460,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-28064292647.json",
+          "sha256": "2f7caff900d41871ced0187b93732a309a49b245abe652fb7069d0b07b68a831"
+        },
+        {
+          "bytes": 1466,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-51875434732.json",
+          "sha256": "aecfc4ebf0060f1987f45c59fcb5b8a8c15b95efed1f4a318273e90f2dfcb943"
+        },
+        {
+          "bytes": 1466,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-53794586207.json",
+          "sha256": "48e791ca6a75c1bda418c1fcbda873604defce5ba0a5b8c2384cce2e26e26406"
+        },
+        {
+          "bytes": 1460,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/stage1-baselines/permanent-l0-full-eval/measurements/permanent-l0-naive-dfs-reference-29556043951.json",
+          "sha256": "f88c2e4a74a3d83679a87a1a9cec4b75b421d020cb966bdf62715e0560ac511b"
+        },
+        {
+          "bytes": 27379,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/local-evaluation.json",
+          "sha256": "fccc3b43587d9ae5f931ba17eb5b22262517652be23b6f4a11dc32c5e7654152"
+        },
+        {
+          "bytes": 1469,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-26230790088.json",
+          "sha256": "29abd0bfdd954bea2f5a9b5aec48e4a8686f034f3b39cf24b023d300bc9a04cd"
+        },
+        {
+          "bytes": 1477,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-72703668916.json",
+          "sha256": "c6ea428a034b98987bac9d431e9d5bfe2573512e041093862add62d648cca17b"
+        },
+        {
+          "bytes": 1475,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-54224806958.json",
+          "sha256": "33162a975b3e2d5c9f65ee9e50928ea057d4670b05775fc0ec204664cea6d227"
+        },
+        {
+          "bytes": 1475,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-69508517010.json",
+          "sha256": "17c2c6240ee363b9cf7c79f35d8651ea5ac84b8c50a5d93e23b8e8c5284ecedd"
+        },
+        {
+          "bytes": 1473,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-54751654040.json",
+          "sha256": "ba6f0dfe3524b0e13a4a11927c45ef9c8d6e03e73b4f6d5601f3d2941eaac52c"
+        },
+        {
+          "bytes": 1475,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-54079857374.json",
+          "sha256": "a5ae3b79eb39b1f5fed9298ed930fcc9fbeb57c3924adc5e379ca2a3ca73e11c"
+        },
+        {
+          "bytes": 1469,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-28361232070.json",
+          "sha256": "d9338203e859051372a0ee3acf33df6839114d2256810197f473ae0e2725c7c1"
+        },
+        {
+          "bytes": 1477,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-72835838140.json",
+          "sha256": "5feb3f55b5909bd68901ca9230db6b8b5eb8612b83cc0f74e748ae5a63a0fe46"
+        },
+        {
+          "bytes": 1477,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-71077100717.json",
+          "sha256": "975f0d62578b5f5661cff5ce31bfb55fb14cd7c5d4c9bd34758b13aed1e3b7cc"
+        },
+        {
+          "bytes": 1469,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-29556043951.json",
+          "sha256": "6bbadad1532a15a976179e4624b58ff13e1d0fc5addb2e5c76adbc569414c3d5"
+        },
+        {
+          "bytes": 1475,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-53794586207.json",
+          "sha256": "6f0e3d992ed5d1954210c0d9152f99eaf898b0f7ecdd07ad8a00a959e3a0f511"
+        },
+        {
+          "bytes": 1477,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-70268834944.json",
+          "sha256": "fc19f77e02868b836fc5e54cca5f87f0b33011791d8d283ed3200b422e0cd8c4"
+        },
+        {
+          "bytes": 1469,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-26754739663.json",
+          "sha256": "f4a913247e03f03553b47d8f417488411141f28cec6dda24863aecb9558514a0"
+        },
+        {
+          "bytes": 1475,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-51875434732.json",
+          "sha256": "327e36960cfbde0477ffbd3e698ff5b0141065fc0dd48d7008ef03ccaa52e420"
+        },
+        {
+          "bytes": 1469,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/local-evaluation/measurements/permanent-l2-support-restricted-dfs-28064292647.json",
+          "sha256": "dfb6c2b58b7e790fe4c5570f1aa8c45416df4fedde35851d48dc008d1c76b873"
+        },
+        {
+          "bytes": 27179,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/local-evaluation.json",
+          "sha256": "b2de8055e849b6f9a7438a9130088f2bc32e423a7b7258e4446c1d22794f40fb"
+        },
+        {
+          "bytes": 1476,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-71077100717.json",
+          "sha256": "65ffccc8b5db31d163c067167c7beb25533db487c6f38dc8c0d5959cce580684"
+        },
+        {
+          "bytes": 1468,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-28361232070.json",
+          "sha256": "0405b62870abd01b2a7fcf2b6bf19ef927a59697c0b0a1d445d101038d0d65ea"
+        },
+        {
+          "bytes": 1478,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-72835838140.json",
+          "sha256": "9dc9f771279db994faa13ccefe6856d02df12b68dcfbd1fd8e72ad63e744e631"
+        },
+        {
+          "bytes": 1472,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-54079857374.json",
+          "sha256": "c211540c4c43dc4068390479bc3f0f7308dd9eab3dbc40ceb8bdc77adb3ded6e"
+        },
+        {
+          "bytes": 1472,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-54751654040.json",
+          "sha256": "7b895bbe063f58b6bf907af5a83365160f5f071ba769563170dec389f94d362f"
+        },
+        {
+          "bytes": 1474,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-69508517010.json",
+          "sha256": "69df4b4f01f8c6ed52c7299251c669a7ca9b824bda8ef7a7e7de93dd79fcc81c"
+        },
+        {
+          "bytes": 1472,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-54224806958.json",
+          "sha256": "56c20608fccca56d1545659b87ecbbfba910631dd2bf453dc85a1c08baf686f7"
+        },
+        {
+          "bytes": 1476,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-72703668916.json",
+          "sha256": "41ba81cfaf3a865eb7c33c074ff04b97386a0e287d87ac68dd523d96b23a4bca"
+        },
+        {
+          "bytes": 1468,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-26230790088.json",
+          "sha256": "739a1e90a604e923ef98cb86fa875b50561353ed73b5e3eea09324a92004328d"
+        },
+        {
+          "bytes": 1476,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-70268834944.json",
+          "sha256": "97a62607ac6699c05554c5062f53a61bd6ce1d3d64fdfb62d93086035de85ed2"
+        },
+        {
+          "bytes": 1468,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-26754739663.json",
+          "sha256": "f97805fe327228dc2156ea0a1cd6187f48b550aa6b229fca1b0bd7c3f3d581c7"
+        },
+        {
+          "bytes": 1468,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-28064292647.json",
+          "sha256": "c317ea048865f7f024d2d4fa50dca70c8b3ad3c64bdeedc84495e376ebb1fa7c"
+        },
+        {
+          "bytes": 1472,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-51875434732.json",
+          "sha256": "080a991b75005e65c5726cd04554255fd9d51307bfebc3c50b5f7c3e7b7c5486"
+        },
+        {
+          "bytes": 1472,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-53794586207.json",
+          "sha256": "a57e1bbd12b58b4f35b0f48a53909d9af9b89d213950577690f29db8e9e3b6c9"
+        },
+        {
+          "bytes": 1468,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/local-evaluation/measurements/permanent-l3-uniform-support-dfs-29556043951.json",
+          "sha256": "8034cda1496e206005ad42a0cb45d9bf9ac50b618406c1059b30047c2b467059"
+        },
+        {
+          "bytes": 1502,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l2-support-dfs-readable/proof-gate/proof-gate.json",
+          "sha256": "543eb6c36cdbf83b6b76aa096566f68aee34072f569dc402c8998a8e3b103b4f"
+        },
+        {
+          "bytes": 1556,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/proof-gate/proof-gate.json",
+          "sha256": "20e47990f30b8c83f0dcfadecf757937d209b7b5f421a9d5236ba3e9e6c4bfd9"
+        }
+      ],
+      "path": "evidence/measurements/recovered/permanent-threeway.json",
+      "role": "registry or evidence document",
+      "sha256": "5cefde93d75192b631db4e302b1445e186ca040de390b4cfe6fb1aad61ee4546"
+    },
+    {
+      "bytes": 4356,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 8481,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/permanent-l3-support-dfs-uniform/matched-worst-case/profile.json",
+          "sha256": "53800b7920c5ca7a54561d4d34e6479e041112aeff081995aa017d1af2dccd89"
+        }
+      ],
+      "path": "evidence/measurements/recovered/permanent-worst-target.json",
+      "role": "registry or evidence document",
+      "sha256": "61787767a8313d55b697ae6382954b5c84f422a14471c8e413102115556a1a8a"
+    },
+    {
+      "bytes": 1275,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 11313,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "publication/inventory/claims.jsonl",
+          "sha256": "465b2d8073a49fa0350b92ab8e716de485be168c742b9809e2ed9e16b801bea9"
+        }
+      ],
+      "path": "evidence/measurements/recovered/polydisc-fused-trim-null.json",
+      "role": "registry or evidence document",
+      "sha256": "7831cb883451ec9f01f68bf11dd93938a0005ee439928b502c24dc1590d32f24"
+    },
+    {
+      "bytes": 1280,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 11313,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "publication/inventory/claims.jsonl",
+          "sha256": "465b2d8073a49fa0350b92ab8e716de485be168c742b9809e2ed9e16b801bea9"
+        }
+      ],
+      "path": "evidence/measurements/recovered/publication-controlled-benchmark-pending.json",
+      "role": "registry or evidence document",
+      "sha256": "4afda8437527b4530c0852720fe26d4cf6f59deee64c5a5f98c10c71e344f24a"
+    },
+    {
+      "bytes": 23107,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 24828,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-050-budget/051-mac-046.json",
+          "sha256": "ba06853e893fdf7dcdeb5581a71fc772ea0ad3ae58366f64d214533860c72357"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-050-budget-051-mac-046.json",
+      "role": "registry or evidence document",
+      "sha256": "167d8256343070c2b6567565b5006f6e34f7663a908bd6f55c04e4b593c820fd"
+    },
+    {
+      "bytes": 23143,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 24864,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-050-budget/051-mac-050.json",
+          "sha256": "63182c52a3862b43214d4e963d7c27faaca235f11b727965c5fb5070ffdd549c"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-050-budget-051-mac-050.json",
+      "role": "registry or evidence document",
+      "sha256": "8d5b43f2549b6d7c0d839578bf647b8b6fdbd58739772bdf66272e0ca8723fb8"
+    },
+    {
+      "bytes": 5310,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 5756,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-050-budget/failed-wrapper.json",
+          "sha256": "a7ba3e2e7342bb006f36a929e3abcc48c05fc296b1d05ebd66eda8a4e80914b8"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-050-budget-failed-wrapper.json",
+      "role": "registry or evidence document",
+      "sha256": "8f7b769a70f0ad87ebda098fc3faae7295d9c073167e3ec02f2160343c80b60e"
+    },
+    {
+      "bytes": 23151,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 24866,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-051-frontier/certified-right.json",
+          "sha256": "1b3a7e1bbc1a470be9336af5568703697f9061728f1bcfe50fa54f965e19264b"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-051-frontier-certified-right.json",
+      "role": "registry or evidence document",
+      "sha256": "845873dc2bb179b57eb36e42fd563930edbf62839e4a0b4194cec471cf3f3926"
+    },
+    {
+      "bytes": 23611,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 25332,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-051-frontier/exact-dag.json",
+          "sha256": "a89e669f0a8f92c9a2cc1cc85baeefcf9bec835e17f36fcd451701fd96d8017a"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-051-frontier-exact-dag.json",
+      "role": "registry or evidence document",
+      "sha256": "fec03d19ebeb60b56d8006fd6c3d7ace02034b8318d498c707a97cb122a33a65"
+    },
+    {
+      "bytes": 76881,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 78605,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-051-frontier/round1.json",
+          "sha256": "6f0e138876a3a44a23bbc61623272f6b0d0511d8c6d3b216beb1272d294eceba"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-051-frontier-round1.json",
+      "role": "registry or evidence document",
+      "sha256": "3838bc624faf7d7d2c4f666311ebbfe469a87c2f797e284832a3c3bcc1998f0d"
+    },
+    {
+      "bytes": 76649,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 78373,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-051-frontier/round2.json",
+          "sha256": "ec03d62c9f58acaf8a6dce8dd24659ffb1d0ca073605b94695922c4d4a3b887e"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-051-frontier-round2.json",
+      "role": "registry or evidence document",
+      "sha256": "8fc16b8f8b7bce6300fcafcde9690d4ba252d65f26d2c47d32434dcc62900103"
+    },
+    {
+      "bytes": 65954,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 67678,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-051-frontier/round3.json",
+          "sha256": "fcf323e71aed4d4ca804147d75e7ef3e3324a16583d973912e61249cdf307e44"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-051-frontier-round3.json",
+      "role": "registry or evidence document",
+      "sha256": "4bbf64fcb8c58bfcb559f4e75a923116fb7020be561848871cea005f70cc9a87"
+    },
+    {
+      "bytes": 87668,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 89392,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-051-frontier/round4.json",
+          "sha256": "dcab8060d98e637615af69789dd6220a327c40670059b8f37e33dec612f31fa7"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-051-frontier-round4.json",
+      "role": "registry or evidence document",
+      "sha256": "6b8018fb1dfdee46ded4647f6b743535a42ac4b750dd2eb9c69c5ac531878f20"
+    },
+    {
+      "bytes": 55564,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 57288,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-051-frontier/round5.json",
+          "sha256": "3ec7c60000ee26aab742b6bb42b50f11b83f70fde8d514c8711fbce821db8b02"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-051-frontier-round5.json",
+      "role": "registry or evidence document",
+      "sha256": "149cbc7a29d6335c2d8f230ea39dfef41ae1fa1e864e5215f30ea3bd637aab7e"
+    },
+    {
+      "bytes": 74112,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 75822,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-052-search/blocks.json",
+          "sha256": "51ebad7f5a07de662e5d8836ad17e92e105cb5c928bfbd118498fb32e4353f1e"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-052-search-blocks.json",
+      "role": "registry or evidence document",
+      "sha256": "a53016842af9e795bf4aa1da455c67daa5b3c979ad80bd1531759a1d7aa53246"
+    },
+    {
+      "bytes": 55220,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 56933,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-052-search/depth-054.json",
+          "sha256": "7d9fd1045f04eb38a5e2ebaa93db9b68c170d83548d12a289a966b12b1d0a80e"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-052-search-depth-054.json",
+      "role": "registry or evidence document",
+      "sha256": "ad395cf5d976517e382d6a4e9da10c0e504a16d7cc53290209831a4e814731f3"
+    },
+    {
+      "bytes": 23129,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 24836,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-052-search/exact-053.json",
+          "sha256": "0826366b9177eb206185c402a326c6a9ab6dd85baf45e4411e8248496bb57820"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-052-search-exact-053.json",
+      "role": "registry or evidence document",
+      "sha256": "3bbc703bf45a31c9a5eff84d52c7c8306479f23a9414803594261c31ea88f011"
+    },
+    {
+      "bytes": 2942,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 4771,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-052-search/rejected-wide97.json",
+          "sha256": "7c000212f59bdc595c91624a93d85b51b886d9f1ae84ff8b0bcb9b473a0798bb"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-052-search-rejected-wide97.json",
+      "role": "registry or evidence document",
+      "sha256": "e0b7915db3b4e4f5260d13494ee130ccf544686b5015ad4e98d67e62e1dbee39"
+    },
+    {
+      "bytes": 65281,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 66993,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-052-search/seed.json",
+          "sha256": "abcc26fe3d285fc4ec8789c795b4f09120fbf5531fc011915b56f521248b6119"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-052-search-seed.json",
+      "role": "registry or evidence document",
+      "sha256": "0211344bfd72b1a46c13204f1e53b644874cad307bf23c84542e0e7557eac601"
+    },
+    {
+      "bytes": 97738,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 99447,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-052-search/sharing.json",
+          "sha256": "9afc9881aa42ec692a1053872d1d8634dd6279aef1fb778c5037787004b553ac"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-052-search-sharing.json",
+      "role": "registry or evidence document",
+      "sha256": "281ef0c9c0768914044aecf777e7d2d27cf15b4923af595104e95948420fe79c"
+    },
+    {
+      "bytes": 86360,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 88067,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-052-search/spellings.json",
+          "sha256": "5a54593d193d62965f9982ab07acdad31d553534be65aaa53339a4678fb6e8cc"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-052-search-spellings.json",
+      "role": "registry or evidence document",
+      "sha256": "46cbeac6928e47b0c09eadda910c9a0b1b0df378c2c8381262cdfa955576ae3c"
+    },
+    {
+      "bytes": 16617,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 100472,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "intake/2026-11-20-r110-halo4/packet/push2_kernel/final_exact/result.json",
+          "sha256": "32d8b56009c0c518a97c98844663e993c61bf2d3ad7667187d719f6c908dbe04"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-halo4-local.json",
+      "role": "registry or evidence document",
+      "sha256": "ce259ab58ff40dfbb1ec5cba66ba134f879a89b080281bb72413bb6ee98034e4"
+    },
+    {
+      "bytes": 408579,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 5308,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-051-frontier/linux-exact-046/modal-input.json",
+          "sha256": "8a0334902dba5a505e82c185b88decb39f574b633f068ed3fb90e816857aa768"
+        },
+        {
+          "bytes": 90498,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-051-frontier/linux-exact-046/modal.json",
+          "sha256": "ce6f1f5959969d0c37746bd6ae77e0a7b46c49cf53095e3b3634019442b4544a"
+        },
+        {
+          "bytes": 5308,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-051-frontier/linux-exact-051/modal-input.json",
+          "sha256": "e70e4c5c92aa22743b2b644419d0640408ee8edaff0f57c7d0d775085035b51d"
+        },
+        {
+          "bytes": 90490,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-051-frontier/linux-exact-051/modal.json",
+          "sha256": "95d19ffecd5ac0450c186ec789c0c21b55e48c7110f05716cf885f474fe04bfb"
+        },
+        {
+          "bytes": 5308,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-052-search/linux-exact-054-052/modal-input.json",
+          "sha256": "f97e43f192ff7427f668c3d8065f6e60209e496aebe848ca31d451d25a331f81"
+        },
+        {
+          "bytes": 90490,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-052-search/linux-exact-054-052/modal.json",
+          "sha256": "23e9737b8c68d30a3c026086ef654f839b66832d6c7be07573100a6841666a17"
+        },
+        {
+          "bytes": 5308,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-052-search/linux-exact-054-046/modal-input.json",
+          "sha256": "66d40c659340d319db1e71784dcdfe754ce90580dbcbfb0d6d09a7ec1a9f75e4"
+        },
+        {
+          "bytes": 90551,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-052-search/linux-exact-054-046/modal.json",
+          "sha256": "9d879e68479b1bcca6492a873d9daddf5ad7ad551c37833c8866d4717cffc5c9"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-linux-pairs.json",
+      "role": "registry or evidence document",
+      "sha256": "459152534f38616910da23705dd3ff396177ef027146b655837394fb601c4460"
+    },
+    {
+      "bytes": 2352,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 3006,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-recent-profiling/practice-result.json",
+          "sha256": "29b28f7b9a1c7c3dff13b43f0c7d81bb3fd7d18ce86494287518cc4a713c694d"
+        },
+        {
+          "bytes": 2153,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-032-latest-practice/receipt.json",
+          "sha256": "7c2c122952109d02bc1989e4d82abe6ceb6d1b83e2e616cf0a3fc7117e07cc74"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-practice-trail.json",
+      "role": "registry or evidence document",
+      "sha256": "4fa96890f4358e6d154fa34f029f31febc72ea3e383dd331869a9c77739dce70"
+    },
+    {
+      "bytes": 5028,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "origins": [
+        {
+          "bytes": 2024,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-046-practice-1380/receipt.json",
+          "sha256": "cb034787bed24d09943e00ec3ee5c93099d9c3e5d76fbba58763b2acf09755c2"
+        },
+        {
+          "bytes": 2612,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-halo4-practice-1393/receipt.json",
+          "sha256": "063fcb3b6a882b798098fe8c4ab1bcc348749eaf030fbcbe65ae05f59f0bb997"
+        },
+        {
+          "bytes": 1148,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "results/r110-halo4-practice-1393/source-transcript.txt",
+          "sha256": "dc64a7f843d47e91427e88f3b6fa12f8958540e88ba332e522458ebccfcfbcc3"
+        },
+        {
+          "bytes": 2702,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "intake/2026-11-20-r110-halo4/packet/push2_evolution/halo_candidate/manifest.json",
+          "sha256": "5c0a4c3f88edf58ece2ad65413e96322a8cc4310c16611ea07eeae356e108f86"
+        },
+        {
+          "bytes": 1285,
+          "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "path": "intake/2026-11-20-r110-halo4/packet/push2_evolution/halo_candidate/proof_receipt.json",
+          "sha256": "063776d51fb55b7c342c6c63c4164c5af0bd16679657fafda1a598a95215fb77"
+        }
+      ],
+      "path": "evidence/measurements/recovered/r110-practice.json",
+      "role": "registry or evidence document",
+      "sha256": "29c4478bb2203637482b56b08706dc9fc9e49c27adeec3acd134347a02d802ee"
+    },
+    {
+      "bytes": 3006,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/measurements/recovered/r110-practice/028.json",
+      "role": "registry or evidence document",
+      "sha256": "29b28f7b9a1c7c3dff13b43f0c7d81bb3fd7d18ce86494287518cc4a713c694d"
+    },
+    {
+      "bytes": 2153,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/measurements/recovered/r110-practice/032.json",
+      "role": "registry or evidence document",
+      "sha256": "7c2c122952109d02bc1989e4d82abe6ceb6d1b83e2e616cf0a3fc7117e07cc74"
+    },
+    {
+      "bytes": 2024,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/measurements/recovered/r110-practice/1380.json",
+      "role": "registry or evidence document",
+      "sha256": "cb034787bed24d09943e00ec3ee5c93099d9c3e5d76fbba58763b2acf09755c2"
+    },
+    {
+      "bytes": 2612,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/measurements/recovered/r110-practice/1393.json",
+      "role": "registry or evidence document",
+      "sha256": "063fcb3b6a882b798098fe8c4ab1bcc348749eaf030fbcbe65ae05f59f0bb997"
+    },
+    {
+      "bytes": 1148,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/measurements/recovered/r110-practice/source-transcript.txt",
+      "role": "registry or evidence document",
+      "sha256": "dc64a7f843d47e91427e88f3b6fa12f8958540e88ba332e522458ebccfcfbcc3"
+    },
+    {
       "bytes": 6040,
       "licence_basis": "Workbench material; see NOTICE.md",
       "material": "derived record",
@@ -465,6 +1542,116 @@
       "sha256": "2282d1b7ab6f7bb0c9c55dec61e64bdd3ee8150d24fda53353043330f9b2aea9"
     },
     {
+      "bytes": 332729,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 332729,
+          "path": "publication/provenance/sources/ca-rule110/r110-028-byte-tree-direct-positive__c6e792a8886bc645/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "c6e792a8886bc645042b986c99018ab2239800059df739d0a77a17a775343cff"
+        }
+      ],
+      "path": "evidence/sources/rule110-experiments/028/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "c6e792a8886bc645042b986c99018ab2239800059df739d0a77a17a775343cff"
+    },
+    {
+      "bytes": 347847,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 347847,
+          "path": "publication/provenance/sources/ca-rule110/r110-032-reverse-gather-direct-positive__41b71e3dde0d5892/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "41b71e3dde0d58928fbc73ea667917609947ae3643e97bd4730531526c0d3651"
+        }
+      ],
+      "path": "evidence/sources/rule110-experiments/032/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "41b71e3dde0d58928fbc73ea667917609947ae3643e97bd4730531526c0d3651"
+    },
+    {
+      "bytes": 382018,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 382018,
+          "path": "publication/provenance/sources/ca-rule110/r110-046-modular-inline-direct-positive__34494c4a8f1ba78a/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "34494c4a8f1ba78a8c177f871bda759f7398393a318e3fec92010dc7e318b941"
+        }
+      ],
+      "path": "evidence/sources/rule110-experiments/046/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "34494c4a8f1ba78a8c177f871bda759f7398393a318e3fec92010dc7e318b941"
+    },
+    {
+      "bytes": 437388,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 437388,
+          "path": "publication/provenance/sources/ca-rule110/r110-051-opposite-phase-dense-fold-direct-positive__6a4e0348b79cfa88/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "6a4e0348b79cfa88fc3f27a3d10a704d61e8fcdca029a23d2d9454c87d243585"
+        }
+      ],
+      "path": "evidence/sources/rule110-experiments/051/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "6a4e0348b79cfa88fc3f27a3d10a704d61e8fcdca029a23d2d9454c87d243585"
+    },
+    {
+      "bytes": 505866,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 505866,
+          "path": "publication/provenance/sources/ca-rule110/r110-052-tiled-mixer-direct-positive__d0a916dbb5840522/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "d0a916dbb58405221f8ca0bdf08775d92c83c769f5ea224b3211b8733a186480"
+        }
+      ],
+      "path": "evidence/sources/rule110-experiments/052/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "d0a916dbb58405221f8ca0bdf08775d92c83c769f5ea224b3211b8733a186480"
+    },
+    {
+      "bytes": 565088,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 565088,
+          "path": "publication/provenance/sources/ca-rule110/r110-054-dyadic-time-control__25ad62a6b2c4de94/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "25ad62a6b2c4de94fd8fc23eaddb6c08337605b88ecd636e7f600f98eaef42a3"
+        }
+      ],
+      "path": "evidence/sources/rule110-experiments/054/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "25ad62a6b2c4de94fd8fc23eaddb6c08337605b88ecd636e7f600f98eaef42a3"
+    },
+    {
+      "bytes": 549153,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/sources/rule110-experiments/halo4/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "b50f94c80cd01da4a615598ea1a997eaa965cf7a89c3f42c7e5993b9735c5e54"
+    },
+    {
       "bytes": 3194,
       "licence_basis": "Workbench material; see NOTICE.md",
       "material": "exact copy",
@@ -499,6 +1686,108 @@
       "sha256": "24badab1b4033b7c92d91560f7370605f96487880793ce83055a2e9276ee7f9e"
     },
     {
+      "bytes": 614,
+      "licence_basis": "SAIR Foundation Lean Kernel Challenge, Apache 2.0. See NOTICE.md and the licence.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 614,
+          "path": "evaluation/problems/fib/Spec.lean",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "105f8f1753f7de0550aeea05e6f7867567620b46c041da47c1d333b44575d47b"
+        }
+      ],
+      "path": "evidence/sources/specifications/fib/Spec.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "105f8f1753f7de0550aeea05e6f7867567620b46c041da47c1d333b44575d47b"
+    },
+    {
+      "bytes": 1245,
+      "licence_basis": "SAIR Foundation Lean Kernel Challenge, Apache 2.0. See NOTICE.md and the licence.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 1245,
+          "path": "evaluation/problems/fib/config.json",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "1a50f28af94d8c723d5d06164c1b078c4acc872f61345b95d33fb191106609d6"
+        }
+      ],
+      "path": "evidence/sources/specifications/fib/config.json",
+      "role": "registry or evidence document",
+      "sha256": "1a50f28af94d8c723d5d06164c1b078c4acc872f61345b95d33fb191106609d6"
+    },
+    {
+      "bytes": 282,
+      "licence_basis": "SAIR Foundation Lean Kernel Challenge, Apache 2.0. See NOTICE.md and the licence.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 282,
+          "path": "evaluation/problems/mertens/Spec.lean",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "b6280d62b9b46e2c22d6df74545486702bcdee5606045c60ce6a1328de7ee645"
+        }
+      ],
+      "path": "evidence/sources/specifications/mertens/Spec.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "b6280d62b9b46e2c22d6df74545486702bcdee5606045c60ce6a1328de7ee645"
+    },
+    {
+      "bytes": 1190,
+      "licence_basis": "SAIR Foundation Lean Kernel Challenge, Apache 2.0. See NOTICE.md and the licence.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 1190,
+          "path": "evaluation/problems/mertens/config.json",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "9d528bd3996064e6cc50208a43236b57b0e786100f147dc92301b6b6595d9031"
+        }
+      ],
+      "path": "evidence/sources/specifications/mertens/config.json",
+      "role": "registry or evidence document",
+      "sha256": "9d528bd3996064e6cc50208a43236b57b0e786100f147dc92301b6b6595d9031"
+    },
+    {
+      "bytes": 904,
+      "licence_basis": "SAIR Foundation Lean Kernel Challenge, Apache 2.0. See NOTICE.md and the licence.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 904,
+          "path": "evaluation/problems/partition/Spec.lean",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "035cf32a1b9001023a57726cb9ebe622165455d80443ad8d3590b50aa8360368"
+        }
+      ],
+      "path": "evidence/sources/specifications/partition/Spec.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "035cf32a1b9001023a57726cb9ebe622165455d80443ad8d3590b50aa8360368"
+    },
+    {
+      "bytes": 1182,
+      "licence_basis": "SAIR Foundation Lean Kernel Challenge, Apache 2.0. See NOTICE.md and the licence.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 1182,
+          "path": "evaluation/problems/partition/config.json",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "a5b35df13a388556427b6b41bf6ffeecd93325cfd19631128877d703de4e7fe4"
+        }
+      ],
+      "path": "evidence/sources/specifications/partition/config.json",
+      "role": "registry or evidence document",
+      "sha256": "a5b35df13a388556427b6b41bf6ffeecd93325cfd19631128877d703de4e7fe4"
+    },
+    {
       "bytes": 3671,
       "licence_basis": "Apache-2.0; licenses/SAIR-Lean-Kernel-Challenge.txt",
       "material": "exact copy",
@@ -531,6 +1820,40 @@
       "path": "evidence/sources/specifications/permanent/config.json",
       "role": "locked SAIR specification policy",
       "sha256": "b4e2a11fce85790956c2e34076636a1491a1b03bdef65527021f93eb27c3951f"
+    },
+    {
+      "bytes": 12512,
+      "licence_basis": "SAIR Foundation Lean Kernel Challenge, Apache 2.0. See NOTICE.md and the licence.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 12512,
+          "path": "evaluation/problems/polydisc/Spec.lean",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "2ae3e1a2d8972346f1a191cee945b8b7023f11238fc45a015f3d6130887bc1e0"
+        }
+      ],
+      "path": "evidence/sources/specifications/polydisc/Spec.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "2ae3e1a2d8972346f1a191cee945b8b7023f11238fc45a015f3d6130887bc1e0"
+    },
+    {
+      "bytes": 1294,
+      "licence_basis": "SAIR Foundation Lean Kernel Challenge, Apache 2.0. See NOTICE.md and the licence.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 1294,
+          "path": "evaluation/problems/polydisc/config.json",
+          "repository": "SAIRcompetition/lean-kernel-challenge",
+          "revision": "940f0a2ead23ef70ab1387edabb347e629111edd",
+          "sha256": "0653be77683a4ab2b8d96709ce2ccabd7b099981995d51b0a6a7b70017612040"
+        }
+      ],
+      "path": "evidence/sources/specifications/polydisc/config.json",
+      "role": "registry or evidence document",
+      "sha256": "0653be77683a4ab2b8d96709ce2ccabd7b099981995d51b0a6a7b70017612040"
     },
     {
       "bytes": 173,
@@ -599,6 +1922,1596 @@
       "path": "evidence/sources/specifications/sha256/config.json",
       "role": "locked SAIR specification policy",
       "sha256": "13282934fc9ce2ce5bc805308002efc789b70b4688a25d0e3c19cbefd0befaad"
+    },
+    {
+      "bytes": 1918686,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/theorem-registry.jsonl",
+      "role": "registry or evidence document",
+      "sha256": "61a0384987742969c3bcf23bf7f9966d3ba1fd8dfa951fad69e4dffa899f9459",
+      "source_records": [
+        "evidence/corpus-lean-declaration-coverage.json",
+        "evidence/verification/rule110/reader-audit.md",
+        "evidence/verification/families/README.md"
+      ]
+    },
+    {
+      "bytes": 6274,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 6274,
+          "path": "problems/ca-rule110/proofs/arithmetic-compression/ImageObstruction.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "1fdee29637c70ec7b50ccc2d12e04811aace5bae40dd0cd97bf4f5834e80bef2"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/kernel/ImageObstruction.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "1fdee29637c70ec7b50ccc2d12e04811aace5bae40dd0cd97bf4f5834e80bef2"
+    },
+    {
+      "bytes": 6081,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 6081,
+          "path": "problems/ca-rule110/proofs/arithmetic-compression/Phase.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "ebe08e6fe958e1d7c5541a5ecf009446d070aa9f502991e3a01bfe3c812dd4e1"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/kernel/Phase.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "ebe08e6fe958e1d7c5541a5ecf009446d070aa9f502991e3a01bfe3c812dd4e1"
+    },
+    {
+      "bytes": 2001,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 2001,
+          "path": "problems/ca-rule110/proofs/arithmetic-compression/ProductWindow.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "f961ddcf37698ff01e883501cdf3e93bdd332f7a55ce91179f7ea330ae21fff9"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/kernel/ProductWindow.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "f961ddcf37698ff01e883501cdf3e93bdd332f7a55ce91179f7ea330ae21fff9"
+    },
+    {
+      "bytes": 5677,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5677,
+          "path": "problems/ca-rule110/proofs/arithmetic-compression/Projection.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "dd0299866b93c256114c518103f33597e738a00b3e78f0cb00eb29b5d9777454"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/kernel/Projection.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "dd0299866b93c256114c518103f33597e738a00b3e78f0cb00eb29b5d9777454"
+    },
+    {
+      "bytes": 3137,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3137,
+          "path": "problems/ca-rule110/proofs/arithmetic-compression/Transport.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "b457b113987adf7adaf62f98301a9f4f1adfd34ec90703c33006b2c01f3b8e0f"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/kernel/Transport.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "b457b113987adf7adaf62f98301a9f4f1adfd34ec90703c33006b2c01f3b8e0f"
+    },
+    {
+      "bytes": 7173,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 7173,
+          "path": "problems/ca-rule110/probes/fused-h3/BitDisjoint.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "d7d3f22da79c5547a8e660edfdf5e28301c9feb504635ce41d432ac4ab52aa54"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/BitDisjoint.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "d7d3f22da79c5547a8e660edfdf5e28301c9feb504635ce41d432ac4ab52aa54"
+    },
+    {
+      "bytes": 4909,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 4909,
+          "path": "problems/ca-rule110/proofs/fused-h3/Bridge.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "556e3534d48d90f8171cb70c7cca7f941a94fe24b5108c11da25861e124f35b1"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Bridge.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "556e3534d48d90f8171cb70c7cca7f941a94fe24b5108c11da25861e124f35b1"
+    },
+    {
+      "bytes": 7036,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 7036,
+          "path": "problems/ca-rule110/probes/deep-review/DeepReviewLocal.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "dae6d97b8e82bb610b4431ef37c8ea5295953f8e2510ddff1a2b23316f7f19f7"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/DeepReviewLocal.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "dae6d97b8e82bb610b4431ef37c8ea5295953f8e2510ddff1a2b23316f7f19f7"
+    },
+    {
+      "bytes": 7614,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 7614,
+          "path": "problems/ca-rule110/proofs/fused-h3/Extraction.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "92ccfb1098253f45e070a8539214d3fff76afb108f919daf498ea29e94f5da29"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Extraction.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "92ccfb1098253f45e070a8539214d3fff76afb108f919daf498ea29e94f5da29"
+    },
+    {
+      "bytes": 5013,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5013,
+          "path": "problems/ca-rule110/proofs/fused-h3/Fusion.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "d5c771b974126a1d6fdcc80feab8666ddafdfe716ca7946cadde8dd17c1f054d"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Fusion.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "d5c771b974126a1d6fdcc80feab8666ddafdfe716ca7946cadde8dd17c1f054d"
+    },
+    {
+      "bytes": 7014,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 7014,
+          "path": "problems/ca-rule110/proofs/fused-h3/Product.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "a74fd890431ba9b6f05427ad432584882241dbad68ef6b94fc3f353c6f1de66e"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Product.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "a74fd890431ba9b6f05427ad432584882241dbad68ef6b94fc3f353c6f1de66e"
+    },
+    {
+      "bytes": 3104,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3104,
+          "path": "problems/ca-rule110/proofs/fused-h3/Products.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "b0fea890aa6c77436d783a1851a5ba688de16862c5cfcbb4bcd91d586de652f9"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Products.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "b0fea890aa6c77436d783a1851a5ba688de16862c5cfcbb4bcd91d586de652f9"
+    },
+    {
+      "bytes": 14455,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 14455,
+          "path": "problems/ca-rule110/proofs/q3/Q3Carry.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "de13720b8c1e39e01ec863f265ec16c1b7c76ac04ef113f29b19e2729a6ff76f"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3Carry.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "de13720b8c1e39e01ec863f265ec16c1b7c76ac04ef113f29b19e2729a6ff76f"
+    },
+    {
+      "bytes": 11257,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 11257,
+          "path": "problems/ca-rule110/proofs/q3/Q3Decoder.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "1b5d64e4388f8c84c9f133502742eeaef63b48cbcb597f06c373d91c45ad3ef0"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3Decoder.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "1b5d64e4388f8c84c9f133502742eeaef63b48cbcb597f06c373d91c45ad3ef0"
+    },
+    {
+      "bytes": 3852,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3852,
+          "path": "problems/ca-rule110/proofs/q3/Q3DecoderBounds.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "634580b6f7b5a84877d6691c9b364b1f1b1aa0da642bd4a2aa0aa60c5665325e"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3DecoderBounds.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "634580b6f7b5a84877d6691c9b364b1f1b1aa0da642bd4a2aa0aa60c5665325e"
+    },
+    {
+      "bytes": 6971,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 6971,
+          "path": "problems/ca-rule110/proofs/q3/Q3Extraction.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "a7d218bc6b6c39148591b260d269caf9e86123e19d00f11c08330d29e8ce0cff"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3Extraction.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "a7d218bc6b6c39148591b260d269caf9e86123e19d00f11c08330d29e8ce0cff"
+    },
+    {
+      "bytes": 2712,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 2712,
+          "path": "problems/ca-rule110/proofs/q3/Q3Geometry.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "544e072a571efebdef2a8dc808aa5cb338005bd651703ddafb32bcc366709028"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3Geometry.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "544e072a571efebdef2a8dc808aa5cb338005bd651703ddafb32bcc366709028"
+    },
+    {
+      "bytes": 659,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 659,
+          "path": "problems/ca-rule110/proofs/q3/Q3IndexSwap.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "669aafc9f749e853057626b044d1dded963399567962690b669290e7361f128c"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3IndexSwap.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "669aafc9f749e853057626b044d1dded963399567962690b669290e7361f128c"
+    },
+    {
+      "bytes": 10501,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 10501,
+          "path": "problems/ca-rule110/proofs/q3/Q3Initializer.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "3d9e2e95d6d0a357f734bf39ccf1a03228d2a6b7e1186a5b4257a37d22335f37"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3Initializer.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "3d9e2e95d6d0a357f734bf39ccf1a03228d2a6b7e1186a5b4257a37d22335f37"
+    },
+    {
+      "bytes": 14936,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 14936,
+          "path": "problems/ca-rule110/proofs/q3/Q3MaskedStep.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "36d26d349da7a3c92137860f13c441f5802cbedd509ddcc2f2b06746905e76c7"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3MaskedStep.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "36d26d349da7a3c92137860f13c441f5802cbedd509ddcc2f2b06746905e76c7"
+    },
+    {
+      "bytes": 1220,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1220,
+          "path": "problems/ca-rule110/proofs/q3/Q3Phase.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "de5da5591d6d8c795dfd8fda6719d3d60dfe51c78920c6dc359e30a1f8c23f75"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3Phase.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "de5da5591d6d8c795dfd8fda6719d3d60dfe51c78920c6dc359e30a1f8c23f75"
+    },
+    {
+      "bytes": 15330,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 15330,
+          "path": "problems/ca-rule110/proofs/q3/Q3Product.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "0a6a22a39b3a1a82a7e0e4b4bf768e57b2732d97a59ae9d69001a677f5eede0b"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3Product.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "0a6a22a39b3a1a82a7e0e4b4bf768e57b2732d97a59ae9d69001a677f5eede0b"
+    },
+    {
+      "bytes": 12064,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 12064,
+          "path": "problems/ca-rule110/proofs/q3/Q3RegularFold.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "9d6f1545fb3a93473c8d6ebc4f88f5fc5e5cc70d606a2496bff132c9f7aa7536"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3RegularFold.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "9d6f1545fb3a93473c8d6ebc4f88f5fc5e5cc70d606a2496bff132c9f7aa7536"
+    },
+    {
+      "bytes": 5075,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5075,
+          "path": "problems/ca-rule110/proofs/q3/Q3SecondFold.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "065453ffae04b51424875902d59c09696a9503ae13ec02f3b98681e81af520b8"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Q3SecondFold.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "065453ffae04b51424875902d59c09696a9503ae13ec02f3b98681e81af520b8"
+    },
+    {
+      "bytes": 28419,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 28419,
+          "path": "intake/2026-11-17-r110-deep-review/packet/R110CoupledCarryProbes.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "3ae6140ade6b7000bd5dd11edd8655ed9771e640a6782613fd90476472a21dbe"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/R110CoupledCarryProbes.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "3ae6140ade6b7000bd5dd11edd8655ed9771e640a6782613fd90476472a21dbe"
+    },
+    {
+      "bytes": 47326,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 47326,
+          "path": "problems/ca-rule110/probes/fused-h3/R110Mul2Probes.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "35c84da6631b7803d2889709f372326fb9855c7aa78dc20968887af8502c3983"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/R110Mul2Probes.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "35c84da6631b7803d2889709f372326fb9855c7aa78dc20968887af8502c3983"
+    },
+    {
+      "bytes": 205882,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 205882,
+          "path": "problems/ca-rule110/candidates/r110-010-one-block-direct-positive/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "9b6881eb62a0f7feb91c1424096975405d05c0bae29707a793fe67c212d51515"
+        }
+      ],
+      "path": "evidence/theorem-sources/arithmetic/q3/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "9b6881eb62a0f7feb91c1424096975405d05c0bae29707a793fe67c212d51515"
+    },
+    {
+      "bytes": 2733,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 2733,
+          "path": "problems/fib/candidates/fib-l2-shared-odd-doubling/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "1ebc86456f82f924c47b9458fd589468bdb52c10663cf4a0e6cd62347d189bbe"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/fibonacci/fd-shared/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "1ebc86456f82f924c47b9458fd589468bdb52c10663cf4a0e6cd62347d189bbe"
+    },
+    {
+      "bytes": 2739,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 2739,
+          "path": "problems/fib/candidates/fib-l1-fast-doubling-readable/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "d7a034fabb9857265ca22cf67a575cd8bf26308deee9ff736af5f435f90ada4f"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/fibonacci/fd/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "d7a034fabb9857265ca22cf67a575cd8bf26308deee9ff736af5f435f90ada4f"
+    },
+    {
+      "bytes": 8540,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 8540,
+          "path": "problems/mertens/candidates/mertens-l2-odd-half-filter-cancellation/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/mertens/odd-half-filter/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "d77084350716661478380c308f896881c0159e067ca2a0c1062bb54e535d6a77"
+    },
+    {
+      "bytes": 8655,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 8655,
+          "path": "problems/mertens/candidates/mertens-l2-odd-half-succ-induction/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/mertens/odd-half-succ/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "315eaf5a009d59d6723c68a43cdab9a7520f262a76ea8a2b83b0b51d8e30adc9"
+    },
+    {
+      "bytes": 819,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 819,
+          "path": "publication/provenance/sources/mertens/mertens-000-official__8e2890506e0449cd/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "8e2890506e0449cdfecdb5f9f4c41ad7cc856c8c9dd8258ac6314aa069976dee"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/mertens/official/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "8e2890506e0449cdfecdb5f9f4c41ad7cc856c8c9dd8258ac6314aa069976dee"
+    },
+    {
+      "bytes": 3997,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3997,
+          "path": "problems/mertens/candidates/mertens-l3-per-value-2adic/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/mertens/per-value-2adic/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "ea412c6f7323d832f5d9d85c0f296980d441f74137565f9d83ff201753984c85"
+    },
+    {
+      "bytes": 5927,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5927,
+          "path": "publication/provenance/sources/partition/partition-l1-readable-dp-simp-hmm__800f8367480edc4a/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "800f8367480edc4adff7e3892827e58042662cbd0a5dddaafa1c9270998d070f"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/partition/dp-simp/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "800f8367480edc4adff7e3892827e58042662cbd0a5dddaafa1c9270998d070f"
+    },
+    {
+      "bytes": 5920,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5920,
+          "path": "problems/partition/candidates/partition-l1-readable-dp/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "6697241c6f62f443266d0c7f2dc4f49e908b46c184534a8fb4a3e5b43dff37a1"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/partition/dp/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "6697241c6f62f443266d0c7f2dc4f49e908b46c184534a8fb4a3e5b43dff37a1"
+    },
+    {
+      "bytes": 258,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 258,
+          "path": "publication/provenance/sources/permanent/permanent-l0-dfs-readable__6119f93fbf17b6a3/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "6119f93fbf17b6a347191316ca842827afbbf34a88c18948b77ae1b684457f9e"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/permanent/l0/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "6119f93fbf17b6a347191316ca842827afbbf34a88c18948b77ae1b684457f9e"
+    },
+    {
+      "bytes": 4671,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 4671,
+          "path": "problems/permanent/candidates/permanent-l1-subset-table-readable/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "19bb6631fee8d97c0356ac7d71dec801208a00a04c2583e39394e89224e26701"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/permanent/l1/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "19bb6631fee8d97c0356ac7d71dec801208a00a04c2583e39394e89224e26701"
+    },
+    {
+      "bytes": 2067,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 2067,
+          "path": "problems/permanent/candidates/permanent-l2-support-dfs-readable/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "751ff8c9bd268ff5d15bea8af9ad2fe66824d35fe12e246307aaee043af85c45"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/permanent/l2/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "751ff8c9bd268ff5d15bea8af9ad2fe66824d35fe12e246307aaee043af85c45"
+    },
+    {
+      "bytes": 2938,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 2938,
+          "path": "problems/permanent/candidates/permanent-l3-support-dfs-uniform/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "86cb36e4c2e4aa264d689a1bc7b88a4be9b9db74aabfac28d7e22c36eae96b7e"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/permanent/l3/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "86cb36e4c2e4aa264d689a1bc7b88a4be9b9db74aabfac28d7e22c36eae96b7e"
+    },
+    {
+      "bytes": 7097,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 7097,
+          "path": "problems/permanent/candidates/permanent-l4-dead-end-pruning/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "793451d10127c28eb8ab6f559b9d8b905cb63fdee618eac8587a231a631cfe37"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/permanent/l4/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "793451d10127c28eb8ab6f559b9d8b905cb63fdee618eac8587a231a631cfe37"
+    },
+    {
+      "bytes": 32595,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 32595,
+          "path": "problems/permanent/candidates/permanent-l7-packed-layer/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "1c0ab8f6f887a7f74c1867752a92cd26268847bc54affd93fd353cf10549783e"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/permanent/l7/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "1c0ab8f6f887a7f74c1867752a92cd26268847bc54affd93fd353cf10549783e"
+    },
+    {
+      "bytes": 45095,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 45095,
+          "path": "problems/permanent/candidates/permanent-l8-resource-packed-layer/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "170cf5617608504fb986e25f3b790ccdd6eed6ec85b52a8032ec78221756ec85"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/permanent/l8/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "170cf5617608504fb986e25f3b790ccdd6eed6ec85b52a8032ec78221756ec85"
+    },
+    {
+      "bytes": 450,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/theorem-sources/families/polydisc/baseline/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "8cf361a14699c741916e8664320937867a78320053cc49ce79da3920b6a4768e"
+    },
+    {
+      "bytes": 1250,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1250,
+          "path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m4/experiments/op-m4-polydisc-fusedtrim-d1-v1/src/Targets.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "cbca08baf0ca4f2398c279e672995c7c13277827f4f9ddecd81ceb8a017ab3fe"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/polydisc/d1-targets/Targets.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "cbca08baf0ca4f2398c279e672995c7c13277827f4f9ddecd81ceb8a017ab3fe"
+    },
+    {
+      "bytes": 5044,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5044,
+          "path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m4/experiments/op-m4-polydisc-fusedtrim-d1-v1/src/FusedDefs.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "4962698392b550f7a47c84de6dddccad4b14e6af695a30fc8622e5cf09716de2"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/polydisc/fused-defs/FusedDefs.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "4962698392b550f7a47c84de6dddccad4b14e6af695a30fc8622e5cf09716de2"
+    },
+    {
+      "bytes": 2189,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 2189,
+          "path": "problems/polydisc/candidates/polydisc-l2-shifted-lcgwords/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "56ac31880fae71220fae375643436aa39255fcfad5421f268496782daa191a96"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/polydisc/lcg-shift/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "56ac31880fae71220fae375643436aa39255fcfad5421f268496782daa191a96"
+    },
+    {
+      "bytes": 8820,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 8820,
+          "path": "problems/primecount/candidates/primecount-007-running-factorial/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "cf2bad9df1ac1fde8cba9d5baa6b1c279c9db90bdcab32e17e32f7219e3beede"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/primecount/factorial/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "cf2bad9df1ac1fde8cba9d5baa6b1c279c9db90bdcab32e17e32f7219e3beede"
+    },
+    {
+      "bytes": 36660,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 36660,
+          "path": "publication/provenance/sources/primecount/primecount-cand-lor-negative__ca8a1157786ebd93/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "ca8a1157786ebd93947b00b87cafe4f04b3cbf3dc5666b5d23964a1e135eb31c"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/primecount/lor-guard/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "ca8a1157786ebd93947b00b87cafe4f04b3cbf3dc5666b5d23964a1e135eb31c"
+    },
+    {
+      "bytes": 18583,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 18583,
+          "path": "problems/primecount/candidates/primecount-008-packed-blocks/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "7178e6eeec953f32c42b9c60bd4d3957bf5fe7f53fef5987569b84abf9225ced"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/primecount/packed-blocks/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "7178e6eeec953f32c42b9c60bd4d3957bf5fe7f53fef5987569b84abf9225ced"
+    },
+    {
+      "bytes": 36030,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 36030,
+          "path": "problems/primecount/candidates/primecount-009-fused-wheel30/Submission.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "42d69f925483d02ac1a99768da4e128e0810b631f211a89755b9b6da134e1651"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/primecount/wheel30/Submission.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "42d69f925483d02ac1a99768da4e128e0810b631f211a89755b9b6da134e1651"
+    },
+    {
+      "bytes": 1903,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1903,
+          "path": "publication/provenance/sources/sha256/sha256-packed-state-one-case__1da7c620f948000e/Probe.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "1da7c620f948000e3e07c14390ba273d8c4ac49e2ac64eec4347847eea5e19f9"
+        }
+      ],
+      "path": "evidence/theorem-sources/families/sha256/packed-probe/Probe.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "1da7c620f948000e3e07c14390ba273d8c4ac49e2ac64eec4347847eea5e19f9"
+    },
+    {
+      "bytes": 403,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/theorem-sources/families/sha256/step-control/Probe.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "7f841ab4f2f47432184c233f6ca89c91a4c8acff81f84d5b2584fd8028ffa509"
+    },
+    {
+      "bytes": 2187,
+      "licence_basis": "SAIR Foundation Lean Kernel Challenge, Apache 2.0. See NOTICE.md and the licence.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 2187,
+          "path": "intake/2026-11-20-r110-integrated-handoff/candidate/Spec.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/Spec.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0"
+    },
+    {
+      "bytes": 4496,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/theorem-sources/rule110/finite_controls.py",
+      "role": "registry or evidence document",
+      "sha256": "769e6b6fe1a7a442e020a3b3bfdf1356f803afd2462aeab349c86e9306cd5295"
+    },
+    {
+      "bytes": 882,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 882,
+          "path": "problems/ca-rule110/proofs/first-principles/Audit.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "9f5fca3cc88a127ac71960c89625aa27e78812313e8473b4cfadbe1b0c21214d"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/first-principles/Audit.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "9f5fca3cc88a127ac71960c89625aa27e78812313e8473b4cfadbe1b0c21214d"
+    },
+    {
+      "bytes": 8802,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 8802,
+          "path": "problems/ca-rule110/proofs/first-principles/Rule110CausalCones.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "6c3371e594cc8c53c335d4e45d1c13050b4fef0cff15654b6301ad921310d17c"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/first-principles/Rule110CausalCones.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "6c3371e594cc8c53c335d4e45d1c13050b4fef0cff15654b6301ad921310d17c"
+    },
+    {
+      "bytes": 5112,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5112,
+          "path": "problems/ca-rule110/proofs/first-principles/Rule110DamageMemory.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "efea90c91339ab3725f6b21adcf04dac2d2463f143f3731ae9985551eaa4c647"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/first-principles/Rule110DamageMemory.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "efea90c91339ab3725f6b21adcf04dac2d2463f143f3731ae9985551eaa4c647"
+    },
+    {
+      "bytes": 6552,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 6552,
+          "path": "problems/ca-rule110/proofs/first-principles/Rule110LocalCalculus.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "7fa1c0c0ccdc5e64b449ecb3ed4d1843c24d2015b2f46564f8496261a9d1f1f7"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/first-principles/Rule110LocalCalculus.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "7fa1c0c0ccdc5e64b449ecb3ed4d1843c24d2015b2f46564f8496261a9d1f1f7"
+    },
+    {
+      "bytes": 3716,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3716,
+          "path": "problems/ca-rule110/proofs/first-principles/Rule110SpecCausal.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "6b35b2ac4af31695cb614c77d16ac046d13dd885e38ea7ac6e68a09a3692fffb"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/first-principles/Rule110SpecCausal.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "6b35b2ac4af31695cb614c77d16ac046d13dd885e38ea7ac6e68a09a3692fffb"
+    },
+    {
+      "bytes": 4741,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 4741,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Audit.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "9af4fb1d55ff8909cce72823e88bc0ef74170e97226efad3440a0f2e18d2ef11"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Audit.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "9af4fb1d55ff8909cce72823e88bc0ef74170e97226efad3440a0f2e18d2ef11"
+    },
+    {
+      "bytes": 3898,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3898,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110ConeSharpness.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "a341f505053118b4b8a427f72feaf4c2e6d5a59c73eeb8435eeda74f2afe3008"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110ConeSharpness.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "a341f505053118b4b8a427f72feaf4c2e6d5a59c73eeb8435eeda74f2afe3008"
+    },
+    {
+      "bytes": 1602,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1602,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110CoupledState.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "d12808d8efb6b033421393ed9d495f653a94948aab1c13cb6d64720ab187bb36"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110CoupledState.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "d12808d8efb6b033421393ed9d495f653a94948aab1c13cb6d64720ab187bb36"
+    },
+    {
+      "bytes": 4632,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 4632,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110Cycle384.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "c9a00d987341a7b6d2dd90c9c8a3dccbaacbd6b783de1ca84f625492c9585833"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110Cycle384.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "c9a00d987341a7b6d2dd90c9c8a3dccbaacbd6b783de1ca84f625492c9585833"
+    },
+    {
+      "bytes": 16584,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 16584,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110CyclePeriod.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "261897750e691e46a3b660cb03c82f94b59ecc091bde7bc7dd65e1409f4e0433"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110CyclePeriod.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "261897750e691e46a3b660cb03c82f94b59ecc091bde7bc7dd65e1409f4e0433"
+    },
+    {
+      "bytes": 16575,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 16575,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110CyclicPredecessor.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "0c56099f5e9a588104936fce806a85d3251c0c12a79721190eb9b09b72aeeffe"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110CyclicPredecessor.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "0c56099f5e9a588104936fce806a85d3251c0c12a79721190eb9b09b72aeeffe"
+    },
+    {
+      "bytes": 20917,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 20917,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110ForbiddenWord.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "011251515b4f8b9c8a45eb2abbada016f182f9e12790f54b28510201a840c8b2"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110ForbiddenWord.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "011251515b4f8b9c8a45eb2abbada016f182f9e12790f54b28510201a840c8b2"
+    },
+    {
+      "bytes": 2228,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 2228,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110ForbiddenWordLink.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "9eb0dae3e28c7ba4d225d7e60b147224a539353a7441bb52707132065a45984a"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110ForbiddenWordLink.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "9eb0dae3e28c7ba4d225d7e60b147224a539353a7441bb52707132065a45984a"
+    },
+    {
+      "bytes": 3551,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3551,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110ImageInvariant.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "84b04ad64441e5d6fe405c00b3762222d525f05eaea8ba627ff1dcb74687638b"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110ImageInvariant.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "84b04ad64441e5d6fe405c00b3762222d525f05eaea8ba627ff1dcb74687638b"
+    },
+    {
+      "bytes": 1930,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1930,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110PeriodObstruction.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "4306190af6ef82259abb856190dc977fbb43eaf717491c5b801d722bed9c5974"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110PeriodObstruction.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "4306190af6ef82259abb856190dc977fbb43eaf717491c5b801d722bed9c5974"
+    },
+    {
+      "bytes": 3877,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3877,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110SharpCone.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "92bf0afbd3c96ea0c33da7c285c5ab9cbfa2ea7728e772e484ad2c254c84365b"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110SharpCone.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "92bf0afbd3c96ea0c33da7c285c5ab9cbfa2ea7728e772e484ad2c254c84365b"
+    },
+    {
+      "bytes": 25678,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 25678,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110SpecBridge.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "90ec2d954ef3f16d743bd0921ee4bad85328c8fc2f52ad79be9a3732edb4e689"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110SpecBridge.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "90ec2d954ef3f16d743bd0921ee4bad85328c8fc2f52ad79be9a3732edb4e689"
+    },
+    {
+      "bytes": 36087,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 36087,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110TraceFibre.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "275ae3a2de366967cd7ce6d5fd4973ccfb60ac3f384f0e3330012d850a64abbb"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110TraceFibre.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "275ae3a2de366967cd7ce6d5fd4973ccfb60ac3f384f0e3330012d850a64abbb"
+    },
+    {
+      "bytes": 5740,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5740,
+          "path": "problems/ca-rule110/proofs/global-dynamics/Rule110Travelling.lean",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "476f9a564556180bb967256d96b9d0b5446872f21428c1c2f1ad6598cf1eef64"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/Rule110Travelling.lean",
+      "role": "Lean source or locked specification",
+      "sha256": "476f9a564556180bb967256d96b9d0b5446872f21428c1c2f1ad6598cf1eef64"
+    },
+    {
+      "bytes": 21044,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 21044,
+          "path": "problems/ca-rule110/proofs/global-dynamics/cost_controls.py",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "b6c62fb4609339d1727ef976d80ef2b43f0f6bdefefd1550ab6fca2eca57da70"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/cost_controls.py",
+      "role": "registry or evidence document",
+      "sha256": "b6c62fb4609339d1727ef976d80ef2b43f0f6bdefefd1550ab6fca2eca57da70"
+    },
+    {
+      "bytes": 5208,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5208,
+          "path": "problems/ca-rule110/proofs/global-dynamics/verify_global.py",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "52b6949722401f5b54fa590a2dde2397a6c666bfce4045531c08db5e7bc563a0"
+        }
+      ],
+      "path": "evidence/theorem-sources/rule110/global-dynamics/verify_global.py",
+      "role": "registry or evidence document",
+      "sha256": "52b6949722401f5b54fa590a2dde2397a6c666bfce4045531c08db5e7bc563a0"
+    },
+    {
+      "bytes": 1539,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1539,
+          "path": "results/arithmetic-compression/image_obstruction_checks.json",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "7f049b3d87e4fceddca17301673e8b8faa7193908a727b9e9ce233ab35150d63"
+        }
+      ],
+      "path": "evidence/verification/arithmetic/image_obstruction_checks.json",
+      "role": "registry or evidence document",
+      "sha256": "7f049b3d87e4fceddca17301673e8b8faa7193908a727b9e9ce233ab35150d63"
+    },
+    {
+      "bytes": 8815,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/arithmetic/kernel-4.33.1-receipt.json",
+      "role": "registry or evidence document",
+      "sha256": "ce31e6d7b492f57ab9654a0eaaeeeca237c6e6cb303a4ef6febe3cbfbf888ae8"
+    },
+    {
+      "bytes": 1115,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1115,
+          "path": "results/arithmetic-compression/kernel-20261118/ImageObstruction.log",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "65002a05d9796649479374122ab71fc0abc1f08e978bcf24a12877dcdaf75ada"
+        }
+      ],
+      "path": "evidence/verification/arithmetic/kernel-4.33.1/ImageObstruction.log",
+      "role": "registry or evidence document",
+      "sha256": "65002a05d9796649479374122ab71fc0abc1f08e978bcf24a12877dcdaf75ada"
+    },
+    {
+      "bytes": 642,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 642,
+          "path": "results/arithmetic-compression/kernel-20261118/Phase.log",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "165f3b838769b1d6c43eb322ce21a8b73ad2827e287414c3822fc2fb940ecf53"
+        }
+      ],
+      "path": "evidence/verification/arithmetic/kernel-4.33.1/Phase.log",
+      "role": "registry or evidence document",
+      "sha256": "165f3b838769b1d6c43eb322ce21a8b73ad2827e287414c3822fc2fb940ecf53"
+    },
+    {
+      "bytes": 393,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 393,
+          "path": "results/arithmetic-compression/kernel-20261118/ProductWindow.log",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "02f7bad0f0295184dec2615f4cc2eb42813bb3a44a48cd4789b3043f1b2a4053"
+        }
+      ],
+      "path": "evidence/verification/arithmetic/kernel-4.33.1/ProductWindow.log",
+      "role": "registry or evidence document",
+      "sha256": "02f7bad0f0295184dec2615f4cc2eb42813bb3a44a48cd4789b3043f1b2a4053"
+    },
+    {
+      "bytes": 916,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 916,
+          "path": "results/arithmetic-compression/kernel-20261118/Projection.log",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "e067e8f43c6fab7b874cfe0a27a395fa0f6c235f131acc97c39280ce25658a50"
+        }
+      ],
+      "path": "evidence/verification/arithmetic/kernel-4.33.1/Projection.log",
+      "role": "registry or evidence document",
+      "sha256": "e067e8f43c6fab7b874cfe0a27a395fa0f6c235f131acc97c39280ce25658a50"
+    },
+    {
+      "bytes": 329,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 329,
+          "path": "results/arithmetic-compression/kernel-20261118/Transport.log",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "78526e4f288c36a0c8961c96e6aedef776249e10506aeaed1bab602855ceff75"
+        }
+      ],
+      "path": "evidence/verification/arithmetic/kernel-4.33.1/Transport.log",
+      "role": "registry or evidence document",
+      "sha256": "78526e4f288c36a0c8961c96e6aedef776249e10506aeaed1bab602855ceff75"
+    },
+    {
+      "bytes": 4324,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/arithmetic/q3/q3-decoder-cyclic-product-receipt.json",
+      "role": "registry or evidence document",
+      "sha256": "b311eaffe1a427b5f0392da5624c1e4fe3340f16df980da1800c6ab1e36caf56"
+    },
+    {
+      "bytes": 3261,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3261,
+          "path": "results/q3-decoder-cyclic-product/result.json",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "b3856c02c7e1f3a10cd9eaaf3d47a95f20b336ec89f5b59534a3102423c34c2f"
+        }
+      ],
+      "path": "evidence/verification/arithmetic/q3/q3-decoder-cyclic-product.json",
+      "role": "registry or evidence document",
+      "sha256": "b3856c02c7e1f3a10cd9eaaf3d47a95f20b336ec89f5b59534a3102423c34c2f"
+    },
+    {
+      "bytes": 7837,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/arithmetic/q3/q3-initializer-to-spec-receipt.json",
+      "role": "registry or evidence document",
+      "sha256": "6ce79b78e79088dcea18d2d441aa30696e844963dfe9cb35818e65a96b40f7d4"
+    },
+    {
+      "bytes": 6651,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 6651,
+          "path": "results/q3-initializer-to-spec/result.json",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "15f7978a4f8a3b6f0763d628a96968d1ac98855041038384daa7ab070d0be6d2"
+        }
+      ],
+      "path": "evidence/verification/arithmetic/q3/q3-initializer-to-spec.json",
+      "role": "registry or evidence document",
+      "sha256": "15f7978a4f8a3b6f0763d628a96968d1ac98855041038384daa7ab070d0be6d2"
+    },
+    {
+      "bytes": 6013,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/arithmetic/q3/q3-masked-step-receipt.json",
+      "role": "registry or evidence document",
+      "sha256": "5e555bac860a45bc464db96714a513ef98c212000933e349e2c2ea7f321ead80"
+    },
+    {
+      "bytes": 5071,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 5071,
+          "path": "results/q3-masked-step/result.json",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "77c10a40b8678bff26ee31541e069e0964a930dc64865425b95c42455f1efd7e"
+        }
+      ],
+      "path": "evidence/verification/arithmetic/q3/q3-masked-step.json",
+      "role": "registry or evidence document",
+      "sha256": "77c10a40b8678bff26ee31541e069e0964a930dc64865425b95c42455f1efd7e"
+    },
+    {
+      "bytes": 11475,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/arithmetic/source-origins.json",
+      "role": "registry or evidence document",
+      "sha256": "cdb2ad66bdbaebfd03d5b08c2862c2e25e540bdbae3b47fda0738aa8e026af51"
+    },
+    {
+      "bytes": 7003,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/contributions/dzq-integration.json",
+      "role": "registry or evidence document",
+      "sha256": "024e9266943370ec5b8009c50e1f8eb52c1ea14e786e55bbb0ba2cbcd8fa9a40"
+    },
+    {
+      "bytes": 15975,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/contributions/upstream-observations.json",
+      "role": "registry or evidence document",
+      "sha256": "acd63a23a98a97d199a736ab0839728a5ab6d652d372047e93078517ad02cdb0"
+    },
+    {
+      "bytes": 2326,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/README.md",
+      "role": "registry or evidence document",
+      "sha256": "668f1fae81ff3a6522d5640ddaa51c3bb73621b4c2b3a5948745f6bb822c3c70"
+    },
+    {
+      "bytes": 678,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/arithmetic-controls.json",
+      "role": "registry or evidence document",
+      "sha256": "0c220f0dd9bd1ae051b5b0fdcd444e570a73922aaa3336f12f17dae65ff726f4"
+    },
+    {
+      "bytes": 5274,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/arithmetic-controls.py",
+      "role": "registry or evidence document",
+      "sha256": "4daa4d40190a98a1dcb7b7f778b9f4cbca611c4d96469fbd8aa5c9515af6f9f6"
+    },
+    {
+      "bytes": 4335,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/fibonacci.json",
+      "role": "registry or evidence document",
+      "sha256": "6e5ce64848f0344efc8f01a8b319ed789d2335d20543f3a4e0a891894aa531d1"
+    },
+    {
+      "bytes": 3482,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/locked-specifications.json",
+      "role": "registry or evidence document",
+      "sha256": "216b3ff18081c59fdb55bb4acce0c595afd97d6e78d325cd002663af291642a3"
+    },
+    {
+      "bytes": 7369,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/mertens.json",
+      "role": "registry or evidence document",
+      "sha256": "9004e1547ca8de8c1ea0cdc14a9f4270533072f0e6954518077f634358c4f797"
+    },
+    {
+      "bytes": 4387,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/partition.json",
+      "role": "registry or evidence document",
+      "sha256": "21efeac092808da467e20e707cedf9e7583598831ffa3aff402ded099d53fa08"
+    },
+    {
+      "bytes": 25245,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/permanent.json",
+      "role": "registry or evidence document",
+      "sha256": "d38181602a661372e24242c9ef403b29b3a0dd65661c9216430c07cb49e68b45"
+    },
+    {
+      "bytes": 7257,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/polydisc.json",
+      "role": "registry or evidence document",
+      "sha256": "2cd498af0014043bbf7d01bbd4d7790aa96ddb02e679912dcc37b62b4a8e0dc0"
+    },
+    {
+      "bytes": 12445,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/primecount.json",
+      "role": "registry or evidence document",
+      "sha256": "9c0a145a4ad4b8e1e0b28316c3537a90a2b3dc1b7289bc6f53c4c4b26207ae52"
+    },
+    {
+      "bytes": 7809,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/sha256.json",
+      "role": "registry or evidence document",
+      "sha256": "2701fdeb5b4f6752294a81b76db3f2916fa33bae5ca07625b3c2408405f1917d"
+    },
+    {
+      "bytes": 6662,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/source-declaration-coverage.json",
+      "role": "registry or evidence document",
+      "sha256": "e11ab64d5e300a2d2223418e610a4bdfa126dde6d9df8b4e52d4e929cb785be7"
+    },
+    {
+      "bytes": 107458,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/families/source-declaration-index.jsonl",
+      "role": "registry or evidence document",
+      "sha256": "455faebb581a1ffba5dccd94f8f141a43a70f2faa93a1d199690c82db8dbf8e9"
+    },
+    {
+      "bytes": 3725,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/initial-snapshot/SHA256SUMS",
+      "role": "registry or evidence document",
+      "sha256": "11b337db9ca12558e71266ef879e036dfa3c7b95e568e1cafa85c72907a1f9bc"
+    },
+    {
+      "bytes": 38063,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/initial-snapshot/manifest.json",
+      "role": "registry or evidence document",
+      "sha256": "86c842482cb550d18d24f6a23a1a67dca70f1ec01e16972a2d7dfecca0f8e9a7"
     },
     {
       "bytes": 26,
@@ -751,6 +3664,155 @@
       "transformation": "Keep named-root identities, receipt censuses, checker and control outcomes; recompute bytes and graph reachability from included exports. L5 proof acceptance is a retained report."
     },
     {
+      "bytes": 2148,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/rule110/finite-controls-20261201.json",
+      "role": "registry or evidence document",
+      "sha256": "3ce228f4f2970070ccab8c19b3fd92c17123096b320ac2d56409992973e1c420"
+    },
+    {
+      "bytes": 1202,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/rule110/first-principles/axiom-and-statement-output.txt",
+      "role": "registry or evidence document",
+      "sha256": "58da7e72018637061b303f7b7ade6094082b66cec46df9dca6d5b75737c24ff4"
+    },
+    {
+      "bytes": 1981,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1981,
+          "path": "runs/20261117T090650690137Z-first-principles-ca-rule110-8a7d94ad67bc/result.json",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "03ce1fe49c1e94a3370d174552b821fdd5c39a93388c9f2c9a9c5db3dddd9c7c"
+        }
+      ],
+      "path": "evidence/verification/rule110/first-principles/historical-result.json",
+      "role": "registry or evidence document",
+      "sha256": "03ce1fe49c1e94a3370d174552b821fdd5c39a93388c9f2c9a9c5db3dddd9c7c"
+    },
+    {
+      "bytes": 3659,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/rule110/first-principles/receipt.json",
+      "role": "registry or evidence document",
+      "sha256": "aef3f312a313550bec8563a4f1499b4597a54491f11363fed22365f9e769c076"
+    },
+    {
+      "bytes": 10178,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 10178,
+          "path": "problems/ca-rule110/proofs/global-dynamics/audit-macro-results.json",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "736206e8fb1c63ffd768a0f0ff05aade0624e389d9b08bc10f9f2285071f9f8a"
+        }
+      ],
+      "path": "evidence/verification/rule110/global-dynamics/audit-macro-results.json",
+      "role": "registry or evidence document",
+      "sha256": "736206e8fb1c63ffd768a0f0ff05aade0624e389d9b08bc10f9f2285071f9f8a"
+    },
+    {
+      "bytes": 12381,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/rule110/global-dynamics/axiom-and-statement-output.txt",
+      "role": "registry or evidence document",
+      "sha256": "2a17087c82ddbff747259549ab334bd81deb53f7f6da47cab505478396d80209"
+    },
+    {
+      "bytes": 1040,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 1040,
+          "path": "problems/ca-rule110/proofs/global-dynamics/finite-audit-replay.json",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "89f6ba7a689b83488388049efdb54fd7e8cec7f255f9e992c13ea6646243a2c6"
+        }
+      ],
+      "path": "evidence/verification/rule110/global-dynamics/finite-audit-replay.json",
+      "role": "registry or evidence document",
+      "sha256": "89f6ba7a689b83488388049efdb54fd7e8cec7f255f9e992c13ea6646243a2c6"
+    },
+    {
+      "bytes": 7520,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 7520,
+          "path": "runs/20261117T020605290588Z-global-dynamics-c03c6c1c997f/result.json",
+          "revision": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "sha256": "cbadb0e1531e8cb13c1727e2720ab940fa333947d9c5f660556d985b66bb6c4c"
+        }
+      ],
+      "path": "evidence/verification/rule110/global-dynamics/historical-result.json",
+      "role": "registry or evidence document",
+      "sha256": "cbadb0e1531e8cb13c1727e2720ab940fa333947d9c5f660556d985b66bb6c4c"
+    },
+    {
+      "bytes": 8862,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/rule110/global-dynamics/receipt.json",
+      "role": "registry or evidence document",
+      "sha256": "848db91538cc306964a5df305eb5318a574bf6c2d344e82eb3b0cc086232fa62"
+    },
+    {
+      "bytes": 3760,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "archive": "Lean Kernel Workbench",
+          "bytes": 3760,
+          "path": "competition/lock.json",
+          "revision": "bdf066a0ac6b7cb6970c100ecf42009ea55ba0cd",
+          "sha256": "2eae179a8bef496ba3b2319c9425ea2e9087fd536697e819b271266439fddcee"
+        }
+      ],
+      "path": "evidence/verification/rule110/historical-competition-lock.json",
+      "role": "registry or evidence document",
+      "sha256": "2eae179a8bef496ba3b2319c9425ea2e9087fd536697e819b271266439fddcee"
+    },
+    {
+      "bytes": 2887,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/rule110/history-coverage.json",
+      "role": "registry or evidence document",
+      "sha256": "92de3ff80642b35ae5e61ae2046ef45919891e69218dcf565ec4a349545cec08"
+    },
+    {
+      "bytes": 3769,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/rule110/reader-audit.md",
+      "role": "registry or evidence document",
+      "sha256": "6179ccb9c0ec7282830e8c1af005a1e99506d245709ecf434b8ff650de96be5a"
+    },
+    {
+      "bytes": 9238,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/rule110/source-origins.json",
+      "role": "registry or evidence document",
+      "sha256": "fe3f7e8baabc876b6a590eccb9467a33914051e0dc89e22151ea334538c4f282"
+    },
+    {
       "bytes": 183,
       "licence_basis": "Workbench material; see NOTICE.md",
       "material": "exact copy",
@@ -773,6 +3835,164 @@
       "path": "evidence/verification/sha256-statement-and-axioms.txt",
       "role": "identical SHA-256 arm statement and transitive axiom readback",
       "sha256": "dbabb74694037cbc628413717c69c103f1d5fc8073d5a006371bd7f6c4fc4f8c"
+    },
+    {
+      "bytes": 2483,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/render_sha256.py",
+      "role": "verification and reproducibility artefact",
+      "sha256": "88506eec854fc05422747bfee11aa5cd7954261c07a2a2afe269a7cab603812c"
+    },
+    {
+      "bytes": 8851,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/rendered/contribution-states.svg",
+      "role": "generated figure",
+      "sha256": "5616a6e9d4a4e6af3345513f0c66dfd190fe543dcf9a3f9fd1c8817770769347",
+      "source_records": [
+        "figures/source/contribution-states.dot"
+      ]
+    },
+    {
+      "bytes": 14748,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/rendered/dependency-permanent.svg",
+      "role": "generated figure",
+      "sha256": "242169d5834645a0bbd918fccf802f574d98bd604c1018d86e298ae02676df30",
+      "source_records": [
+        "figures/source/optimisation_figures.py"
+      ]
+    },
+    {
+      "bytes": 25588,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/rendered/optimisation-rule110-evolution.svg",
+      "role": "generated figure",
+      "sha256": "56692d8b4031a84fe79c9470d7c7f8de029f7e705e07cd82f4b05e5c0d2dacdc",
+      "source_records": [
+        "figures/source/optimisation_figures.py"
+      ]
+    },
+    {
+      "bytes": 35199,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/rendered/pareto-frontiers.svg",
+      "role": "generated figure",
+      "sha256": "b60afe89413f5f48d24c3388a3b0b4bd5e40147395cfd8240a4647c9a424861c",
+      "source_records": [
+        "figures/source/optimisation_figures.py"
+      ]
+    },
+    {
+      "bytes": 31796,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/rendered/replay-resource-effects.svg",
+      "role": "generated figure",
+      "sha256": "2de75c8fd5bb1b70be9080dc5e4d01ee6a10436b8421625493a37bc134b87601",
+      "source_records": [
+        "figures/source/optimisation_figures.py"
+      ]
+    },
+    {
+      "bytes": 7226,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/rendered/rule110-arithmetic-phase.svg",
+      "role": "generated figure",
+      "sha256": "ec13e76c217aa51884f54fb145dc6ffc42e1913da0444d3f9670b26f48a3903a",
+      "source_records": [
+        "figures/source/rule110_figures.py"
+      ]
+    },
+    {
+      "bytes": 49194,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/rendered/rule110-cone-extinction.svg",
+      "role": "generated figure",
+      "sha256": "70ff763168200a4fe2d90ad9336e38246e1b2760192e8c0138046f9716368fb1",
+      "source_records": [
+        "figures/source/rule110_figures.py"
+      ]
+    },
+    {
+      "bytes": 4039,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/rendered/rule110-predecessor.svg",
+      "role": "generated figure",
+      "sha256": "a8370ddbebb4204333d12bd3adf6d09749fcddba5035c8d20400d7a6f73c475d",
+      "source_records": [
+        "figures/source/rule110_figures.py"
+      ]
+    },
+    {
+      "bytes": 177974,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/rendered/rule110-travelling-orbit.svg",
+      "role": "generated figure",
+      "sha256": "35c7574b384570e9739905f92abf6f2516dd792044739eee290d82661c6ffa06",
+      "source_records": [
+        "figures/source/rule110_figures.py"
+      ]
+    },
+    {
+      "bytes": 8962,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/rendered/verification-states.svg",
+      "role": "generated figure",
+      "sha256": "568a72f86534349ca659f0a8ec9c8f9dfbf17de48628aa10c78bb6caa0fa58b8",
+      "source_records": [
+        "figures/source/verification-states.dot"
+      ]
+    },
+    {
+      "bytes": 13954,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/sha256-trade-off.svg",
+      "role": "generated figure",
+      "sha256": "7ea7174b4c725e166f425c171e628487ec8f3a2765ed925a2634a81d0b8a1916"
+    },
+    {
+      "bytes": 1339,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/source/contribution-states.dot",
+      "role": "verification and reproducibility artefact",
+      "sha256": "14a63633f2df800ed69e6fc1b64609ec9371edf99cada62a085a616970161baf"
+    },
+    {
+      "bytes": 11012,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/source/optimisation_figures.py",
+      "role": "verification and reproducibility artefact",
+      "sha256": "95444bc839b535e4a8700d3cfa6f12ee2b0a9f9a23c917d642484d4cc608baa8"
+    },
+    {
+      "bytes": 12556,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/source/rule110_figures.py",
+      "role": "verification and reproducibility artefact",
+      "sha256": "64e0e4ca03d2faff83c0346d70fd21c00c67b5ec97a343c77f2d78190f3f0a41"
+    },
+    {
+      "bytes": 1321,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "figures/source/verification-states.dot",
+      "role": "verification and reproducibility artefact",
+      "sha256": "019b7424c43a8fec8a4301f3600aa604948596c580774a83a9b3af497433760f"
     },
     {
       "bytes": 9160,
@@ -809,6 +4029,23 @@
       "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
     },
     {
+      "bytes": 1069,
+      "licence_basis": "ODSkills MIT package material. See NOTICE.md and licenses/ODSkills.txt.",
+      "material": "exact copy",
+      "origins": [
+        {
+          "bytes": 1069,
+          "path": "LICENSE",
+          "repository": "CheyLoveday/odskills-public",
+          "revision": "17f0155a7fff30ff7c31cf4ad134317658419589",
+          "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd"
+        }
+      ],
+      "path": "licenses/ODSkills.txt",
+      "role": "verification and reproducibility artefact",
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd"
+    },
+    {
       "bytes": 11358,
       "licence_basis": "Apache-2.0 licence text and upstream notices",
       "material": "exact copy",
@@ -824,8 +4061,134 @@
       "path": "licenses/SAIR-Lean-Kernel-Challenge.txt",
       "role": "upstream licence text",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "base_revision": "17f0155a7fff30ff7c31cf4ad134317658419589",
+      "bytes": 17157,
+      "licence_basis": "ODSkills MIT package material. See NOTICE.md and licenses/ODSkills.txt.",
+      "material": "derived or authored record",
+      "path": "methodology/contribution-framework/odskills-review-readiness.patch",
+      "role": "verification and reproducibility artefact",
+      "sha256": "a14f3612a3b48449538797b3cfa38cfbe590949b806fefe7e817f25ddc4d852b"
+    },
+    {
+      "bytes": 45154,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/CLAIM-CROSSWALK.md",
+      "role": "verification and reproducibility artefact",
+      "sha256": "ed97ac82ba2779f83d5d3567f2c50bd05582a23b40d8f4f2a617884f2ca768cb",
+      "source_records": [
+        "evidence/theorem-registry.jsonl"
+      ]
+    },
+    {
+      "bytes": 4132,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/index_history.py",
+      "role": "verification and reproducibility artefact",
+      "sha256": "cdba78a5042d6ed8f4e4c47ac833ab20377459f8d176849ad0b6db90f657decb"
+    },
+    {
+      "bytes": 3873,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/manifests/README.md",
+      "role": "verification and reproducibility artefact",
+      "sha256": "581c9a9bd3b876c78ec3a2a0cdae9c81e5d9a3afcbe003d26653894aa7142278"
+    },
+    {
+      "bytes": 5510,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/manifests/arithmetic-transport-4.35.0.json",
+      "role": "verification and reproducibility artefact",
+      "sha256": "02f4866744986c8c00b600800a658e1db9312ebe61df6c6f8fae7f17df00896e",
+      "source_records": [
+        "verification/replay-plans/arithmetic-transport.json"
+      ]
+    },
+    {
+      "bytes": 613,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/manifests/arithmetic-transport-upstream-check.txt",
+      "role": "verification and reproducibility artefact",
+      "sha256": "76f92760644f6aebf4045245aa2447a32a3b6938d98e39bffc1c424e7fe0396c"
+    },
+    {
+      "bytes": 5526,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/manifests/first-principles-4.35.0.json",
+      "role": "verification and reproducibility artefact",
+      "sha256": "6e6cbd44b4be919a0c03d25db2ec5828c1cb9dbbb53c309b4ef29856e99f820d",
+      "source_records": [
+        "verification/replay-plans/first-principles.json"
+      ]
+    },
+    {
+      "bytes": 809,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/manifests/first-principles-upstream-check.txt",
+      "role": "verification and reproducibility artefact",
+      "sha256": "924acb41d6e803e37f96308ddb4c4520fc2be3156f11aff2597067f51e771c39"
+    },
+    {
+      "bytes": 2529,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/registry_crosswalk.py",
+      "role": "verification and reproducibility artefact",
+      "sha256": "f102deea42e75c3d298cb6eaa28845f7784d03a5c2770dc67f484e5e52e79a7d"
+    },
+    {
+      "bytes": 1969,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/replay-plans/README.md",
+      "role": "verification and reproducibility artefact",
+      "sha256": "a7098f629764c06ef32ac3812ff41473cd20c4a50cc2b28e1b861471b6957c99"
+    },
+    {
+      "bytes": 5131,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/replay-plans/arithmetic-transport.json",
+      "role": "verification and reproducibility artefact",
+      "sha256": "4086abbdf776fd94fa3986998dbac95b7165400c850ae6d0c206dbdcc2c9f8ba"
+    },
+    {
+      "bytes": 5174,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/replay-plans/first-principles.json",
+      "role": "verification and reproducibility artefact",
+      "sha256": "83b959b4847b415578bee29ef763be09c8a5b738b31a685872b462735b1d008d"
+    },
+    {
+      "bytes": 1460,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/replay-plans/prepare.py",
+      "role": "verification and reproducibility artefact",
+      "sha256": "fa9d10f62ea7213a890c84752b93b6229a1420fc29964f1689489dd7eb1ba84b"
     }
   ],
   "fresh_benchmarking_performed": false,
-  "odskills_pin": "90be14e2acfd2cb33a3d6438aca0d202597be442"
+  "historical_scope": "The corpus_context fields retain the frozen intake counts. Later records have their own inventory.",
+  "initial_donor": {
+    "revision": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+    "title": "Lean Kernel Workbench",
+    "tree": "b3bfaaa227bd7b49c141efa9c824780318873d62"
+  },
+  "initial_evidence_metadata": "evidence/verification/initial-snapshot/manifest.json",
+  "odskills_pin": "90be14e2acfd2cb33a3d6438aca0d202597be442",
+  "schema": "workbench-publication-evidence-v2",
+  "verification_manifest_paths": [
+    "verification/manifests/first-principles-4.35.0.json",
+    "verification/manifests/arithmetic-transport-4.35.0.json"
+  ]
 }

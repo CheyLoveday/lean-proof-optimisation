@@ -1,0 +1,29 @@
+Rule 110
+Run #1393 · r110-halo4-frozen
+Nov 20, 2026, 08:44 PM
+
+Median instructions at n = 34,820,276,714: 661.54K
+Groups completed: 3 / 3
+Total elapsed: 52.46s
+Completed: 52.46s
+
+Waiting for evaluator capacity · Done · 4 ms
+Comparator · Done · 38,897 ms
+Axiom audit · Done · 530 ms
+Preparing performance cases · Done · 8,296 ms
+Waiting for performance measurement · Done · 3 ms
+Performance measurement · Done · 4,356 ms
+
+Peak memory: 127.7MiB
+
+Public practice groups
+Development feedback only. These measurements do not produce an official score or ranking.
+
+Group | Case | Input (n) | Median instructions | Median wall time | Max peak memory | Status | Details
+C1 · 2 steps | #1 | 12,551,916,119 | 533,046 | 0.058109 ms | 65.3 MiB | Success | 3 repetitions
+C2 · 4 steps | #1 | 18,550,129,185 | 561,638 | 0.05821 ms | 65.4 MiB | Success | 3 repetitions
+C3 · 8 steps | #1 | 34,820,276,714 | 661,535 | 0.064131 ms | 65.3 MiB | Success | 3 repetitions
+
+Instructions are exact per-case medians; wall time is diagnostic. Public practice measurements do not affect the official ranking.
+
+Technical details collapsed in the supplied view.

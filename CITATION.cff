@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: If you use this research, please cite the exact revision and case study.
+title: "Lean Proof Optimisation: Mathematical Structure and Verified Computation"
+type: software
+authors:
+  - family-names: Loveday
+    given-names: Chey
+repository-code: https://github.com/CheyLoveday/lean-proof-optimisation
+abstract: "Mathematical theorems, verified transformations and historical resource evidence from the Lean Kernel Workbench."
+keywords:
+  - Lean 4
+  - formal verification
+  - cellular automata
+  - exact arithmetic
+  - proof engineering

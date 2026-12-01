@@ -1,0 +1,100 @@
+{
+  "evidence_type": "exact_finite_python_checks",
+  "lean_compiled": false,
+  "instruction_measurement": null,
+  "image_window_counts": {
+    "1": 2,
+    "2": 4,
+    "3": 8,
+    "4": 16,
+    "5": 31,
+    "6": 59
+  },
+  "three_fourth_derivatives": [
+    1,
+    1,
+    0
+  ],
+  "one_step_positive_control_solutions": 8,
+  "searches": [
+    {
+      "bit": 2,
+      "image_restricted": false,
+      "solutions": 0,
+      "visited": [
+        8,
+        32,
+        128,
+        352,
+        768,
+        224
+      ]
+    },
+    {
+      "bit": 2,
+      "image_restricted": true,
+      "solutions": 0,
+      "visited": [
+        8,
+        32,
+        128,
+        352,
+        768,
+        224
+      ]
+    },
+    {
+      "bit": 3,
+      "image_restricted": false,
+      "solutions": 0,
+      "visited": [
+        16,
+        128,
+        1024,
+        5504,
+        22528,
+        10112
+      ]
+    },
+    {
+      "bit": 3,
+      "image_restricted": true,
+      "solutions": 0,
+      "visited": [
+        16,
+        128,
+        1024,
+        5504,
+        22528,
+        10656
+      ]
+    },
+    {
+      "bit": 4,
+      "image_restricted": false,
+      "solutions": 0,
+      "visited": [
+        32,
+        512,
+        8192,
+        87552,
+        704512,
+        581120
+      ]
+    },
+    {
+      "bit": 4,
+      "image_restricted": true,
+      "solutions": 0,
+      "visited": [
+        32,
+        512,
+        8192,
+        87552,
+        704512,
+        624704
+      ]
+    }
+  ],
+  "stale_delta_counterexample": "256-cell ring, x=1"
+}

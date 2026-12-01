@@ -1,0 +1,101 @@
+{
+  "callgrind_ir": null,
+  "control_disposition": "Historical profiling receipt records rejection of the deliberately wrong target before timing.",
+  "derivation": "Portable projection of two raw target rows and the wrong-output control disposition.",
+  "donor_origins": [
+    {
+      "bytes": 8481,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/permanent-l3-support-dfs-uniform/matched-worst-case/profile.json",
+      "sha256": "53800b7920c5ca7a54561d4d34e6479e041112aeff081995aa017d1af2dccd89"
+    }
+  ],
+  "records": [
+    {
+      "answer_sha256": "2d1007980f49215311f7f1012e84f99b801eb5daeca04dedea3ada41cc45353b",
+      "candidate": "permanent-l0-dfs-readable",
+      "group": "R3",
+      "input": 72835838140,
+      "local_callgrind_ir_samples": [],
+      "local_kernel_replay_wall_ns_samples": [
+        40108589903,
+        38874582172,
+        39123137497
+      ],
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        8184772,
+        8184668,
+        8184504
+      ],
+      "target_export": {
+        "bytes": 1125736,
+        "sha256": "e285853c57df51b7537e2aacb0ec13e5a4e74058d419ae5a2f6147e73ca379d1"
+      }
+    },
+    {
+      "answer_sha256": "2d1007980f49215311f7f1012e84f99b801eb5daeca04dedea3ada41cc45353b",
+      "candidate": "permanent-l3-support-dfs-uniform",
+      "group": "R3",
+      "input": 72835838140,
+      "local_callgrind_ir_samples": [],
+      "local_kernel_replay_wall_ns_samples": [
+        10137371287,
+        10117101984,
+        10100963507
+      ],
+      "outcome": "pass",
+      "peak_rss_kb_samples": [
+        2379176,
+        2378948,
+        2379044
+      ],
+      "target_export": {
+        "bytes": 1135968,
+        "sha256": "42eab162061fa78a84676408f471a216da9443b3412e54de6798731417eb480d"
+      }
+    }
+  ],
+  "scope": {
+    "boundary": "target-declaration-replay-v1",
+    "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "measurement_semantics": {
+      "local_callgrind_ir": "separate Callgrind process, collection toggled at measureReplay, same export and target; software-instrumented Ir of the same window plus the wrapper, never official PMU instructions",
+      "local_kernel_replay_wall_ns": "timer-internal monotonic window around the single replay of the exported target declaration; export parsing and dependency replay occur outside this window, not as a measured ratio",
+      "peak_rss_kb": "procfs VmHWM reset (clear_refs 5) immediately before that window, so it is the window high-water mark of a process that already holds the parsed export and its replayed closure: baseline-inclusive, not the target's incremental footprint"
+    },
+    "official_commit": "940f0a2ead23ef70ab1387edabb347e629111edd",
+    "plan_scope": "matched-public-subset",
+    "repetitions": {
+      "local_callgrind_ir": 0,
+      "same_export_AA": 0,
+      "wall": 3
+    },
+    "run_id": "stage1-permanent-supportworst-matched-20261121-v1",
+    "target_proof_encoding": "direct-rfl-v1-experimental",
+    "tool_sha256": {
+      "config": "b4e2a11fce85790956c2e34076636a1491a1b03bdef65527021f93eb27c3951f",
+      "exporter": "805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5",
+      "profile_stage1": "eda422e4ccf9f0f0a3fbb38f5e87fb7947e2fc86ad50c128c696dcc8f13c4112",
+      "spec": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+      "timer": "11935a7534b21302a2b860331e6e82a41397cdfbeb7e942e88d0bb4ec148d58f",
+      "valgrind": "4652774bd116cb49951ef74115ad4237cad5021b2bd4d80002f09d986ec438b9"
+    }
+  },
+  "sources": {
+    "l0": {
+      "bytes": 258,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "problems/permanent/candidates/permanent-l0-dfs-readable/Submission.lean",
+      "public_path": "evidence/theorem-sources/families/permanent/l0/Submission.lean",
+      "sha256": "6119f93fbf17b6a347191316ca842827afbbf34a88c18948b77ae1b684457f9e"
+    },
+    "l3": {
+      "bytes": 2938,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "problems/permanent/candidates/permanent-l3-support-dfs-uniform/Submission.lean",
+      "public_path": "evidence/theorem-sources/families/permanent/l3/Submission.lean",
+      "sha256": "86cb36e4c2e4aa264d689a1bc7b88a4be9b9db74aabfac28d7e22c36eae96b7e"
+    }
+  }
+}

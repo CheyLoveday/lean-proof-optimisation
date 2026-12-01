@@ -1,0 +1,228 @@
+{
+  "branches": {
+    "docs/r110-evolution-audit-20261118": {
+      "candidate_files": 28,
+      "commit": "e36773704c096ac7c84b46c3ae965996cc7bf28a",
+      "different_or_absent_from_consolidation": []
+    },
+    "handoff/r110-open-math-os-20261120": {
+      "candidate_files": 52,
+      "commit": "bd84c26e3b7a9775bf9d888c8a0bfe09f8644016",
+      "different_or_absent_from_consolidation": []
+    },
+    "integration/r110-046-recovery-20261119": {
+      "candidate_files": 44,
+      "commit": "0d3aee654559f02a633ffb6d1ac29d13ef1af26f",
+      "different_or_absent_from_consolidation": []
+    },
+    "integration/research-consolidation-20261128": {
+      "candidate_files": 86,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "different_or_absent_from_consolidation": []
+    },
+    "main": {
+      "candidate_files": 15,
+      "commit": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+      "different_or_absent_from_consolidation": []
+    },
+    "ops/r110-tranche-controller-20261117": {
+      "candidate_files": 12,
+      "commit": "ad2108411910c38446721657203cab7b0bd69990",
+      "different_or_absent_from_consolidation": []
+    },
+    "practice/r110-direct-control-20261115": {
+      "candidate_files": 5,
+      "commit": "e93584d070212e9bcd2427e838362a2a1c46ddd6",
+      "different_or_absent_from_consolidation": []
+    },
+    "publication/consolidation-20261127": {
+      "candidate_files": 15,
+      "commit": "cc7efc7109b62168f4db62df60fd76a1728010e5",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/crocodile-profiling-20261115": {
+      "candidate_files": 4,
+      "commit": "56019c0becf5bbd7999eeedb26d163bfe9f9289f",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/lkc-permanent-subsetdp-wheel-20261121": {
+      "candidate_files": 71,
+      "commit": "fbb0d5e85afb8bf678724a466929b3aded73c072",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/lkc-stage1-ledger-20261121": {
+      "candidate_files": 66,
+      "commit": "d716e0f78b132b5dbeb3f71699011c026d13824f",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/openmathos-permanent-prestage2-20261122": {
+      "candidate_files": 77,
+      "commit": "ea7e050d4c2749af326befdaf69f15b8a705f929",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/primecount-audit-raw-bound-20261122": {
+      "candidate_files": 74,
+      "commit": "8fd64642c683895b240b243fa2048cc930bd1ed4",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-027-line-stage-profiler-20261118": {
+      "candidate_files": 32,
+      "commit": "e2d50a42e967a81ad68d1386751c41eb45f01b38",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-032-reverse-gather-20261119": {
+      "candidate_files": 38,
+      "commit": "14835f8d7ff5b67988422359876ad2a96458a1dd",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-033-final-mask-fold-20261119": {
+      "candidate_files": 33,
+      "commit": "84bc1d9c33fb5fb55daeb26e03c43028f85d2446",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-033-step-halo-20261119": {
+      "candidate_files": 32,
+      "commit": "741cd04923d637e113bf4133afb2b5782db2bdcb",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-039-halo-20261119": {
+      "candidate_files": 40,
+      "commit": "b9a55d10d2aba7d41466c6d60ad2b08ca923e93f",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-041-step-state-20261119": {
+      "candidate_files": 40,
+      "commit": "c87c4335a231e55a1f4b9ee94621cc1ff9d4ed8e",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-042-packed-lanes-20261119": {
+      "candidate_files": 41,
+      "commit": "640b727438df3e64348d5fab69d9aa42bf33b8f4",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-after049-20261120": {
+      "candidate_files": 47,
+      "commit": "f3299f703770ea03ff919715de39d76b001d4d22",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-arithmetic-compression-20261118": {
+      "candidate_files": 17,
+      "commit": "d8a38572cc481275b5b4b068ac8d32c57547dc10",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-compounding-20261118": {
+      "candidate_files": 22,
+      "commit": "aac0e6c3e6102dd510299bd00f40ef0f4cb3432d",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-consolidated-report-20261116": {
+      "candidate_files": 5,
+      "commit": "c932609903dd8de35d271fa3dd23398f5e924f61",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-dense-dup-bit2-obstruction-20261116": {
+      "candidate_files": 5,
+      "commit": "a19731ef8c9c5c405eb1ea3e9577471fca993ebc",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-factorial-20261118": {
+      "candidate_files": 28,
+      "commit": "beba79c44ae3b944c205763d674abfc52ea46feb",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-first-principles-20261116": {
+      "candidate_files": 7,
+      "commit": "334de7ffcf603203590e443cf2839e83be6c28a0",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-frontier-from-046-20261119": {
+      "candidate_files": 52,
+      "commit": "7380deff64c3f7b83e5dabaf85ea5504cedc825e",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-full1056-matrix-20261116": {
+      "candidate_files": 5,
+      "commit": "506772954fb8569f0a23b5337972d9cf0674a809",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-halo-blocked-20261116": {
+      "candidate_files": 7,
+      "commit": "4d65177d39c0f05f836ba9568b132e55403e128f",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-kernel-efficiency-20261121": {
+      "candidate_files": 53,
+      "commit": "11042b5df4e6c271f1ecc7848fc2b58daa959ab1",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-memory-trade-20261119": {
+      "candidate_files": 32,
+      "commit": "f4d6c67fe13a23bc1790721bf6e82b3f7ac3a0a6",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-modfree-lookup-20261118": {
+      "candidate_files": 28,
+      "commit": "b68da43c9e97fa452977211b33bcb61ed5ae003b",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-open-drift-20261117": {
+      "candidate_files": 18,
+      "commit": "892adf428e8fdd127256b7e1e6882f06db3e37fd",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-priority-tranche-20261116": {
+      "candidate_files": 14,
+      "commit": "e36a486080634a9b212a86949ec471a004e73a49",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-profile-evidence-20261116": {
+      "candidate_files": 4,
+      "commit": "6d801c824c953028f55e2564b626418ed423e18d",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-rec-batching-20261118": {
+      "candidate_files": 16,
+      "commit": "379233f5d03dfe9be3a198a946e2afefaddb44a0",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-weighted-dual-coupling-20261116": {
+      "candidate_files": 5,
+      "commit": "41a367d43532d85e302b39346ee5840aea92c7bc",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-weighted-evaluation-20261116": {
+      "candidate_files": 5,
+      "commit": "8d1b0f98e9791c9147a662e2a20ca5f99c970b83",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/r110-weighted-rotation-hybrid-20261116": {
+      "candidate_files": 5,
+      "commit": "eb680d2e7a9e237886e3331e4c152cbef8dcc42a",
+      "different_or_absent_from_consolidation": []
+    },
+    "research/sair-playground-api-20261115": {
+      "candidate_files": 5,
+      "commit": "e28086039fe03f7c8528f078ba3aeffc5dd1d61f",
+      "different_or_absent_from_consolidation": []
+    }
+  },
+  "consolidated_candidate_paths": 86,
+  "consolidated_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+  "historical_status_counts": {
+    "falsified": 2,
+    "inconclusive": 1,
+    "provisional": 69,
+    "verified": 11
+  },
+  "inventory_base_counts": {
+    "ca-rule110": 50,
+    "fib": 3,
+    "mertens": 3,
+    "partition": 3,
+    "permanent": 12,
+    "polydisc": 3,
+    "primecount": 6,
+    "sha256": 3
+  },
+  "meaning": "Candidate paths and Git blobs were scanned at every available branch tip. Different files are intake leads, not measurements. Parent edges are retained from the Open Math inventory; separately recovered practice, replay and frontier-screen rows augment those edges."
+}

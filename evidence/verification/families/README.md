@@ -1,0 +1,11 @@
+# Cross-problem evidence
+
+The theorem registry selects substantive mathematical claims. The [source-only index](source-declaration-index.jsonl) separately records lexical theorem and lemma names across the path histories of all seven non–Rule 110 problem families. Its [coverage record](source-declaration-coverage.json) identifies the scanned revisions and parser boundary. Source-only entries carry no new proof, axiom or checker qualification. A source named solely as provenance may be absent from this review copy.
+
+The family JSON files bind selected claims to exact included Lean source, source commit, specification and historical receipts. They distinguish public-root axioms from axiom readbacks of particular lemmas. `leanchecker --fresh` records refer to the historical native module checks. The public [locked specification origins](locked-specifications.json) identify the newly included exact upstream files. [Upstream licence](../../../licenses/SAIR-Lean-Kernel-Challenge.txt)
+
+## Checks on reconstruction
+
+Run `python3 evidence/verification/families/arithmetic-controls.py` from the repository root. The script checks small exact cases through independent arithmetic or enumeration, including insufficient radix, modular wraparound and missing Hall coverage. The [retained output](arithmetic-controls.json) records the case counts. These checks exercise mathematical boundaries without running Lean or remeasuring the historical workloads.
+
+The installed ODSkills revision was `0.1.0-experimental.hc3681b0472f8`. Its correspondence audit guided comparison of the literal Lean statement, imported specification and the recorded public root. Its computational evidence audit separated the finite SHA-256 digest and polynomial resultant targets from universal statements, and helped preserve the Permanent packed-layer resource failure as a failed partial run. Its structural-invariant procedure framed the partition scan, Permanent carry bound and Fibonacci pair as different exact state transports. Lamport-Plus guided the ordinary no-carry and Cassini proofs with explicit premises and boundary cases. Source reconstruction followed the proof-writing skill's source and statement contract. This task did not author or compile new Lean. The checked links cover the seven case pages and the two theorem hubs.

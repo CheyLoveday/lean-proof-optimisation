@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 740 344">
+<title>q3 phase and lane positions</title>
+<desc>The low phase selects bit positions 0, 3, 6 and so on. The high phase selects positions 2, 5, 8 and so on. The arithmetic identity lets the loop carry the high phase.</desc>
+<metadata>Generated view. Source figures/source/rule110_figures.py SHA-256 64e0e4ca03d2faff83c0346d70fd21c00c67b5ec97a343c77f2d78190f3f0a41. Command: python3 figures/source/rule110_figures.py.</metadata>
+<rect x="0" y="0" width="740" height="344" rx="12" fill="#fbfdfe" stroke="none"/>
+<g font-family="system-ui, sans-serif">
+<text x="28" y="37" font-size="22" fill="#12283a" text-anchor="start" font-weight="700">Arithmetic phase conjugacy</text>
+<text x="28" y="62" font-size="14" fill="#506678" text-anchor="start" font-weight="400">q3 uses one live bit in each three-bit lane. The high-phase loop keeps that bit two positions higher.</text>
+<text x="30" y="130" font-size="15" fill="#12283a" text-anchor="start" font-weight="700">low phase</text>
+<text x="30" y="206" font-size="15" fill="#12283a" text-anchor="start" font-weight="700">high phase</text>
+<text x="28" y="260" font-size="14" fill="#506678" text-anchor="start" font-weight="400">Low phase returns each selected lane through a right shift by 2.</text>
+<text x="28" y="285" font-size="14" fill="#506678" text-anchor="start" font-weight="400">High phase retains it across iterations and normalises once at readout.</text>
+<rect x="156" y="105" width="25" height="36" rx="3" fill="#006f79" stroke="none"/>
+<text x="168.5" y="128" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="400">0</text>
+<rect x="185" y="105" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="197.5" y="128" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">1</text>
+<rect x="214" y="105" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="226.5" y="128" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">2</text>
+<rect x="256" y="105" width="25" height="36" rx="3" fill="#006f79" stroke="none"/>
+<text x="268.5" y="128" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="400">3</text>
+<rect x="285" y="105" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="297.5" y="128" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">4</text>
+<rect x="314" y="105" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="326.5" y="128" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">5</text>
+<rect x="356" y="105" width="25" height="36" rx="3" fill="#006f79" stroke="none"/>
+<text x="368.5" y="128" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="400">6</text>
+<rect x="385" y="105" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="397.5" y="128" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">7</text>
+<rect x="414" y="105" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="426.5" y="128" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">8</text>
+<rect x="456" y="105" width="25" height="36" rx="3" fill="#006f79" stroke="none"/>
+<text x="468.5" y="128" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="400">9</text>
+<rect x="485" y="105" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="497.5" y="128" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">10</text>
+<rect x="514" y="105" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="526.5" y="128" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">11</text>
+<rect x="556" y="105" width="25" height="36" rx="3" fill="#006f79" stroke="none"/>
+<text x="568.5" y="128" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="400">12</text>
+<rect x="585" y="105" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="597.5" y="128" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">13</text>
+<rect x="614" y="105" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="626.5" y="128" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">14</text>
+<rect x="156" y="181" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="168.5" y="204" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">0</text>
+<rect x="185" y="181" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="197.5" y="204" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">1</text>
+<rect x="214" y="181" width="25" height="36" rx="3" fill="#006f79" stroke="none"/>
+<text x="226.5" y="204" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="400">2</text>
+<rect x="256" y="181" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="268.5" y="204" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">3</text>
+<rect x="285" y="181" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="297.5" y="204" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">4</text>
+<rect x="314" y="181" width="25" height="36" rx="3" fill="#006f79" stroke="none"/>
+<text x="326.5" y="204" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="400">5</text>
+<rect x="356" y="181" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="368.5" y="204" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">6</text>
+<rect x="385" y="181" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="397.5" y="204" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">7</text>
+<rect x="414" y="181" width="25" height="36" rx="3" fill="#006f79" stroke="none"/>
+<text x="426.5" y="204" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="400">8</text>
+<rect x="456" y="181" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="468.5" y="204" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">9</text>
+<rect x="485" y="181" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="497.5" y="204" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">10</text>
+<rect x="514" y="181" width="25" height="36" rx="3" fill="#006f79" stroke="none"/>
+<text x="526.5" y="204" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="400">11</text>
+<rect x="556" y="181" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="568.5" y="204" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">12</text>
+<rect x="585" y="181" width="25" height="36" rx="3" fill="#e7f2f4" stroke="none"/>
+<text x="597.5" y="204" font-size="12" fill="#506678" text-anchor="middle" font-weight="400">13</text>
+<rect x="614" y="181" width="25" height="36" rx="3" fill="#006f79" stroke="none"/>
+<text x="626.5" y="204" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="400">14</text>
+<text x="28" y="315" font-size="17" fill="#006f79" text-anchor="start" font-weight="700">4H = C + 3M  ⇒  Tₕ(4x) = 4T(x)</text>
+</g>
+</svg>

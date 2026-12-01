@@ -1,0 +1,17 @@
+{
+  "scope": "ordinary exact arithmetic controls; no Lean execution",
+  "mertens_n_0_to_512": 513,
+  "wheel_offset_cases": 30,
+  "odd_factorial_candidates": 49,
+  "digit_sum_subsets": 64,
+  "permanent_2x3_ternary_matrices": 729,
+  "partition_bound_and_largest_part_pairs": 91,
+  "fibonacci_cassini_indices": 64,
+  "polynomial_list_and_scale_pairs": 14400,
+  "adverse_controls": [
+    "oddness cannot be dropped from the predecessor-factorial composite rule: 4",
+    "a modular digit sum can wrap: three selected positions modulo 3",
+    "absence of an empty support row does not imply a nonzero permanent",
+    "insufficient radix corrupts the degree-two partition count"
+  ]
+}

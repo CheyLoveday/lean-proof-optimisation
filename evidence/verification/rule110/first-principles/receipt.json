@@ -1,0 +1,94 @@
+{
+  "type": "Source-checked reconstruction of a historical Lean gate",
+  "run_id": "20261117T090650690137Z-first-principles-ca-rule110-8a7d94ad67bc",
+  "lean_toolchain": "4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "runtime": "Historical Lean compile with autoImplicit=false, warningAsError=true",
+  "exit_code": 0,
+  "result": "evidence/verification/rule110/first-principles/historical-result.json",
+  "historical_source_manifest": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "runs/20261117T090650690137Z-first-principles-ca-rule110-8a7d94ad67bc/manifest.json",
+    "source_sha256": "19c47f3da5ad43af94f2af62d20acc08b15c71d4e39afc7b518d333f0043eca9",
+    "bytes": 8448
+  },
+  "historical_axiom_log": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "runs/20261117T090650690137Z-first-principles-ca-rule110-8a7d94ad67bc/logs/axioms.log",
+    "source_sha256": "bac2f99e89f75a5fe386b58fc315963eb91c46c71e4591439c66e63135f2ee78",
+    "bytes": 1518
+  },
+  "retained_stdout": "evidence/verification/rule110/first-principles/axiom-and-statement-output.txt",
+  "theorem_roster_matched": 15,
+  "source_files_sha256": {
+    "evidence/theorem-sources/rule110/first-principles/Rule110CausalCones.lean": "6c3371e594cc8c53c335d4e45d1c13050b4fef0cff15654b6301ad921310d17c",
+    "evidence/theorem-sources/rule110/first-principles/Rule110DamageMemory.lean": "efea90c91339ab3725f6b21adcf04dac2d2463f143f3731ae9985551eaa4c647",
+    "evidence/theorem-sources/rule110/first-principles/Rule110LocalCalculus.lean": "7fa1c0c0ccdc5e64b449ecb3ed4d1843c24d2015b2f46564f8496261a9d1f1f7",
+    "evidence/theorem-sources/rule110/first-principles/Rule110SpecCausal.lean": "6b35b2ac4af31695cb614c77d16ac046d13dd885e38ea7ac6e68a09a3692fffb",
+    "evidence/theorem-sources/rule110/first-principles/Audit.lean": "9f5fca3cc88a127ac71960c89625aa27e78812313e8473b4cfadbe1b0c21214d"
+  },
+  "specification": {
+    "file": "evidence/theorem-sources/rule110/Spec.lean",
+    "sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0",
+    "upstream_revision": "940f0a2ead23ef70ab1387edabb347e629111edd"
+  },
+  "competition_lock": "evidence/verification/rule110/historical-competition-lock.json",
+  "declaration_axioms": {
+    "Rule110FirstPrinciples.rule110_anf": [
+      "propext"
+    ],
+    "Rule110FirstPrinciples.damage_identity": [
+      "propext"
+    ],
+    "Rule110FirstPrinciples.one_flip_persists_global": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Causal.macro3_eq_three_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Causal.iterate3_eq_evolve": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Causal.evolve_local": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Causal.single_flip_influence_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Damage.one_flip_persists_two_global": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Damage.cyclic_single_flip_annihilates_three": [
+      "propext"
+    ],
+    "Rule110Damage.spec_single_flip_annihilates_three": [
+      "propext"
+    ],
+    "Rule110Damage.spec_annihilation_rows_differ_at_one_cell": [
+      "propext"
+    ],
+    "Rule110Damage.spec_two_site_collision_one_step": [
+      "propext"
+    ],
+    "Rule110SpecCausal.lift256_stepRow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110SpecCausal.lift256_iterRow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110SpecCausal.iterRow_getD_eq_of_window": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "independent_checker": "NOT_RUN",
+  "new_lean_execution": "NOT_RUN"
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "lkc-competition-lock-v1",
+  "created_utc": "2026-11-15T17:45:16.847878Z",
+  "official_repository": "https://github.com/SAIRcompetition/lean-kernel-challenge",
+  "commit": "940f0a2ead23ef70ab1387edabb347e629111edd",
+  "main_at_lock": "940f0a2ead23ef70ab1387edabb347e629111edd",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "common_files": {
+    "evaluation/run.py": "234b5f15424af24217d86bbe72f373db5c6aa9210376f2b555aa3f074d191d88",
+    "evaluation/setup.sh": "263e7993587b8d7a910eee4b8ef3341b909276b971387458ef310370907a25b0",
+    "evaluation/config.json": "fb059626106da66ee9c537188b3798f675e7a8358350f8a2a06434a1c86ef77d",
+    "evaluation/judge/judge.py": "e8538d8fd6fe067e61434ad6e05f81afa1f8173081218e0c3ea9bb8d949f46c8",
+    "scripts/perf_eval.py": "a7e3d5cf0201864079fc66709df643c040557c0011d2780663f47447521bbe39",
+    "scripts/problem_layout.py": "e0333389c161beeab83940ac32c61ed022f425103612170603d10b23a0b3adbe",
+    "rules/overview.md": "5676e44fcaff39636304227c34c8a88048d4fab8e64e9b87c61a0831b771c584",
+    "rules/evaluation.md": "3627dae1b323f55923151d8ddc310614cf1f2ce3c718b83eea55df01639c8af8",
+    "rules/problems/README.md": "b506c595af8190256da53c91522eb66226c6a083b05ae67b994eac9f83bbfb75",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "problems": {
+    "ca-rule110": {
+      "files": {
+        "evaluation/problems/ca-rule110/Challenge.lean": "17b8bd4417a3b8bd13a35c29a0311ff4780263f6574d6edaa1f6dd318085d21d",
+        "evaluation/problems/ca-rule110/Solution.lean": "2d9c9de2e3cde0169c6086df82a86d35647f4ef20cce50f322f960f854ad69ed",
+        "evaluation/problems/ca-rule110/Spec.lean": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0",
+        "evaluation/problems/ca-rule110/Submission.lean": "b321d774bff49c5a792aa506d6f2481ecb4ff764f30c3c2e1f01a5ac665a43da",
+        "evaluation/problems/ca-rule110/config.json": "c9122bfbc51fab2d985f016021f661cc068495a288e999b91229fa8db2677d26",
+        "evaluation/problems/ca-rule110/lake-manifest.json": "8721b20a653eea03e343f8a16575a06d8bf017cefa46537903ad29b9ccb64963",
+        "evaluation/problems/ca-rule110/lakefile.toml": "617c3112b604976ffd865430bce25cbce30146806879de811f9ce95c61edbd4d",
+        "evaluation/problems/ca-rule110/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+        "examples/ca-rule110/Submission.lean": "9bf1304e278231877f63859bf8cd2f65b1f70039d292539273d83ce425e6afa2"
+      }
+    },
+    "mertens": {
+      "files": {
+        "evaluation/problems/mertens/Challenge.lean": "b52741ead1c68e73c7dfc7814d106c78910ec17f798654fec25fd4bd47a3a2d6",
+        "evaluation/problems/mertens/Solution.lean": "eb801637b3c02d1814ee802e0db6e60dca638fd8482e2ec9369ccc5cc2b198a9",
+        "evaluation/problems/mertens/Spec.lean": "b6280d62b9b46e2c22d6df74545486702bcdee5606045c60ce6a1328de7ee645",
+        "evaluation/problems/mertens/Submission.lean": "2ec5a567e9ab256ffafb46ee3c699f2754d3a06be447737bec262242bdd9605a",
+        "evaluation/problems/mertens/config.json": "9d528bd3996064e6cc50208a43236b57b0e786100f147dc92301b6b6595d9031",
+        "evaluation/problems/mertens/dependency-lock.json": "0ee20318f6e515c9692df72072a4feabe006da64be0463eac7d6d7db1cf1b714",
+        "evaluation/problems/mertens/lake-manifest.json": "5660d83a6506afa9ec8e58331bac60493143e7f9f3a9e50e00763477b8e020bb",
+        "evaluation/problems/mertens/lakefile.toml": "2ef6b76b77e62988160a41975698e4cf96206379313ba161e444e7b1685753f8",
+        "evaluation/problems/mertens/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+        "examples/mertens/Submission.lean": "8e2890506e0449cdfecdb5f9f4c41ad7cc856c8c9dd8258ac6314aa069976dee"
+      }
+    }
+  }
+}

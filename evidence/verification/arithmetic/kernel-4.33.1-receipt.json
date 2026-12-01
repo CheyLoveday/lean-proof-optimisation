@@ -1,0 +1,238 @@
+{
+  "type": "Source-checked reconstruction of a historical Lean gate",
+  "historical_result": {
+    "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "source_path": "results/arithmetic-compression/kernel-20261118/result.json",
+    "source_sha256": "65cafd917da617f433b944315d7f683b4894acff4167db7a3b52231cdf441473",
+    "bytes": 7585
+  },
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "outcome": "pass",
+  "audited_roots": 40,
+  "independent_checker": "NOT_RUN",
+  "new_lean_execution": "NOT_RUN",
+  "reports": [
+    {
+      "source": "problems/ca-rule110/proofs/arithmetic-compression/Transport.lean",
+      "public_source": "evidence/theorem-sources/arithmetic/kernel/Transport.lean",
+      "sha256": "b457b113987adf7adaf62f98301a9f4f1adfd34ec90703c33006b2c01f3b8e0f",
+      "bytes": 3137,
+      "command": [
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Transport.lean"
+      ],
+      "exit_code": 0,
+      "outcome": "pass",
+      "declaration_axioms": {
+        "R110Compression.iter_preserves": [],
+        "R110Compression.map_iter_on": [],
+        "R110Compression.decode_iter_on": [],
+        "R110Compression.observe_iter_on": [],
+        "R110Compression.decoded_state_forces_injective": []
+      },
+      "historical_log": {
+        "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+        "source_path": "results/arithmetic-compression/kernel-20261118/Transport.log",
+        "source_sha256": "78526e4f288c36a0c8961c96e6aedef776249e10506aeaed1bab602855ceff75",
+        "bytes": 329
+      },
+      "retained_stdout": "evidence/verification/arithmetic/kernel-4.33.1/Transport.log"
+    },
+    {
+      "source": "problems/ca-rule110/proofs/arithmetic-compression/ProductWindow.lean",
+      "public_source": "evidence/theorem-sources/arithmetic/kernel/ProductWindow.lean",
+      "sha256": "f961ddcf37698ff01e883501cdf3e93bdd332f7a55ce91179f7ea330ae21fff9",
+      "bytes": 2001,
+      "command": [
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "ProductWindow.lean"
+      ],
+      "exit_code": 0,
+      "outcome": "pass",
+      "declaration_axioms": {
+        "R110Compression.high_product_decomposition": [
+          "propext"
+        ],
+        "R110Compression.product_window_decomposition": [
+          "propext"
+        ],
+        "R110Compression.drop_low_product_of_small": [
+          "propext"
+        ],
+        "R110Compression.drop_low_product_window_of_zero_correction": [
+          "propext"
+        ],
+        "R110Compression.dropping_low_product_is_unsound": []
+      },
+      "historical_log": {
+        "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+        "source_path": "results/arithmetic-compression/kernel-20261118/ProductWindow.log",
+        "source_sha256": "02f7bad0f0295184dec2615f4cc2eb42813bb3a44a48cd4789b3043f1b2a4053",
+        "bytes": 393
+      },
+      "retained_stdout": "evidence/verification/arithmetic/kernel-4.33.1/ProductWindow.log"
+    },
+    {
+      "source": "problems/ca-rule110/proofs/arithmetic-compression/Projection.lean",
+      "public_source": "evidence/theorem-sources/arithmetic/kernel/Projection.lean",
+      "sha256": "dd0299866b93c256114c518103f33597e738a00b3e78f0cb00eb29b5d9777454",
+      "bytes": 5677,
+      "command": [
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Projection.lean"
+      ],
+      "exit_code": 0,
+      "outcome": "pass",
+      "declaration_axioms": {
+        "R110Compression.Projection.masked_shift_pullback": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110Compression.Projection.shiftLeft_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110Compression.Projection.masked_mul_shift_fusion": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110Compression.Projection.masked_output_phase": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110Compression.Projection.masked_output_override_phase": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110Compression.Projection.projectHoisted_eq_project": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110Compression.Projection.project_phase": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110Compression.Projection.projectHoisted_phase": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110Compression.Projection.q3_high_projection": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110Compression.Projection.q3_high_hoisted_projection": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "historical_log": {
+        "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+        "source_path": "results/arithmetic-compression/kernel-20261118/Projection.log",
+        "source_sha256": "e067e8f43c6fab7b874cfe0a27a395fa0f6c235f131acc97c39280ce25658a50",
+        "bytes": 916
+      },
+      "retained_stdout": "evidence/verification/arithmetic/kernel-4.33.1/Projection.log"
+    },
+    {
+      "source": "problems/ca-rule110/proofs/arithmetic-compression/Phase.lean",
+      "public_source": "evidence/theorem-sources/arithmetic/kernel/Phase.lean",
+      "sha256": "ebe08e6fe958e1d7c5541a5ecf009446d070aa9f502991e3a01bfe3c812dd4e1",
+      "bytes": 6081,
+      "command": [
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Phase.lean"
+      ],
+      "exit_code": 0,
+      "outcome": "pass",
+      "declaration_axioms": {
+        "R110CompressionPhase.masked_shift_roundtrip": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110CompressionPhase.scaled_product_mod": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110CompressionPhase.phase_conjugacy": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110CompressionPhase.multiplierHigh_identity": [],
+        "R110CompressionPhase.plane3_mod_four": [],
+        "R110CompressionPhase.stepHigh_four_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110CompressionPhase.high_iter_four_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "R110CompressionPhase.decode_high_iter": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "historical_log": {
+        "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+        "source_path": "results/arithmetic-compression/kernel-20261118/Phase.log",
+        "source_sha256": "165f3b838769b1d6c43eb322ce21a8b73ad2827e287414c3822fc2fb940ecf53",
+        "bytes": 642
+      },
+      "retained_stdout": "evidence/verification/arithmetic/kernel-4.33.1/Phase.log"
+    },
+    {
+      "source": "problems/ca-rule110/proofs/arithmetic-compression/ImageObstruction.lean",
+      "public_source": "evidence/theorem-sources/arithmetic/kernel/ImageObstruction.lean",
+      "sha256": "1fdee29637c70ec7b50ccc2d12e04811aace5bae40dd0cd97bf4f5834e80bef2",
+      "bytes": 6274,
+      "command": [
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "ImageObstruction.lean"
+      ],
+      "exit_code": 0,
+      "outcome": "pass",
+      "declaration_axioms": {
+        "ArithmeticCompression.ImageObstruction.second_factored": [],
+        "ArithmeticCompression.ImageObstruction.image5_iff_not_orphan": [],
+        "ArithmeticCompression.ImageObstruction.every_four_window": [],
+        "ArithmeticCompression.ImageObstruction.cube_abcd_e_one": [],
+        "ArithmeticCompression.ImageObstruction.cube_bcde_a_one": [],
+        "ArithmeticCompression.ImageObstruction.cube_acde_b_zero": [],
+        "ArithmeticCompression.ImageObstruction.cube_abcd_in_image": [
+          "propext"
+        ],
+        "ArithmeticCompression.ImageObstruction.cube_bcde_in_image": [
+          "propext"
+        ],
+        "ArithmeticCompression.ImageObstruction.cube_acde_in_image": [
+          "propext"
+        ],
+        "ArithmeticCompression.ImageObstruction.incompatible_quartics": [
+          "propext"
+        ],
+        "ArithmeticCompression.ImageObstruction.no_image_agreement_of_fourth_parity_law": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ArithmeticCompression.ImageObstruction.output_from_spatial_difference": []
+      },
+      "historical_log": {
+        "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+        "source_path": "results/arithmetic-compression/kernel-20261118/ImageObstruction.log",
+        "source_sha256": "65002a05d9796649479374122ab71fc0abc1f08e978bcf24a12877dcdaf75ada",
+        "bytes": 1115
+      },
+      "retained_stdout": "evidence/verification/arithmetic/kernel-4.33.1/ImageObstruction.log"
+    }
+  ]
+}

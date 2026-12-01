@@ -1,0 +1,171 @@
+{
+  "kind": "portable historical evidence summary",
+  "corpus_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+  "notes": [
+    "Historical results only. Native leanchecker --fresh reports original module checks. Independent checker coverage is not inferred.",
+    "Public-root axiom sets and declaration-level audits are distinguished. A source-bound module check is not a separate per-declaration export.",
+    "Original receipt locations are private provenance; this file records scoped outcomes and source identities without private filesystem paths."
+  ],
+  "sources": {
+    "rolling16": {
+      "family": "sha256",
+      "published_source": "evidence/sources/sha256/a/Submission.lean",
+      "bytes": 3194,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/sha256/candidates/sha256-l1-rolling16-readable/Submission.lean",
+      "source_sha256": "373986685cddd293c4a09b87ba713a84269a349e714fb99574bd9cc5c677f69e",
+      "specification": {
+        "path": "evidence/sources/specifications/sha256/Spec.lean",
+        "sha256": "e2046c1dc9f979d37e36fda738892db78f6847facf6e61dadabf888c09e8480e",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "rounds-k": {
+      "family": "sha256",
+      "published_source": "evidence/sources/sha256/b/Submission.lean",
+      "bytes": 3757,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "publication/provenance/sources/sha256/sha256-l2-rounds-k__24badab1b4033b7c/Submission.lean",
+      "source_sha256": "24badab1b4033b7c92d91560f7370605f96487880793ce83055a2e9276ee7f9e",
+      "specification": {
+        "path": "evidence/sources/specifications/sha256/Spec.lean",
+        "sha256": "e2046c1dc9f979d37e36fda738892db78f6847facf6e61dadabf888c09e8480e",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "packed-probe": {
+      "family": "sha256",
+      "published_source": "evidence/theorem-sources/families/sha256/packed-probe/Probe.lean",
+      "bytes": 1903,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "publication/provenance/sources/sha256/sha256-packed-state-one-case__1da7c620f948000e/Probe.lean",
+      "source_sha256": "1da7c620f948000e3e07c14390ba273d8c4ac49e2ac64eec4347847eea5e19f9"
+    },
+    "step-control": {
+      "family": "sha256",
+      "published_source": "evidence/theorem-sources/families/sha256/step-control/Probe.lean",
+      "bytes": 403,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "publication/provenance/sources/sha256/sha256-faststep-one-case-control__7f841ab4f2f47432/Probe.lean",
+      "source_sha256": "7f841ab4f2f47432184c233f6ca89c91a4c8acff81f84d5b2584fd8028ffa509"
+    }
+  },
+  "proof_receipts": {
+    "rolling16": {
+      "scope": "Historical source verification corresponding to the four-step target experiment. The root is universal and the measured target is one input.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/sources/sha256/a/Submission.lean",
+      "source_sha256": "373986685cddd293c4a09b87ba713a84269a349e714fb99574bd9cc5c677f69e",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/verification-summary.json",
+          "sha256": "fef52f988da8df22416027f82bcfd402ec382539717e70abbd29974bb9b87ca2",
+          "bytes": 3288
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "∀ n, Submission.impl n = sha256Spec n"
+      },
+      "root_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": []
+    },
+    "rounds-k": {
+      "scope": "Historical source verification corresponding to the four-step target experiment. The root is universal and the measured target is one input.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/sources/sha256/b/Submission.lean",
+      "source_sha256": "24badab1b4033b7c92d91560f7370605f96487880793ce83055a2e9276ee7f9e",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/cross-problem-efficiency-20261125/member-m4-verification-v3/verification-summary.json",
+          "sha256": "fef52f988da8df22416027f82bcfd402ec382539717e70abbd29974bb9b87ca2",
+          "bytes": 3288
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "∀ n, Submission.impl n = sha256Spec n"
+      },
+      "root_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": []
+    },
+    "packed-probe": {
+      "scope": "Historical one-step closed equality on a single seed, verified at the local probe/export boundary.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/sha256/packed-probe/Probe.lean",
+      "source_sha256": "1da7c620f948000e3e07c14390ba273d8c4ac49e2ac64eec4347847eea5e19f9",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m1/experiments/sha-packed-state-r01/REPORT.md",
+          "sha256": "94e5dbdbee8f341109419e915f25de83eae4f2ace62bf5d5d6d8727d573f685e",
+          "bytes": 7509
+        }
+      ],
+      "outcome": {
+        "closed_target": "probe_B",
+        "strict_compile_exit": 0,
+        "local_export_axiom_policy": "accepted under propext,Quot.sound"
+      },
+      "root_axioms": null,
+      "named_axioms": {
+        "probe_B": [
+          "propext"
+        ]
+      },
+      "negative_and_boundary_controls": [
+        "Independent hashlib SHA-256 value oracle for exactly one SHA-256 step on the recorded seed-derived input.",
+        "Wrong expected digest rejected with the recursion and heartbeat limits held fixed."
+      ]
+    },
+    "step-control": {
+      "scope": "Historical one-step closed equality on a single seed, verified at the local probe/export boundary.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/sha256/step-control/Probe.lean",
+      "source_sha256": "7f841ab4f2f47432184c233f6ca89c91a4c8acff81f84d5b2584fd8028ffa509",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m1/experiments/sha-packed-state-r01/REPORT.md",
+          "sha256": "94e5dbdbee8f341109419e915f25de83eae4f2ace62bf5d5d6d8727d573f685e",
+          "bytes": 7509
+        }
+      ],
+      "outcome": {
+        "closed_target": "probe_A",
+        "strict_compile_exit": 0,
+        "local_export_axiom_policy": "accepted under propext,Quot.sound"
+      },
+      "root_axioms": null,
+      "named_axioms": {
+        "probe_A": [
+          "propext"
+        ]
+      },
+      "negative_and_boundary_controls": [
+        "Independent hashlib SHA-256 value oracle for exactly one SHA-256 step on the recorded seed-derived input.",
+        "Wrong expected digest rejected with the recursion and heartbeat limits held fixed."
+      ]
+    }
+  }
+}

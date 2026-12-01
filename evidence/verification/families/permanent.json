@@ -1,0 +1,642 @@
+{
+  "kind": "portable historical evidence summary",
+  "corpus_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+  "notes": [
+    "Historical results only. Native leanchecker --fresh reports original module checks. Independent checker coverage is not inferred.",
+    "Public-root axiom sets and declaration-level audits are distinguished. A source-bound module check is not a separate per-declaration export.",
+    "Original receipt locations are private provenance; this file records scoped outcomes and source identities without private filesystem paths."
+  ],
+  "sources": {
+    "l0": {
+      "family": "permanent",
+      "published_source": "evidence/theorem-sources/families/permanent/l0/Submission.lean",
+      "bytes": 258,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/permanent/candidates/permanent-l0-dfs-readable/Submission.lean",
+      "source_sha256": "6119f93fbf17b6a347191316ca842827afbbf34a88c18948b77ae1b684457f9e",
+      "specification": {
+        "path": "evidence/sources/specifications/permanent/Spec.lean",
+        "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "l1": {
+      "family": "permanent",
+      "published_source": "evidence/theorem-sources/families/permanent/l1/Submission.lean",
+      "bytes": 4671,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/permanent/candidates/permanent-l1-subset-table-readable/Submission.lean",
+      "source_sha256": "19bb6631fee8d97c0356ac7d71dec801208a00a04c2583e39394e89224e26701",
+      "specification": {
+        "path": "evidence/sources/specifications/permanent/Spec.lean",
+        "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "l2": {
+      "family": "permanent",
+      "published_source": "evidence/theorem-sources/families/permanent/l2/Submission.lean",
+      "bytes": 2067,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/permanent/candidates/permanent-l2-support-dfs-readable/Submission.lean",
+      "source_sha256": "751ff8c9bd268ff5d15bea8af9ad2fe66824d35fe12e246307aaee043af85c45",
+      "specification": {
+        "path": "evidence/sources/specifications/permanent/Spec.lean",
+        "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "l3": {
+      "family": "permanent",
+      "published_source": "evidence/theorem-sources/families/permanent/l3/Submission.lean",
+      "bytes": 2938,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/permanent/candidates/permanent-l3-support-dfs-uniform/Submission.lean",
+      "source_sha256": "86cb36e4c2e4aa264d689a1bc7b88a4be9b9db74aabfac28d7e22c36eae96b7e",
+      "specification": {
+        "path": "evidence/sources/specifications/permanent/Spec.lean",
+        "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "l4": {
+      "family": "permanent",
+      "published_source": "evidence/theorem-sources/families/permanent/l4/Submission.lean",
+      "bytes": 7097,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/permanent/candidates/permanent-l4-dead-end-pruning/Submission.lean",
+      "source_sha256": "793451d10127c28eb8ab6f559b9d8b905cb63fdee618eac8587a231a631cfe37",
+      "specification": {
+        "path": "evidence/sources/specifications/permanent/Spec.lean",
+        "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "l5": {
+      "family": "permanent",
+      "published_source": "evidence/sources/permanent/l5-a/Submission.lean",
+      "bytes": 10206,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/permanent/candidates/permanent-l5-bitmask-suffix-pruning/Submission.lean",
+      "source_sha256": "8ef1c1b079af90ac3ff8efe16729fd16ff98df18f8c1b427de5a7ca470265cd3",
+      "specification": {
+        "path": "evidence/sources/specifications/permanent/Spec.lean",
+        "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "l6": {
+      "family": "permanent",
+      "published_source": "evidence/sources/permanent/l6-a/Submission.lean",
+      "bytes": 13367,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/permanent/candidates/permanent-l6-alternating-guard/Submission.lean",
+      "source_sha256": "6c6f20b88bbe62e48c410b381330d488a06047e6447a5cb76b31a3629db5feee",
+      "specification": {
+        "path": "evidence/sources/specifications/permanent/Spec.lean",
+        "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "l7": {
+      "family": "permanent",
+      "published_source": "evidence/theorem-sources/families/permanent/l7/Submission.lean",
+      "bytes": 32595,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/permanent/candidates/permanent-l7-packed-layer/Submission.lean",
+      "source_sha256": "1c0ab8f6f887a7f74c1867752a92cd26268847bc54affd93fd353cf10549783e",
+      "specification": {
+        "path": "evidence/sources/specifications/permanent/Spec.lean",
+        "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "l8": {
+      "family": "permanent",
+      "published_source": "evidence/theorem-sources/families/permanent/l8/Submission.lean",
+      "bytes": 45095,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "problems/permanent/candidates/permanent-l8-resource-packed-layer/Submission.lean",
+      "source_sha256": "170cf5617608504fb986e25f3b790ccdd6eed6ec85b52a8032ec78221756ec85",
+      "specification": {
+        "path": "evidence/sources/specifications/permanent/Spec.lean",
+        "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "l5-b": {
+      "family": "permanent",
+      "published_source": "evidence/sources/permanent/l5-b/Submission.lean",
+      "bytes": 10886,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "publication/provenance/sources/permanent/permanent-l5-bitmask-suffix-pruning-omega-free__b52a06e90083d2ea/Submission.lean",
+      "source_sha256": "b52a06e90083d2ea1dc63aec57398248e417bc5f4eaa3cd44efca837fff0c4dc",
+      "specification": {
+        "path": "evidence/sources/specifications/permanent/Spec.lean",
+        "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    },
+    "l6-b": {
+      "family": "permanent",
+      "published_source": "evidence/sources/permanent/l6-b/Submission.lean",
+      "bytes": 14047,
+      "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "source_path": "publication/provenance/sources/permanent/permanent-l6-alternating-guard-omega-free__f03d569f55d41f22/Submission.lean",
+      "source_sha256": "f03d569f55d41f227963050a9ce4d3a05193847538e3c4f460884179de27846b",
+      "specification": {
+        "path": "evidence/sources/specifications/permanent/Spec.lean",
+        "sha256": "12dc7095ec1642e7cfe78bce065164397cb7e8f12c970e00ea8c711894ce5403",
+        "upstream_commit": "940f0a2ead23ef70ab1387edabb347e629111edd"
+      }
+    }
+  },
+  "proof_receipts": {
+    "l1": {
+      "scope": "Historical strict compilation and native fresh check of the exact module.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/permanent/l1/Submission.lean",
+      "source_sha256": "19bb6631fee8d97c0356ac7d71dec801208a00a04c2583e39394e89224e26701",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-l1-subset-table-readable/proof-gate/proof-gate.json",
+          "sha256": "616b88a8b2f2c2d1e3944467f690daaf8c139063c2dd2c104e30afb127c920dd",
+          "bytes": 2281
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n, Submission.impl n = permanentSpecN n"
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {
+        "Submission.impl": [
+          "propext"
+        ],
+        "Submission.impl_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "negative_and_boundary_controls": []
+    },
+    "l2": {
+      "scope": "Historical strict compilation and native fresh check of the exact module.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/permanent/l2/Submission.lean",
+      "source_sha256": "751ff8c9bd268ff5d15bea8af9ad2fe66824d35fe12e246307aaee043af85c45",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-l2-support-dfs-readable/proof-gate/proof-gate.json",
+          "sha256": "543eb6c36cdbf83b6b76aa096566f68aee34072f569dc402c8998a8e3b103b4f",
+          "bytes": 1502
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n, Submission.impl n = permanentSpecN n"
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {
+        "Submission.impl": [
+          "propext"
+        ],
+        "Submission.impl_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "negative_and_boundary_controls": []
+    },
+    "l3": {
+      "scope": "Historical strict compilation and native fresh check of the exact module.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/permanent/l3/Submission.lean",
+      "source_sha256": "86cb36e4c2e4aa264d689a1bc7b88a4be9b9db74aabfac28d7e22c36eae96b7e",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-l3-support-dfs-uniform/proof-gate/proof-gate.json",
+          "sha256": "20e47990f30b8c83f0dcfadecf757937d209b7b5f421a9d5236ba3e9e6c4bfd9",
+          "bytes": 1556
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n, Submission.impl n = permanentSpecN n"
+      },
+      "root_axioms": [
+        "propext"
+      ],
+      "named_axioms": {
+        "Submission.impl": [
+          "propext"
+        ],
+        "Submission.impl_correct": [
+          "propext"
+        ]
+      },
+      "negative_and_boundary_controls": []
+    },
+    "l4": {
+      "scope": "Historical strict compilation and native fresh check of the exact module.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/permanent/l4/Submission.lean",
+      "source_sha256": "793451d10127c28eb8ab6f559b9d8b905cb63fdee618eac8587a231a631cfe37",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-l4-dead-end-pruning/proof-gate/proof-gate.json",
+          "sha256": "4e5e66280b9b8edc9c137bd6ba519c649c56a8a928e03f431f9232e36b0359bd",
+          "bytes": 2062
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n, Submission.impl n = permanentSpecN n"
+      },
+      "root_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "named_axioms": {
+        "Submission.impl": [
+          "propext"
+        ],
+        "Submission.impl_correct": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "negative_and_boundary_controls": []
+    },
+    "l5": {
+      "scope": "Historical strict compilation and native fresh check of the exact module.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/sources/permanent/l5-a/Submission.lean",
+      "source_sha256": "8ef1c1b079af90ac3ff8efe16729fd16ff98df18f8c1b427de5a7ca470265cd3",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-l5-bitmask-suffix-pruning/proof-gate/proof-gate.json",
+          "sha256": "87f202ff5fa0b648f5f20dd2ffa3b977372386c3553c3bf11d416680c2074d5a",
+          "bytes": 1417
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "root_statement": "Submission.impl_correct : ∀ n, Submission.impl n = permanentSpecN n"
+      },
+      "root_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "named_axioms": {
+        "Submission.impl": [
+          "propext"
+        ],
+        "Submission.impl_correct": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "negative_and_boundary_controls": []
+    },
+    "l6": {
+      "scope": "Historical source-bound module proof gate and separate local evaluator receipt. Source statements were inspected in the retained module.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/sources/permanent/l6-a/Submission.lean",
+      "source_sha256": "6c6f20b88bbe62e48c410b381330d488a06047e6447a5cb76b31a3629db5feee",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-alternating-bridge/proof-gate/proof-gate.json",
+          "sha256": "35c0722c9c51dc14c6c6ea4a501e061d6c2c6cf570ca75080daa4de5f82594c5",
+          "bytes": 2057
+        },
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-alternating-bridge/proof-gate/checker.json",
+          "sha256": "340397f63e13e09cc9145a3ef0c3c2aeb11623ef86eff818f89263e4f93057cf",
+          "bytes": 944
+        },
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-alternating-bridge/local-evaluation/acceptance-receipt.json",
+          "sha256": "607c4210b18330b6f04d58a3a158d4d5f470177f86a52b349ca440f5732a0d88",
+          "bytes": 1209
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "resource_qualification": {
+          "outcome": "pass",
+          "status": "accepted",
+          "total_slots": 15,
+          "successful_slots": 15,
+          "eligible": true
+        }
+      },
+      "root_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "named_axioms": {
+        "PermanentBitmaskPruning.alternating_eq_permE": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PermanentBitmaskPruning.alternating_eq_pruned": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PermanentBitmaskPruning.permanentRows_eq_alternating": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Submission.impl": [
+          "propext"
+        ],
+        "Submission.impl_correct": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "negative_and_boundary_controls": []
+    },
+    "l7": {
+      "scope": "Historical source-bound module proof gate and separate local evaluator receipt. Source statements were inspected in the retained module.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/permanent/l7/Submission.lean",
+      "source_sha256": "1c0ab8f6f887a7f74c1867752a92cd26268847bc54affd93fd353cf10549783e",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-packed-iteration/proof-gate/proof-gate.json",
+          "sha256": "69bff33b8304bc105221b8e6ff4999f9bc8eacd7ddd906c19240721c2d78fe5e",
+          "bytes": 1635
+        },
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-packed-iteration/proof-gate/checker.json",
+          "sha256": "f7bee4faf012aee3f14333fc3593f9f48593eea9a2a2ee66ffd04b571bcd1ac9",
+          "bytes": 790
+        },
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-packed-iteration/resource-evaluation/acceptance-receipt.json",
+          "sha256": "79fddc1af0a569387a85d62133402a9aa3f4122ba9d4a373aaeebb79cbadc4fa",
+          "bytes": 2453
+        },
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-packed-iteration/proof-gate/strict-compile.log",
+          "sha256": "35f4a165133162fe914ad80a3f7a39111b071f7aca14814e5a0659a02df38263",
+          "bytes": 1123
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "resource_qualification": {
+          "outcome": "fail",
+          "status": "error",
+          "total_slots": 15,
+          "successful_slots": 10,
+          "eligible": false,
+          "R3_first": {
+            "input": 71077100717,
+            "outcome": "BUILD-ERROR",
+            "diagnostic": "no output",
+            "wall": null,
+            "rss": null,
+            "Ir": null
+          },
+          "remaining_inputs": [
+            {
+              "input": 72835838140,
+              "outcome": "not-run",
+              "wall": null,
+              "rss": null,
+              "Ir": null
+            },
+            {
+              "input": 72703668916,
+              "outcome": "not-run",
+              "wall": null,
+              "rss": null,
+              "Ir": null
+            },
+            {
+              "input": 70268834944,
+              "outcome": "not-run",
+              "wall": null,
+              "rss": null,
+              "Ir": null
+            },
+            {
+              "input": 69508517010,
+              "outcome": "not-run",
+              "wall": null,
+              "rss": null,
+              "Ir": null
+            }
+          ],
+          "determination": "build preparation failed with no diagnostic; this does not prove OOM or refute the universal theorem"
+        }
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {
+        "PermanentSubsetTable.table_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PermanentSubsetTable.eval_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PermanentSubsetTable.table_length": [
+          "propext"
+        ],
+        "PermanentPackedLayer.packedColumn_shift_eq": [
+          "propext"
+        ],
+        "PermanentPackedLayer.packedColumn_eq_pack": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PermanentPackedLayer.packedNext_eq_pack_next": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PermanentPackedLayer.digit_packedNext": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PermanentPackedLayer.table_entry_le_pow": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PermanentPackedLayer.table_entry_lt_radix": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PermanentPackedLayer.packedRows_eq_pack_table": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PermanentPackedLayer.packedEvaluation_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Submission.impl_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "negative_and_boundary_controls": []
+    },
+    "l8": {
+      "scope": "Historical source-bound module proof gate and separate local evaluator receipt. Source statements were inspected in the retained module.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/theorem-sources/families/permanent/l8/Submission.lean",
+      "source_sha256": "170cf5617608504fb986e25f3b790ccdd6eed6ec85b52a8032ec78221756ec85",
+      "origin_receipts": [
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-packed-resource-fallback/proof-gate/proof-gate.json",
+          "sha256": "258d8140a56a29096a87af6262f70c032daa11fc1466f1f0a1364326a73fac4f",
+          "bytes": 1435
+        },
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-packed-resource-fallback/proof-gate/checker.json",
+          "sha256": "97f71c73dc5b70648e3205fb75c54ffe03d992f565e4d83975df9c9a15ffbb3b",
+          "bytes": 823
+        },
+        {
+          "source_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+          "source_path": "results/permanent-packed-resource-fallback/local-evaluation/acceptance-receipt.json",
+          "sha256": "56851080ad9627615b92f7568572a4dd2749f4b5083a17c6d3d22c6b79a72203",
+          "bytes": 1078
+        }
+      ],
+      "outcome": {
+        "strict_compile_exit": 0,
+        "native_leanchecker_fresh_exit": 0,
+        "resource_qualification": {
+          "outcome": "pass",
+          "status": "accepted",
+          "total_slots": 15,
+          "successful_slots": 15,
+          "eligible": true
+        }
+      },
+      "root_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "named_axioms": {
+        "Submission.impl": [
+          "propext"
+        ],
+        "Submission.impl_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "negative_and_boundary_controls": []
+    },
+    "l5-b": {
+      "scope": "Historical source-bound correctness and root-level axiom evidence retained in original publication receipt.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/sources/permanent/l5-b/Submission.lean",
+      "source_sha256": "b52a06e90083d2ea1dc63aec57398248e417bc5f4eaa3cd44efca837fff0c4dc",
+      "origin_receipts": [],
+      "outcome": {
+        "native_leanchecker_fresh_exit": 0,
+        "see": "evidence/verification/permanent.json"
+      },
+      "root_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": [
+        "Wrong helper rejected by compilation. Unproved helper rejected by axiom audit."
+      ]
+    },
+    "l6-b": {
+      "scope": "Historical source-bound correctness and root-level axiom evidence retained in original publication receipt.",
+      "history": true,
+      "lean_version": "4.33.1",
+      "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "source": "evidence/sources/permanent/l6-b/Submission.lean",
+      "source_sha256": "f03d569f55d41f227963050a9ce4d3a05193847538e3c4f460884179de27846b",
+      "origin_receipts": [],
+      "outcome": {
+        "native_leanchecker_fresh_exit": 0,
+        "see": "evidence/verification/permanent.json"
+      },
+      "root_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "named_axioms": {},
+      "negative_and_boundary_controls": [
+        "Wrong helper rejected by compilation. Unproved helper rejected by axiom audit."
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "claim": {
+    "claim_id": "polydisc-fused-trim-null",
+    "evidence": [
+      "provenance/reports/cross-problem-efficiency-20261125/swarm-smwyt9hp4/m4/experiments/op-m4-polydisc-fusedtrim-d1-v1/report.md"
+    ],
+    "limitations": [
+      "neither improvement nor separated regression is established",
+      "no checker, native wall or full-candidate correctness conclusion"
+    ],
+    "mathematical_statement": "general normalResultantTrimmed equality plus finite D1 checks; no universal public Submission candidate was created",
+    "mechanism": "fuse trimLeading after cancelPseudoLeading with a proved general normalResultantTrimmed equality",
+    "statement": "At the existing D1 fused cancellation/trim probe, mean replay effect is +0.112189% versus baseline, within the baseline same-export 0.231977% span; intervention export is 7,849 B larger.",
+    "status": "inconclusive"
+  },
+  "derivation": "Selected historical claim ledger row. Evidence paths within the row point into the frozen research donor.",
+  "donor_origins": [
+    {
+      "bytes": 11313,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "publication/inventory/claims.jsonl",
+      "sha256": "465b2d8073a49fa0350b92ab8e716de485be168c742b9809e2ed9e16b801bea9"
+    }
+  ]
+}

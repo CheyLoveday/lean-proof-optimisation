@@ -1,0 +1,281 @@
+{
+  "schema": "lkc-global-dynamics-research-result-v1",
+  "status": "pass",
+  "exit_code": 0,
+  "lean_toolchain": "4.33.1",
+  "dependency_modules": [
+    "Rule110LocalCalculus.lean",
+    "Rule110CausalCones.lean",
+    "Rule110DamageMemory.lean",
+    "Rule110SpecCausal.lean"
+  ],
+  "global_modules": [
+    "Rule110ImageInvariant.lean",
+    "Rule110Travelling.lean",
+    "Rule110SharpCone.lean",
+    "Rule110ConeSharpness.lean",
+    "Rule110Cycle384.lean",
+    "Rule110PeriodObstruction.lean",
+    "Rule110CyclePeriod.lean",
+    "Rule110ForbiddenWord.lean",
+    "Rule110ForbiddenWordLink.lean",
+    "Rule110CyclicPredecessor.lean",
+    "Rule110SpecBridge.lean",
+    "Rule110TraceFibre.lean",
+    "Rule110CoupledState.lean"
+  ],
+  "auto_implicit": false,
+  "warning_as_error": true,
+  "principal_declarations": 47,
+  "expected_principal_declarations": 47,
+  "axiom_whitelist_pass": true,
+  "declaration_axioms": {
+    "Rule110GlobalDynamics.evolve_no_orphan_01010": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.iterRow_no_orphan_01010": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.imageTail_step_eq_evolve": [
+      "propext"
+    ],
+    "Rule110GlobalDynamics.phase_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.phase_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.phase_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.wave_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.wave_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.singleOne_far_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.singleOne_boundary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.reduced_endpoint_influential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.cannot_reduce_left_input_radius": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ordinary_endpoint_influential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.cannot_reduce_right_input_radius": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.sharp_asymmetric_cone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_wave_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.no_wave_translation_at_least_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_initial_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_wave_blocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_wave_at_mod_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.shift_256_ringWave": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_wave_384": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_wave_no_short_return": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ring_initial_386": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ringInitial_exact_cycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.lift256_ringInitialRow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110GlobalDynamics.ringInitialRow_exact_cycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rule110Predecessor.no_path_010k10": [
+      "propext"
+    ],
+    "Rule110Predecessor.stepRow_ne_010k10": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Predecessor.stepRow_window_ne_010k10": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rule110Predecessor.iterRow_window_ne_010k10": [
+      "propext",
+      "Quot.sound"
+    ],
+    "existing_evolve_no_orphan_01010": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R110.exists_stepRow_iff_closedPath": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R110.traceNat_pos_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.traceNat_eq_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R110.traceNat_eq_fibre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.traceNat_eq_fibre_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.svals_length_eq_fibre_part": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.walkOf_rowOf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R110.rowOf_walkOf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R110.sum_stepRow_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.pushforward_weighted_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R110.sum_fibre_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CoupledState.nextPairs_pairsOf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CoupledState.second_nextPairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CoupledState.pairsOf_snd_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CoupledState.label_pairsOf": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "global_python_tests": 6,
+  "third_party_finite_replay": {
+    "schema": "lkc-r110-third-party-finite-replay-v1",
+    "status": "pass",
+    "archived_audit_result_sha256": "5718eed89dfb39be21300019824c111ee9a02d2307cef8672814897100031daf",
+    "replayed_audit_result_sha256": "7f882216369e3f576e9eb038e750ee5a049380e6cdc30fdfab55f00e0e7042fd",
+    "bytes_replay_equal_to_archived": false,
+    "certificate_contents_equal_after_removing_source_provenance": true,
+    "provenance_differences": [
+      "numpy",
+      "python"
+    ],
+    "independent_regression_tests": {
+      "executed": 12,
+      "passed": 12
+    },
+    "scalar_and_bit_parallel_checks": {
+      "macro_neighborhoods": 44739240,
+      "single_flip_contexts": 2236960,
+      "small_ring_state_flip_pairs": 90114
+    },
+    "c_replay_exact_witness_records_match_archive": true,
+    "depth_12": {
+      "degree": 20,
+      "monomials": 486196
+    },
+    "metric": "exact-finite-computation",
+    "universal_proof_claim": false,
+    "official_evaluation": "absent",
+    "note": "Only toolchain provenance metadata differs; all certificate result content and all C witness records match."
+  },
+  "universal_results": [
+    "sharp_two_sided_asymmetric_causal_cone_on_infinite_lattice",
+    "image_01010_avoidance_on_infinite_lattice_and_official_256_lift",
+    "exact_tail_correctness_under_one_step_image_restriction",
+    "official_256_ring_travelling_defect_preperiod_2_minimal_period_384",
+    "four_state_path_forbidden_family_010k10_for_every_k_ge_1",
+    "cyclic_image_iff_closed_labelled_pair_path",
+    "weighted_nat_trace_equals_official_cyclic_predecessor_fibre_cardinality",
+    "weighted_nat_pushforward_and_predecessor_mass_conservation",
+    "literal_coupled_pair_step_projection_recovers_exact_cyclic_step"
+  ],
+  "performance_measurement": "absent",
+  "official_evaluation": "absent",
+  "scope_note": "Causal sharpness is on the infinite lattice. Finite certificates, ANF tables and tiny-ring aliasing are handled separately; no performance claim."
+}

@@ -1,0 +1,10 @@
+# SHA-256 · Prove schedule and round transport
+
+A sixteen-word rolling window carries exactly the history needed for the next schedule word. The window invariant says that extending a list ending in the current window equals appending the words generated through repeated window pushes. The initial digest and padding fill the first sixteen words. The induction transports the invariant through the remaining 48. [Window-extension proof](../../evidence/sources/sha256/a/Submission.lean#L69-L90) · [Locked specification](../../evidence/sources/specifications/sha256/Spec.lean)
+
+The exact round theorem holds for every pair of lists and every digest state. `roundsK ks ws s` directly consumes a head from each list instead of constructing `ks.zip ws`. Both loops stop when either list is empty and apply the same transition on paired heads. The inductive hypothesis is used with the updated state. The resulting step equality transports through iteration and final encoding. [Round, step and iteration proofs](../../evidence/sources/sha256/b/Submission.lean#L89-L119)
+
+## Two representation comparisons
+
+- **Direct traversal.** The historical four-step target at $n=18{,}860{,}801{,}433$ used **7.97% fewer** median local replay instructions while the full correctness export grew **10.65%**. The proof transport is universal and the measurement covers the recorded target. [Repeated observations and retained exports](../../findings/sha256.md)
+- **Pack the eight-word state.** The one-step kernel certificate has a fixed digest input and expected digest output. A separate historical oracle and a rejected wrong-digest control were recorded. At this input, the packed representation added **19.05%** mean local replay instructions. The probe supplies finite equality, with the universal packed-state bridge still open. [Exact probe](../../evidence/theorem-sources/families/sha256/packed-probe/Probe.lean#L48) · [Historical proof and control scope](../../evidence/verification/families/sha256.json) · [Adverse observations](../../evidence/measurements/adverse-observations.json)

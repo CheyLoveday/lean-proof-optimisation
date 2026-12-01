@@ -1,0 +1,121 @@
+{
+  "derivation": "Compare identical input keys across owner-supplied archived practice receipts. Native proof and displayed run attribution are recorded separately.",
+  "donor_origins": [
+    {
+      "bytes": 2024,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/r110-046-practice-1380/receipt.json",
+      "sha256": "cb034787bed24d09943e00ec3ee5c93099d9c3e5d76fbba58763b2acf09755c2"
+    },
+    {
+      "bytes": 2612,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/r110-halo4-practice-1393/receipt.json",
+      "sha256": "063fcb3b6a882b798098fe8c4ab1bcc348749eaf030fbcbe65ae05f59f0bb997"
+    },
+    {
+      "bytes": 1148,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/r110-halo4-practice-1393/source-transcript.txt",
+      "sha256": "dc64a7f843d47e91427e88f3b6fa12f8958540e88ba332e522458ebccfcfbcc3"
+    },
+    {
+      "bytes": 2702,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "intake/2026-11-20-r110-halo4/packet/push2_evolution/halo_candidate/manifest.json",
+      "sha256": "5c0a4c3f88edf58ece2ad65413e96322a8cc4310c16611ea07eeae356e108f86"
+    },
+    {
+      "bytes": 1285,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "intake/2026-11-20-r110-halo4/packet/push2_evolution/halo_candidate/proof_receipt.json",
+      "sha256": "063776d51fb55b7c342c6c63c4164c5af0bd16679657fafda1a598a95215fb77"
+    }
+  ],
+  "limitations": [
+    "The 1393 receipt preserves visible sample medians but no attempt-level values, uploaded digest, contract or revision.",
+    "The displayed name and owner attribution associate the practice run with Halo4. The local candidate bytes are checked independently.",
+    "Elapsed pipeline time and overall peak memory are separate from per-case replay. No official submission score or rank is established."
+  ],
+  "local_halo_proof": {
+    "manifest": {
+      "permitted_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "runtime_impl_sha256": "2218d921bde760cc495be4964db3c929c3f00185f25d7b9c3f9a4325fa086f07",
+      "runtime_text_matches_frozen_probe": true,
+      "sha256": "b50f94c80cd01da4a615598ea1a997eaa965cf7a89c3f42c7e5993b9735c5e54",
+      "spec_sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0",
+      "statement": "∀ n : Nat, Submission.impl n = caSpecN n",
+      "status": "STRICT_COMPILE_AND_INDEPENDENT_REPLAY_PASS"
+    },
+    "proof_status": "PASS",
+    "steps": [
+      {
+        "exit": 0,
+        "tool": "lean"
+      },
+      {
+        "exit": 0,
+        "tool": "lean"
+      },
+      {
+        "exit": 0,
+        "tool": "leanchecker"
+      }
+    ],
+    "toolchain": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+  },
+  "receipts": [
+    {
+      "bytes": 2024,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/r110-046-practice-1380/receipt.json",
+      "public_path": "evidence/measurements/recovered/r110-practice/1380.json",
+      "sha256": "cb034787bed24d09943e00ec3ee5c93099d9c3e5d76fbba58763b2acf09755c2"
+    },
+    {
+      "bytes": 2612,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/r110-halo4-practice-1393/receipt.json",
+      "public_path": "evidence/measurements/recovered/r110-practice/1393.json",
+      "sha256": "063fcb3b6a882b798098fe8c4ab1bcc348749eaf030fbcbe65ae05f59f0bb997"
+    },
+    {
+      "bytes": 1148,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/r110-halo4-practice-1393/source-transcript.txt",
+      "public_path": "evidence/measurements/recovered/r110-practice/source-transcript.txt",
+      "sha256": "dc64a7f843d47e91427e88f3b6fa12f8958540e88ba332e522458ebccfcfbcc3"
+    }
+  ],
+  "sources": {
+    "046": {
+      "bytes": 382018,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "problems/ca-rule110/candidates/r110-046-modular-inline-direct-positive/Submission.lean",
+      "public_path": "evidence/sources/rule110-experiments/046/Submission.lean",
+      "sha256": "34494c4a8f1ba78a8c177f871bda759f7398393a318e3fec92010dc7e318b941"
+    },
+    "Halo4": {
+      "bytes": 549153,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "intake/2026-11-20-r110-halo4/packet/push2_evolution/halo_candidate/Submission.lean",
+      "public_path": "evidence/sources/rule110-experiments/halo4/Submission.lean",
+      "sha256": "b50f94c80cd01da4a615598ea1a997eaa965cf7a89c3f42c7e5993b9735c5e54"
+    }
+  },
+  "specification": {
+    "bytes": 2187,
+    "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+    "path": "intake/2026-11-20-r110-halo4/packet/push2_evolution/halo_candidate/Spec.lean",
+    "public_path": "evidence/theorem-sources/rule110/Spec.lean",
+    "sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0"
+  },
+  "totals": {
+    "046": 2816358,
+    "Halo4": 1756219
+  }
+}

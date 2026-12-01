@@ -1,0 +1,30 @@
+{
+  "schema": "lkc-r110-third-party-finite-replay-v1",
+  "status": "pass",
+  "archived_audit_result_sha256": "5718eed89dfb39be21300019824c111ee9a02d2307cef8672814897100031daf",
+  "replayed_audit_result_sha256": "7f882216369e3f576e9eb038e750ee5a049380e6cdc30fdfab55f00e0e7042fd",
+  "bytes_replay_equal_to_archived": false,
+  "certificate_contents_equal_after_removing_source_provenance": true,
+  "provenance_differences": [
+    "numpy",
+    "python"
+  ],
+  "independent_regression_tests": {
+    "executed": 12,
+    "passed": 12
+  },
+  "scalar_and_bit_parallel_checks": {
+    "macro_neighborhoods": 44739240,
+    "single_flip_contexts": 2236960,
+    "small_ring_state_flip_pairs": 90114
+  },
+  "c_replay_exact_witness_records_match_archive": true,
+  "depth_12": {
+    "degree": 20,
+    "monomials": 486196
+  },
+  "metric": "exact-finite-computation",
+  "universal_proof_claim": false,
+  "official_evaluation": "absent",
+  "note": "Only toolchain provenance metadata differs; all certificate result content and all C witness records match."
+}

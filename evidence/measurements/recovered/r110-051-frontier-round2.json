@@ -1,0 +1,3166 @@
+{
+  "arithmetic_controls": {
+    "five_cell_contexts": 32,
+    "q7_seed_rows": 131,
+    "ring_rows": 387
+  },
+  "candidate_kind": "probe",
+  "counter_timer_sha256": "451511ca002e4cada6e1da8922b967155cd1c869ce8e08299b676e320f248fe9",
+  "cycles": 2,
+  "derivation": "Portable historical receipt projection. Observer host paths and diagnostics omitted.",
+  "donor_origins": [
+    {
+      "bytes": 78373,
+      "commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+      "path": "results/r110-051-frontier/round2.json",
+      "sha256": "ec03d62c9f58acaf8a6dce8dd24659ffb1d0ca073605b94695922c4d4a3b887e"
+    }
+  ],
+  "exporter_sha256": "e775ccfbe86c08fa9fea1ec1fe45c46ed168cf48236ff8ba429aa28b05c0623e",
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lock_sha256": "2eae179a8bef496ba3b2319c9425ea2e9087fd536697e819b271266439fddcee",
+  "measured_inputs": [
+    12551916119,
+    10588838281,
+    18550129185,
+    18418222002,
+    34820276714,
+    38244662432
+  ],
+  "public_inputs": [
+    12551916119,
+    10588838281,
+    18550129185,
+    18418222002,
+    34820276714,
+    38244662432
+  ],
+  "reference": "051",
+  "run_id": "20261120T133354027109Z-pair-051-ca-rule110-a61befb4049c",
+  "samples": [
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 669244,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 308708
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 586932,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 75834
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 586366,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 77500
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 592319,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 79500
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 592590,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 80167
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 593084,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 83833
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 586611,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 84916
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 586789,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 82708
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 674919,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 93250
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 680125,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 93416
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 669044,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 99250
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 669172,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 91291
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 668090,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 91958
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 674047,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 92541
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 674305,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 93375
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 674556,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 100000
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 832385,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 117042
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 832328,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 118042
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 839092,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 115375
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 836057,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 114708
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 836964,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 115292
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 832745,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 153667
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 837511,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 149250
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 0,
+      "darwin_task_instructions": 837469,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 142584
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 592684,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 99417
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 542955,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 91500
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 543140,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 91125
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 586263,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 95833
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 592708,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 96625
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 549036,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 98208
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 543165,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 98667
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 586725,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 97417
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 669071,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 105667
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 618296,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 183792
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 618158,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 105333
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 674862,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 107584
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 668425,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 105250
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 618039,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 99333
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 617813,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 102750
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 677627,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 105208
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 832486,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 127666
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 769660,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 116958
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 774906,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 116000
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 838003,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 127625
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 838305,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 129292
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 768121,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 116833
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 767850,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 114000
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 0,
+      "darwin_task_instructions": 837628,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 123417
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 592943,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 97458
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 547002,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 90750
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 546892,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 101125
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 586659,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 111291
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 586914,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 96959
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 546760,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 119250
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 540536,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 90125
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 586520,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 97958
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 675200,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 110291
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 616677,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 119375
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 622241,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 114583
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 682408,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 125375
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 674536,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 108833
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 630045,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 101541
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 622360,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 99791
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 668424,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 119959
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 833359,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 124958
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 771360,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 128209
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 771540,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 117166
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 838633,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 122708
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 838085,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 143458
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 772393,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 128708
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 766163,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 114750
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 0,
+      "darwin_task_instructions": 838074,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 140000
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 592531,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 108625
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 541673,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 105084
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 559303,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 131375
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 591626,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 146458
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 587152,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 135834
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 555990,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 128208
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 542593,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 125666
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 586616,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 130667
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 668940,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 154250
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 617615,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 144000
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 627340,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 143792
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 668527,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 152667
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 668198,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 149042
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 626899,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 402542
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 622833,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 133875
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 677790,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 143917
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 842459,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 293000
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 773715,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 237000
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 773836,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 306667
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 838772,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 201750
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 838004,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 203625
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 767868,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 194250
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 768025,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 180541
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 0,
+      "darwin_task_instructions": 832262,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 192209
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 592532,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 157458
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 566873,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 122375
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 561191,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 124291
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 592607,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 153791
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 593306,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 160041
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 567425,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 145250
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 569856,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 151000
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 601065,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 191375
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 674963,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 222042
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 641723,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 171708
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 641334,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 137917
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 668634,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 145542
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 667881,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 154375
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 641533,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 140917
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 641664,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 142084
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 668612,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 145250
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 832297,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 178208
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 792244,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 131250
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 791776,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 118750
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 831865,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 123625
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 831883,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 135042
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 785363,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 119791
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 791513,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 124792
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 0,
+      "darwin_task_instructions": 832681,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 125875
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 611870,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 143500
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 556368,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 174666
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 556372,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 153750
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 586603,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 148250
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 586675,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 132750
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 555637,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 136833
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 561800,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 135959
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 627141,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 431500
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 672111,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 214666
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 706370,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 1110500
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 632827,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 189083
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 685737,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 263083
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 701744,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 251458
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 637749,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 296792
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 640130,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 246334
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 667866,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 219875
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 842199,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 247458
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 788674,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 207916
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 856495,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 256833
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 837833,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 341042
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 874079,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 203584
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 933169,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 194292
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 786803,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 306375
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 0,
+      "darwin_task_instructions": 840644,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 230875
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 586287,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 437250
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 550341,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 159292
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 576177,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 376625
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 598676,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 225917
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 586358,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 322375
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 534359,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 229167
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 535087,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 165334
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 592258,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 205125
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 675284,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 237041
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 610273,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 186125
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 609462,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 237708
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 684352,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 192333
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 667885,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 232083
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 609724,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 208625
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 609743,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 263042
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 668941,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 196000
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 838433,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 251333
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 765335,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 223000
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 758301,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 230625
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 832157,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 221875
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 839560,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 204000
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 766295,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 182584
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 759815,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 150042
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 0,
+      "darwin_task_instructions": 837317,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 169792
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 766955,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 154584
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 837853,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 166958
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 831999,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 171459
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 773401,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 157208
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 758384,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 131459
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 838760,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 125333
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 832512,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 144000
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 764847,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 132000
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 609543,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 119084
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 668754,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 122542
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 669581,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 125708
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 615887,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 119958
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 610639,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 114958
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 669521,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 146834
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 675576,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 149292
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 610655,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 238417
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 540772,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 175583
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 586967,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 171167
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 587340,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 177208
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 541713,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 270750
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 563995,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 191375
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 772115,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 163542
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 592222,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 134708
+    },
+    {
+      "comparison": "tile257-split",
+      "cycle": 1,
+      "darwin_task_instructions": 534161,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "tile257-split",
+      "wall_ns": 116084
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 789026,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 153167
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 837333,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 161875
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 844914,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 160709
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 783927,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 136625
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 782077,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 138666
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 838346,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 126375
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 837857,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 128000
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 787869,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 122917
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 632103,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 112750
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 668798,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 109167
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 667788,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 116833
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 637341,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 107000
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 632720,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 109458
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 674226,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 117250
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 674705,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 121125
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 637375,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 108542
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 569263,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 105125
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 592798,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 121500
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 592459,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 133709
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 556944,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 127750
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 563314,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 108500
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 592709,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 114917
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 586578,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 119417
+    },
+    {
+      "comparison": "nonoverlap-fold",
+      "cycle": 1,
+      "darwin_task_instructions": 563376,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "nonoverlap-fold",
+      "wall_ns": 119250
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 791502,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 157875
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 838465,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 147583
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 831943,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 144833
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 791465,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 126875
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 785651,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 166917
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 832194,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 170833
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 831957,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 144583
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 786198,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 137916
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 635302,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 120417
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 673749,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 129875
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 683650,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 175791
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 641149,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 146875
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 641691,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 149417
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 669243,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 176750
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 674539,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 142375
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 641904,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 137542
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 567052,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 120750
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 586963,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 139667
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 587786,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 139834
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 566807,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 130042
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 566917,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 133334
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 592227,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 111125
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 591988,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 110667
+    },
+    {
+      "comparison": "two-moduli",
+      "cycle": 1,
+      "darwin_task_instructions": 567076,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "two-moduli",
+      "wall_ns": 95917
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 767542,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 101583
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 832262,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 99333
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 837769,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 102750
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 766492,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 88209
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 773557,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 87625
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 832716,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 90958
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 831693,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 93291
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 774928,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 86291
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 623226,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 74458
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 674010,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 81375
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 681093,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 76833
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 616800,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 86041
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 623633,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 77833
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 669350,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 80750
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 675306,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 80375
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 617643,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 75208
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 565538,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 68958
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 591954,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 77041
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 586862,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 83125
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 542258,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 98083
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 541598,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 90459
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 592440,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 87334
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 592771,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 90791
+    },
+    {
+      "comparison": "split-xor",
+      "cycle": 1,
+      "darwin_task_instructions": 542118,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "split-xor",
+      "wall_ns": 80458
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 771689,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 95833
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 831449,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 108917
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 847373,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 110416
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 773234,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 104084
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 771210,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 111292
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 837616,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 110583
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 835966,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 115916
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 771845,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 110292
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 622704,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 123292
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 671774,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 120959
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 718347,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 190666
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 622580,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 137875
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 634856,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 126625
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 674489,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 115916
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 675113,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 113667
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 622662,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 112375
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 569189,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 221458
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 659810,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 149708
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 587523,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 176709
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 556701,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 154833
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 573721,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 168375
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 606729,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 208834
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 616458,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 169042
+    },
+    {
+      "comparison": "tile257",
+      "cycle": 1,
+      "darwin_task_instructions": 547863,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "tile257",
+      "wall_ns": 130459
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 791056,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 391208
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 876793,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 374166
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 832032,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 191083
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 859364,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 524541
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 770386,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 159375
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 858736,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 171333
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 831693,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 174083
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 774144,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 154500
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 638893,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 215625
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 708919,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 135583
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 667206,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 190750
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 633537,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 122250
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 617740,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 115916
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 668065,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 123375
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 681243,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 127833
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 671349,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 119333
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 553344,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 115833
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 586732,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 105666
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 597119,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 107209
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 542891,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 112333
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 548319,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 104792
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 585963,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 127250
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 613918,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 242041
+    },
+    {
+      "comparison": "direct-ring",
+      "cycle": 1,
+      "darwin_task_instructions": 543479,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "direct-ring",
+      "wall_ns": 154958
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 844336,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 281125
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 882212,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 174125
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 837135,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 174833
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 831682,
+      "n": 38244662432,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 174667
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 844523,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 172916
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 836051,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 203958
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 858174,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 172667
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 844421,
+      "n": 34820276714,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 181000
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 673956,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 147708
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 678553,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 193500
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 674115,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 175292
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 671005,
+      "n": 18418222002,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 178459
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 668210,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 148625
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 671261,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 153042
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 674185,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 167208
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 682177,
+      "n": 18550129185,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 173666
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 612987,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 195708
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 593272,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 192833
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 604100,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 164167
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 586924,
+      "n": 10588838281,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 141167
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 597053,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 214834
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 593864,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 188666
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 586770,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051",
+      "wall_ns": 138292
+    },
+    {
+      "comparison": "051-copy",
+      "cycle": 1,
+      "darwin_task_instructions": 611393,
+      "n": 12551916119,
+      "peak_rss_kb": null,
+      "side": "051-copy",
+      "wall_ns": 141334
+    }
+  ],
+  "sources": {
+    "051": {
+      "exports": {
+        "10588838281": "84ee040d06b68f9d9a8bbece3871320583afc358378da30c35ccaf47ac4b587e",
+        "12551916119": "7c48e6a5dba9dfb3fff20484c64abf09a967dae9b19d6d980223d5fbc97b23fb",
+        "18418222002": "3b8e30046c66154622841d328068bde9cd17a236a83cd7ecfb03f972f1d3dd7b",
+        "18550129185": "cf0158231d7de40cd3d296a48d292e4f3702fa1df16011258a7f5cc5f31a6fee",
+        "34820276714": "a946acf2ae41434b60d4925f23409f4c39ebbd921dc40d7064270c93d03c6f35",
+        "38244662432": "9b89d462597e8dcbfcdc0c78f3d348b1ee429af95b7bcbfcb1dc956d1a5c5244"
+      },
+      "sha256": "6a4e0348b79cfa88fc3f27a3d10a704d61e8fcdca029a23d2d9454c87d243585",
+      "source_bytes": 437388
+    },
+    "051-copy": {
+      "exports": {
+        "10588838281": "84ee040d06b68f9d9a8bbece3871320583afc358378da30c35ccaf47ac4b587e",
+        "12551916119": "7c48e6a5dba9dfb3fff20484c64abf09a967dae9b19d6d980223d5fbc97b23fb",
+        "18418222002": "3b8e30046c66154622841d328068bde9cd17a236a83cd7ecfb03f972f1d3dd7b",
+        "18550129185": "cf0158231d7de40cd3d296a48d292e4f3702fa1df16011258a7f5cc5f31a6fee",
+        "34820276714": "a946acf2ae41434b60d4925f23409f4c39ebbd921dc40d7064270c93d03c6f35",
+        "38244662432": "9b89d462597e8dcbfcdc0c78f3d348b1ee429af95b7bcbfcb1dc956d1a5c5244"
+      },
+      "sha256": "6a4e0348b79cfa88fc3f27a3d10a704d61e8fcdca029a23d2d9454c87d243585",
+      "source_bytes": 437388
+    },
+    "direct-ring": {
+      "exports": {
+        "10588838281": "86b6533d383cde2391cc5595d49be6f32be22a587ac2a0f27a40b7abf3c9e4b9",
+        "12551916119": "fa739d14e2508bd74e2fe574dace9561ff402da770bc71281c0411bff8cccabc",
+        "18418222002": "b43db8419d870b4d404c048954e6ad8c3bb7b4712fe9740c66001019bc45ddd9",
+        "18550129185": "fa907b626c3d7385f0537a96268f2ba6bfb0c35c0557b2225fd6881c087c9315",
+        "34820276714": "201443623d24fd6cb197e011df4b97319c300733398ff5de01970facac4c1095",
+        "38244662432": "82ce2346fd639f740fcf9f1f354fb21802bfbcc9d644c4b57c56988e228d8dc1"
+      },
+      "sha256": "e85d8b8dedd4a78527f38c60e366aa8a1061ab8b7ef6438f804a724b9d7ba83a",
+      "source_bytes": 470350
+    },
+    "nonoverlap-fold": {
+      "exports": {
+        "10588838281": "f8bb0829fb93dd09a9a008e91a444549a2748ff4d4dca93bb421c4639793dfe3",
+        "12551916119": "7a149acc62f8d8acd8ee8365dddf77b3a70e4a102e0eb4d1f481677bb6dfc3e6",
+        "18418222002": "a3160a24128eb8f160b4654a716a820dc6a240f9450814d889fe6910296476ec",
+        "18550129185": "5c2177953f4a18f5cb68d10ce5415c5e98cfe054b3bd10133c0c2c971507b339",
+        "34820276714": "afe10ac7b2e8c0d1ce1654d242d0ef2014d703918964d0026cf9e8657b635f96",
+        "38244662432": "a4602c9c620eda8074812141c0d229bc74ac7e8a875493fa44ec762aa10886ad"
+      },
+      "sha256": "f213e0c979df1b665c5e86ba8af8472d47bec38db39b890c122c67c5889ff8df",
+      "source_bytes": 531685
+    },
+    "split-xor": {
+      "exports": {
+        "10588838281": "707350a4fc0310a1165c89b12066e11c3c2753275f2eb9c293f1a8c6294c8453",
+        "12551916119": "f1f7cab4873d8dd1a29ac5318cafe37649551cc90d1d4b472bb77f6c9aa8acd8",
+        "18418222002": "291722b7182353c0302736a6f3b0a6071c723f397dc15ce6dfa44eb0fccc24b5",
+        "18550129185": "4ca1c2cc362a5c89a77e5aa6cc4dd3c054d32c24a8c7ddc3ed5d8b31e4ced275",
+        "34820276714": "e15d071e23e33bf107c1d150e650d34924894534e60954750b73870ae3452ff8",
+        "38244662432": "2a6c39af589e8bbdf2f0fa4c7025510f13dd328c84c5a43aa98a5f3b39260d63"
+      },
+      "sha256": "6e3e913114454ac25799a9103dc53f55536cd3f83352666a675e4691ec81ba31",
+      "source_bytes": 466537
+    },
+    "tile257": {
+      "exports": {
+        "10588838281": "44e1587ff9576cc6da87a863f0907edba8e35d56cce88a82b070364a6e94fbfa",
+        "12551916119": "bc4682888d88fc512bb5b318b352c18a5d18b57d57725f78b61f750089a87d9e",
+        "18418222002": "61248c0410d507f29d5b3935cd96b6ef590745a782e9c1c40c257e18aff60774",
+        "18550129185": "d4db8d191d92e3147ff4735fc17bafe15746496c375c844960f2bb583e99294f",
+        "34820276714": "392346fe1e270a86fc5d068bcf80d40eb997440336f592efac0c0ebc58ad4cd9",
+        "38244662432": "de7af5ac7f6782a4b75c8d90c24af1eb80f011c59d2a1df79db32be6405fa5da"
+      },
+      "sha256": "573b10eb54ec2637a9720cb564841f3a86ab8dcb51c097667103a26b05246324",
+      "source_bytes": 470039
+    },
+    "tile257-split": {
+      "exports": {
+        "10588838281": "a16bc65e5695582d8a94944be3e6354a95f2ba727bf7bf0f0135de34d286b8f4",
+        "12551916119": "033aa9da6fffce9d521a5facfd51ae8ed32de5727f718daaf3bd102f00becb59",
+        "18418222002": "f3ff94fe97f708c17b87fb82413a402c2534ec761377960d032b3f63d041b035",
+        "18550129185": "b5457214dd1caafc8c581d3364944d9c62c23c07d18e9a79d0e0c39b0944d167",
+        "34820276714": "b21e49d95f6a5cf6cdaf075fa2e9b785ac9735c9381363fce0c66b830cb279f9",
+        "38244662432": "30fd0d4b30927fd0118c077d6ebe482ba3086b6c550bc19a46e6edbcdc07900c"
+      },
+      "sha256": "a61befb4049cbe4226fde0b23fab0dc587f0288838c572527aebaf5f3b812fc4",
+      "source_bytes": 465907
+    },
+    "two-moduli": {
+      "exports": {
+        "10588838281": "a032d4ac43a72c42cbd5075d909852b8a2ed8c414bb75d858a204aee37e0e0d7",
+        "12551916119": "e41a61f30676d01b2f162ce7ebcd753522fbeb2ae245f7b08c6b1dcdccf17b35",
+        "18418222002": "b1b96b7803eefd3f5a8f395869726b62984dc5ea4b57ce461c2dca7348911476",
+        "18550129185": "8b7f9b301057b20a1bb5b38d3b0165ad3d72ce048bfa40280afdb3290c032c8b",
+        "34820276714": "5f5100da68f16b08e9e7eb35685790e7cd5e04eca40733a6a0230b46baa9bd0d",
+        "38244662432": "5de9f3ab2b6ad5daea448f56a45213e23351d3d028d079c95fc531db58f53777"
+      },
+      "sha256": "396964a8cf24d9eafb4edbb9587bde28cc8239ab0c5678e0e62dc1f2abee3e06",
+      "source_bytes": 470996
+    }
+  },
+  "status": "complete",
+  "timer_sha256": "05090b515c19046b888a624da9a072f2a0a07752a6714f2a608f36c7defdc390"
+}

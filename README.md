@@ -1,49 +1,29 @@
 # Lean Proof Optimisation
 
-**Experimental research into computational efficiency, proof construction and dependency-aware optimisation in Lean&nbsp;4.**
+**Mathematical structure, verified computation and resource use in Lean 4.**
 
-*Active research · Initial findings*
+The Lean Kernel Workbench studies what a computation has to preserve, which work can be eliminated, and how the resulting proofs and programs use resources. Rule 110 supplies the flagship theorem package. Its local Boolean calculus yields global information about influence, extinction, periodic dynamics and predecessor counts. Arithmetic and combinatorial case studies test which ideas transfer to other computations.
 
-This research programme investigates how mathematical representation, proof construction and transitive declaration dependencies affect the resources needed for formally verified computation.
+## Mathematical results
 
-## Initial findings
+- **Sharp influence and extinction.** At every depth on the infinite Rule 110 lattice, the input cone has left radius `ceil(2t/3)` and right radius `t`. Both endpoints are necessary. A single flip survives two steps for every infinite row. The bound lifts to the locked 256-cell dynamics, where an explicit pair coalesces at step three.
+- **Exact cyclic dynamics and inverse counts.** One specified 256-cell travelling defect has preperiod 2 and least period 384. Closed paths in a four-state labelled graph describe the cyclic predecessors. At every positive width their natural-valued trace counts the fibres, including multiplicity.
+- **Arithmetic transport and obstruction.** An invariant step bridge extends to arbitrary iteration and permits exact readout. A phase change removes repeated normalisation. The reachable-image obstruction compiles under a fourth-parity law, with its affine-arithmetic formalisation still open.
 
-| Finding | Historical observation | Measurement scope |
-| --- | --- | --- |
-| [Theorem substitution](findings/permanent.md) | **39.53%** (L5) and **39.17%** (L6) smaller correctness exports. Paired implementation exports were reported byte-identical. | Permanent named-root export bytes |
-| [Arithmetic dependencies](findings/permanent.md#what-the-exports-show) | **240 `Int` and 131 `Lean.Omega` records removed** from each correctness export. | Declaration receipt census |
-| [Explicit proof constructors](findings/primecount.md) | **44.26%** lower median wall time and **65.71%** lower median tactic time. | Prime-count whole-file Lean profile |
-| [Direct list traversal](findings/sha256.md) | **7.97%** fewer local replay instructions for `roundsK`. | Callgrind instruction references on one four-step SHA-256 target |
-| [Closure trade-off](findings/sha256.md#what-the-replay-shows) | The same SHA-256 change added **139,717 bytes (10.65%)** to the correctness export. | Full correctness export bytes |
-
-![Baseline and roundsK in two panels. Median local Callgrind replay falls from 674.877 to 621.102 million instruction references. The full correctness export grows from 1.312 to 1.452 MB.](figures/sha256-trade-off.svg)
-
-The source corpus contains **83 comparison records across eight problem families**, **74 benchmark-eligible pairs** subject to fresh qualification, and **124 registered artefacts**. These are inventory counts. This first snapshot selects three case studies with inspectable sources and receipts.
+[Rule 110 proofs and diagrams](theorems/rule110/README.md) · [Arithmetic results](theorems/arithmetic/README.md) · [Theorem catalogue](THEOREMS.md)
 
 ## Start here
 
-| Research domain | Case study | Question |
-| --- | --- | --- |
-| Proof-dependency optimisation | [Permanent L5 and L6](findings/permanent.md) | Which declarations can an equivalent local lemma remove from a correctness export? |
-| Proof-construction optimisation | [Prime counting](findings/primecount.md) | Can the known position in a disjunction replace repeated tactic search? |
-| Computational optimisation | [SHA-256](findings/sha256.md) | What changes when the round loop consumes the constants and message schedule directly? |
+| Reader | Route |
+| --- | --- |
+| Mathematics | [Theorems](THEOREMS.md) and the [Lean crosswalk](verification/CLAIM-CROSSWALK.md) |
+| Verified transformations | [Eight case studies](THEOREMS.md#case-studies) and the [mathematical method](METHODOLOGY.md) |
+| Performance and trade-offs | [Results](RESULTS.md), exact cohorts and [limitations](LIMITATIONS.md) |
+| Lean engineering and contribution | [Methodology](METHODOLOGY.md) and [upstream contributions](CONTRIBUTIONS.md) |
+| Evidence review | [Reproducibility](REPRODUCIBILITY.md), [selection record](SELECTION.md) and [release readiness](READINESS.md) |
 
-The [dependency method](docs/METHODOLOGY.md) explains how to rank candidate dependencies and compare realised changes. The [claim register](docs/CLAIMS.md) links each finding to its evidence and scope. The [adverse results and limitations](docs/LIMITATIONS.md) include order sensitivity and cases where plausible optimisations increased the measured cost.
+## What the measurements show
 
-## Inspect and verify
+An exact theorem substitution cut the Permanent L5 and L6 correctness exports by **39.53%** and **39.17%** with paired historical receipts reporting byte-identical implementation exports. In prime counting, fixed disjunction constructors cut observed median whole-file wall time by **44.26%**. The direct SHA-256 loop reduced local replay instructions by **7.97%** for one four-step target while increasing correctness-export bytes by **10.65%**. These observations measure different resources on different workloads. [Results and evidence](RESULTS.md)
 
-Each case links to the exact Lean source, its frozen specification and the relevant export, observation or verification record. Run the checksum command from the repository root.
-
-```sh
-shasum -a 256 -c evidence/SHA256SUMS
-```
-
-The [artefact manifest](evidence/manifest.json) records the origin, revision, hash and licence basis of each file. The [reproduction notes](docs/METHODOLOGY.md#reproduce-the-evidence-checks) explain the measurement boundaries and figure derivation. The current results are historical local evidence. Fresh controlled benchmarks, Lean version transfer and official evaluation remain unrun for this release.
-
-## Related research
-
-- The [Lean Kernel Challenge](https://github.com/SAIRcompetition/lean-kernel-challenge) provided the initial evaluation setting. [ODSkills](https://github.com/CheyLoveday/odskills-public) provides reusable workflows for proof and evidence review.
-- Related Lean proof engineering includes [RelativeSerre restriction](https://github.com/leanprover-community/riemann-hypothesis/pull/942), [crystalline Galois reduction](https://github.com/leanprover-community/riemann-hypothesis/pull/962), [RH Type I research](https://github.com/CheyLoveday/RH-public) and the [DZQ integral local trace proof](https://github.com/Deicyde/diophantine-z-q/pull/160).
-- The [ExactCIs formal verification record](https://github.com/CheyLoveday/ExactCIs-public/blob/main/docs_md/formal-verification.md) documents a selected six-checker result from the related proof assurance work. odProof is a separate project.
-
-[Attribution and licences](NOTICE.md)
+The Lean Kernel Challenge supplied locked specifications and an experimental setting. The mathematical programme and proof-engineering methods extend beyond it. Historical evidence, current qualification, and publication readiness have separate records. The snapshot remains under review. [Attribution and licences](NOTICE.md)

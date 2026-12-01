@@ -1,0 +1,193 @@
+{
+  "kind": "Derived portable odProof verification manifest",
+  "executed_date": "2026-12-01",
+  "status": "FORMALISED",
+  "run_id": "b79523ff0ff52c5800e8b11a369d6fe4",
+  "source_plan": "verification/replay-plans/arithmetic-transport.json",
+  "source_plan_sha256": "4086abbdf776fd94fa3986998dbac95b7165400c850ae6d0c206dbdcc2c9f8ba",
+  "execution_bundle_sha256": "9af29756b210474df190728a54aeec79104e483ce45c4eecff308abc6c5d4668",
+  "offline_preview_bundle_sha256": "0f9ac4c68cbfc698ccb19f7df114819de37d48281f51fd58e6a148ddfea236d7",
+  "selection_sha256": "7d21375cdd73c1ae95c789fb705dce7b75e52982398ad3460c3949b233a7249d",
+  "input_digest": "06aeab37db0332485bd057a2db3396060b6dbec8342bdaa9536cc83f9dc764d0",
+  "original_receipt_sha256": "8937299d8f2d44e1292ca63627ba407b1680b76b1e052a2fc4995aa7aa881489",
+  "remote_validation": "VERIFIED",
+  "odproof_postrun_inspection": "PASS",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "odproof_revision": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "modal_sdk": "1.6.4",
+  "native": {
+    "checker_outcomes": [
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "leanchecker",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "leanchecker-paranoid",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "lean4lean",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "nanoda",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "con-leche",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "con-ron",
+        "returncode": 0,
+        "stage": "PASS"
+      }
+    ],
+    "claim_disposition": null,
+    "cleanup": "CONFIRMED",
+    "comparison": "NOT_REQUESTED",
+    "exit_code": 0,
+    "overall": "PASS",
+    "reason": "COMPLETE",
+    "request_sha256": "9393ca07814bc2ffa4b3041a52698b6ee5a3f5dda0bd2ca9968a8d86e04c6916",
+    "result_sha256": "e69499d0b17d78f3a420413a43f169c357a7d7f62e0d7b66844aa112aab7795d",
+    "verification": "PASS"
+  },
+  "stages": [
+    {
+      "stage": "candidate-build",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "stage": "candidate-export",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "stage": "export-inventory",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "stage": "coverage",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "stage": "checker-leanchecker",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "stage": "checker-leanchecker-paranoid",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "stage": "checker-lean4lean",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "stage": "checker-nanoda",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "stage": "checker-con-leche",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "stage": "checker-con-ron",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "stage": "upstream-check",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    },
+    {
+      "stage": "strict-axiom-audit",
+      "returncode": 0,
+      "complete": true,
+      "cleanup_confirmed": true
+    }
+  ],
+  "observed_package_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "stage_outputs": [
+    {
+      "stage": "coverage",
+      "stream_sha256": {
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "byte_counts": {
+        "stdout": 0,
+        "stderr": 0
+      }
+    },
+    {
+      "stage": "strict-axiom-audit",
+      "stream_sha256": {
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "byte_counts": {
+        "stdout": 0,
+        "stderr": 0
+      }
+    },
+    {
+      "stage": "upstream-check",
+      "stream_sha256": {
+        "stderr": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96",
+        "stdout": "76f92760644f6aebf4045245aa2447a32a3b6938d98e39bffc1c424e7fe0396c"
+      },
+      "byte_counts": {
+        "stdout": 613,
+        "stderr": 56
+      },
+      "stdout_path": "verification/manifests/arithmetic-transport-upstream-check.txt"
+    }
+  ],
+  "vm_cleanup": "CONFIRMED",
+  "consumer_acceptance": "NOT_ASSERTED",
+  "semantic_comparison": "NOT_RUN (proof-only selection, no independent reference package)",
+  "metered_compute_usd": "0.01049809",
+  "metering_scope": "Modal app Sandbox stats filtered by exact run tag. No rows does not prove absence of eventual charges. Storage and transfer are excluded.",
+  "metering_observed_at_utc": "2026-12-01T17:44:32.134102+00:00"
+}
