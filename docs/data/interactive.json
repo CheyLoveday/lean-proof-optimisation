@@ -32,6 +32,11 @@
       "path": "scripts/sweep_rule110.py",
       "sha256": "d7aab85c433e589c514ea60491818935aaf51199bb4a618b6558404833688b16"
     },
+    "oracle_model_origin": {
+      "revision": "506772954fb8569f0a23b5337972d9cf0674a809",
+      "path": "scripts/r110_matrix.py",
+      "sha256": "3fe19875ca461c001aabf1e129a7226f95c6dd7b75f8df5a2afd2ab499f77abc"
+    },
     "ring_cells": 256,
     "seeds": [
       0,

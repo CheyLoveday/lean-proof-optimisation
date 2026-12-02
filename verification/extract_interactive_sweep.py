@@ -39,6 +39,7 @@ def sweep(corpus):
     matrix_manifest, manifest_origin = receipt(corpus, MATRIX_REV, MATRIX_DIR + "matrix-manifest.json")
     oracle, oracle_origin = receipt(corpus, MATRIX_REV, MATRIX_DIR + "oracle-report.json")
     oracle_spec, oracle_spec_origin = receipt_from_text(corpus, MATRIX_REV, "scripts/sweep_rule110.py")
+    _, model_origin = receipt_from_text(corpus, MATRIX_REV, "scripts/r110_matrix.py")
     assert digest(matrix_bytes) == matrix_manifest["matrix_file_sha256"]
     assert (oracle["configurations"], oracle["cases_checked"], oracle["status"], oracle["mismatches"]) == (1056, 26400, "pass", [])
     assert "BOUNDARY_SEEDS = (0, 1, 2**31, 2**32-1, 123456789)" in oracle_spec
@@ -104,6 +105,7 @@ def sweep(corpus):
             "manifest_origin": manifest_origin,
             "oracle_origin": oracle_origin,
             "oracle_code_origin": oracle_spec_origin,
+            "oracle_model_origin": model_origin,
             "ring_cells": 256,
             "seeds": [0, 1, 2147483648, 4294967295, 123456789],
             "depths": [0, 1, 2, 4, 8],

@@ -1,4 +1,9 @@
+import { mount as mountPredecessor, nextRow, returnCounts } from './predecessor-game.js';
+import { mount as mountCancellation } from './cancellation-game.js';
+import { mount as mountTradeoff } from './pareto-game.js';
+
 const root = document.getElementById('lkwo-research');
+const skip = document.getElementById('lkwo-skip');
 const loading = document.getElementById('lkwo-load');
 
 async function loadOverview() {
@@ -20,7 +25,7 @@ function startOverview(records) {
   const widths = [4, 8, 12, 16, 24, 64, 256];
   const routes = new Map([
     ['orbit', 'orbit'], ['theorems', 'strategies'], ['measurements', 'results'],
-    ['discoveries', 'sweeps'], ['explorer', 'explorer'], ['pareto', 'pareto']
+    ['discoveries', 'sweeps'], ['explorer', 'explorer'], ['pareto', 'pareto'], ['games', 'games']
   ]);
   const tabs = [...routes.values()];
   const tablist = root.querySelector('[role="tablist"]');
@@ -352,12 +357,6 @@ function startOverview(records) {
   }
 
   const mod = (x, n) => ((x % n) + n) % n;
-  function localBit(left, centre, right) {
-    return (110 >> (4 * left + 2 * centre + right)) & 1;
-  }
-  function nextRow(row) {
-    return row.map((bit, i) => localBit(row[mod(i - 1, row.length)], bit, row[(i + 1) % row.length]));
-  }
   const orbits = new Map();
   function finiteOrbit(n) {
     if (orbits.has(n)) return orbits.get(n);
@@ -594,26 +593,6 @@ function startOverview(records) {
     node('measures').replaceChildren(...entries);
     node('exact-measures').replaceChildren(...exact);
     links('measure-links', [['Code and case study', study.detail], ['Recorded data', study.receipt], ['Trade-offs between costs', 'RESULTS.md#pareto-frontiers']]);
-  }
-
-  function returnCounts(target) {
-    return [0, 1, 2, 3].map(start => {
-      let counts = [0, 0, 0, 0];
-      counts[start] = 1;
-      for (const output of target) {
-        const next = [0, 0, 0, 0];
-        for (let pair = 0; pair < 4; pair++) {
-          for (const right of [0, 1]) {
-            const centre = pair % 2;
-            if (localBit(Math.floor(pair / 2), centre, right) === Number(output)) {
-              next[2 * centre + right] += counts[pair];
-            }
-          }
-        }
-        counts = next;
-      }
-      return counts[start];
-    });
   }
 
   function renderPredecessors() {
@@ -994,6 +973,30 @@ function startOverview(records) {
     svg.replaceChildren(nodes);
   }
 
+  const games = new Map([
+    ['predecessor', mountPredecessor], ['cancellation', mountCancellation], ['pareto', mountTradeoff]
+  ]);
+  const gameBoards = new Map();
+  function showGame(key, focus) {
+    const playing = games.has(key);
+    node('games-menu').hidden = playing;
+    node('game-play').hidden = !playing;
+    if (!playing) {
+      if (focus) node('games-menu').querySelector('h2').focus();
+      return;
+    }
+    if (!gameBoards.has(key)) {
+      const board = document.createElement('div');
+      board.className = 'game-content';
+      games.get(key)(board, records);
+      node('game-boards').append(board);
+      gameBoards.set(key, board);
+    }
+    for (const [game, board] of gameBoards) board.hidden = game !== key;
+    node('game-title').textContent = node('games-menu').querySelector('a[href="#games/' + key + '"] strong').textContent;
+    if (focus) node('game-title').focus();
+  }
+
   const storageKey = 'lean-proof-optimisation-v1';
 
   function showTab(name, { focus = false, updateUrl = true } = {}) {
@@ -1005,6 +1008,10 @@ function startOverview(records) {
       tab.tabIndex = selected ? 0 : -1;
       node(tabName).hidden = !selected;
     }
+    const panel = node(name);
+    panel.tabIndex = 0;
+    skip.setAttribute('href', '#' + panel.id);
+    if (name === 'games' && updateUrl) showGame('', false);
     if (name === 'pareto') drawPareto();
     if (name === 'orbit') drawCells();
     if (updateUrl) {
@@ -1014,9 +1021,19 @@ function startOverview(records) {
     if (focus) node('tab-' + name).focus();
   }
 
-  function readRoute() {
-    showTab(routes.get(location.hash.slice(1)) || 'orbit', { updateUrl: false });
+  function readRoute(event) {
+    const fragment = location.hash.slice(1);
+    const gameRoute = fragment === 'games' || fragment.startsWith('games/');
+    const prior = state.tab;
+    showTab(gameRoute ? 'games' : routes.get(fragment) || 'orbit', { updateUrl: false });
+    if (gameRoute) showGame(fragment.slice('games/'.length), Boolean(event) && prior === 'games');
   }
+
+  skip.addEventListener('click', event => {
+    event.preventDefault();
+    node(state.tab).focus();
+    node(state.tab).scrollIntoView({ block: 'start' });
+  });
 
   function save() {
     try {

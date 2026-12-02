@@ -44,12 +44,12 @@
       "sha256": "b7ecc012b53f5255139068b0f32146dbe10d31bafea4a1480412cfedf6010b48"
     },
     {
-      "bytes": 5099,
+      "bytes": 5181,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "README.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "3cf5c9da39909ac2ba3795776e3d96947251a87901e948156e2dd807f69da2c3"
+      "sha256": "28947ef546a081bdeeb5fc7f605050f1ba50afd0865d77dbb0181ff4815046b4"
     },
     {
       "bytes": 5005,
@@ -100,12 +100,20 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 7065,
+      "bytes": 9647,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "docs/INTERACTIVE-EVIDENCE.md",
       "role": "interactive evidence scope and regeneration instructions",
-      "sha256": "f8008aa6605d18ea3e178ab3ed5213264b30d80c49853e7b153f8b1b0b9e04be"
+      "sha256": "07018cbec8d1d971f803bfea924db67b3c1402d3cd44075187f05e90eb57467d"
+    },
+    {
+      "bytes": 6785,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/assets/cancellation-game.js",
+      "role": "playable prime-window cancellation and composite counterexample",
+      "sha256": "3d9e3fc66867ae5b92b44b76e6ae2aa6c3d9c71cbbab9d1a8968ed19dc6b388b"
     },
     {
       "bytes": 186,
@@ -124,6 +132,14 @@
       "sha256": "cadd880ee9bbb59946c3c54e46c8b1f97f2787d0aef1131b3f7bea3547b79914"
     },
     {
+      "bytes": 4044,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/assets/games.css",
+      "role": "research game layouts and controls",
+      "sha256": "30ae6bea51c088f4ed9ef401700198a84a8d32d782a13cee4b667e143512472d"
+    },
+    {
       "bytes": 4790,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
@@ -132,12 +148,12 @@
       "sha256": "e8133977af211cc95a871300a5e76acd6c5125e7628295f973b7794772344beb"
     },
     {
-      "bytes": 77552,
+      "bytes": 78526,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "docs/assets/overview.js",
       "role": "interactive overview logic and data views",
-      "sha256": "d70e3bb86633c5eed7402bc13f15a8db0ecaf0b05f7849eee20bd62812aa8aa1"
+      "sha256": "bc1063384a47b3040e5dadecec766685a05b80f563e61ef7cd19ed12a90910ac"
     },
     {
       "bytes": 4160,
@@ -148,20 +164,36 @@
       "sha256": "e48bdf1029e51b7fefbbe234afb8003f4b6e864959af432f2389a3e0f3b87671"
     },
     {
-      "bytes": 275406,
+      "bytes": 9712,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/assets/pareto-game.js",
+      "role": "playable resource comparisons from observed cohorts",
+      "sha256": "760b3d41fc0f0faa1a3ba95562530195357f15e0e04c37e0d4966ca4beced370"
+    },
+    {
+      "bytes": 8757,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/assets/predecessor-game.js",
+      "role": "playable cyclic predecessor challenges and shared Rule 110 definitions",
+      "sha256": "38c92607ccc36f18bf215be3de411227248b975592ca262c1ce3060fa49b1ca7"
+    },
+    {
+      "bytes": 275627,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "docs/data/interactive.json",
       "role": "derived sweep grid, recorded replay samples and resource vectors",
-      "sha256": "04574a855aacc7b42fc681ff6f0abc074622a9167604fff268ea216ebb3f2c81"
+      "sha256": "2cc7ba463e1cf6ea31959f5cecfaff355da92c053e04905ebddb5e1680e4f3c9"
     },
     {
-      "bytes": 20832,
+      "bytes": 22553,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "docs/index.html",
       "role": "editable interactive overview",
-      "sha256": "e5ec2d9a943d71663d23ad53963b194fa2c55cf9730c4cc99fbd4e3ea2328878"
+      "sha256": "1db9ff0c6a494dc142ac60b5ee31bd63aeb0eaf211d76d3543ebdab3f0ffc6f0"
     },
     {
       "bytes": 6433,
@@ -3965,6 +3997,14 @@
       "sha256": "fe3f7e8baabc876b6a590eccb9467a33914051e0dc89e22151ea334538c4f282"
     },
     {
+      "bytes": 1542,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/verification/rule110/sweep-reference-review.json",
+      "role": "fresh finite review receipt for 26,400 Python model outputs",
+      "sha256": "d155439f1039a673fdd9ffb499946108ffaedae1c2690ba25ef9cd84faad72c2"
+    },
+    {
       "bytes": 819,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
@@ -4419,12 +4459,28 @@
       "sha256": "bbfad7433b4fee8eb155027f558d223fdbf67cc7ea07d90db0333d3bb51ef7fc"
     },
     {
-      "bytes": 11081,
+      "bytes": 10065,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/check_games_browser.cjs",
+      "role": "browser controls for game rounds, navigation and layout",
+      "sha256": "012a1303447a79039f1cb4c59b4d43190baae5af4f3de5a60a26abdbfb9f279a"
+    },
+    {
+      "bytes": 6043,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/check_rule110_sweep_reference.py",
+      "role": "independent finite cellwise review of the archived Python models",
+      "sha256": "f8b46c1a25a52753a988e9485ccca32846682871c10d822b63ed3b50c49be9dd"
+    },
+    {
+      "bytes": 11216,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/extract_interactive_sweep.py",
       "role": "source-pinned sweep evidence extraction",
-      "sha256": "3bb28394ea96a55d5c0fd26dcae1f166204d1d9015fb5fbe81fec51805912fe2"
+      "sha256": "cd7d056e5b8e128120315da9a3ee902209a54b24ba05a4fd8524b1eb32753b58"
     },
     {
       "bytes": 4132,
@@ -4647,6 +4703,22 @@
       "path": "verification/replay-plans/rule110-second-pass.json",
       "role": "verification and reproducibility artefact",
       "sha256": "5d6f6364ee065916b61805b43b9915375fe84d469ac5feeebbc97e7ab4adc28f"
+    },
+    {
+      "bytes": 1868,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/test_pareto_game.mjs",
+      "role": "control cases for constrained optima and Pareto ties",
+      "sha256": "0f0ee285407efd118c396bae3ef2a2c352feddf011c881430c3e333e82da170f"
+    },
+    {
+      "bytes": 2216,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/test_predecessor_game.mjs",
+      "role": "controls for synchronous ring dynamics and closed-walk counts",
+      "sha256": "4e7b39d8d32245e63c2d2f7bcda61ee96709f123797df193f59bfe595a879c24"
     }
   ],
   "fresh_benchmarking_performed": false,

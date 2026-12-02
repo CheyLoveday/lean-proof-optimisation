@@ -6,7 +6,7 @@ Flip site zero of the repeating `1110` background on a Rule 110 ring. At every w
 
 The Lean Kernel Workbench follows the same question through arithmetic, combinatorics and proof engineering. Which information suffices to prove the result, and what work can the implementation then eliminate?
 
-[**Open the interactive overview**](https://cheyloveday.github.io/lean-proof-optimisation/) · [Parameter explorer](https://cheyloveday.github.io/lean-proof-optimisation/#explorer) · [Pareto comparisons](https://cheyloveday.github.io/lean-proof-optimisation/#pareto) · [Overdog write-up](https://overdog.ai/work/lean-proof-optimisation/)
+[**Open the interactive overview**](https://cheyloveday.github.io/lean-proof-optimisation/) · [Parameter explorer](https://cheyloveday.github.io/lean-proof-optimisation/#explorer) · [Pareto comparisons](https://cheyloveday.github.io/lean-proof-optimisation/#pareto) · [Research games](https://cheyloveday.github.io/lean-proof-optimisation/#games) · [Overdog write-up](https://overdog.ai/work/lean-proof-optimisation/)
 
 ## Mathematical results
 

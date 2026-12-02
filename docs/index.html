@@ -9,16 +9,17 @@
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://cheyloveday.github.io/lean-proof-optimisation/">
   <link rel="stylesheet" href="./assets/overview.css">
+  <link rel="stylesheet" href="./assets/games.css">
   <script type="module" src="./assets/overview.js"></script>
   <title>Lean Proof Optimisation</title>
 </head>
 <body>
-  <a class="skip-link" href="#lkwo-research">Skip to content</a>
+  <a class="skip-link" href="#lkwo-reading" id="lkwo-skip">Skip to content</a>
 <main id="lkwo-research">
   <header class="site-intro">
     <p class="site-byline"><a href="https://overdog.ai/work/lean-proof-optimisation/">Chey Loveday · Overdog</a></p>
     <h1>Lean Proof Optimisation</h1>
-    <p>Discover the structure that makes a proof or program simpler. Explore a Lean-verified Rule 110 theorem, the designs we tested, and the resource trade-offs we measured.</p>
+    <p>Explore a Lean-verified Rule 110 theorem, compare the resource costs of real programs, or try three games drawn from the research.</p>
     <nav class="viz-row" aria-label="Project links">
       <a href="https://github.com/CheyLoveday/lean-proof-optimisation">GitHub repository</a>
       <a href="https://overdog.ai/work/lean-proof-optimisation/">Research write-up</a>
@@ -34,6 +35,7 @@
     <button type="button" id="lkwo-tab-sweeps" class="nav-link" role="tab" aria-selected="false" aria-controls="lkwo-sweeps">Discoveries</button>
     <button type="button" id="lkwo-tab-explorer" class="nav-link active" role="tab" aria-selected="true" aria-controls="lkwo-explorer">Parameter explorer</button>
     <button type="button" id="lkwo-tab-pareto" class="nav-link" role="tab" aria-selected="false" aria-controls="lkwo-pareto">Pareto view</button>
+    <button type="button" id="lkwo-tab-games" class="nav-link" role="tab" aria-selected="false" aria-controls="lkwo-games">Research games</button>
   </div>
 
   <section id="lkwo-orbit" class="tab-panel" role="tabpanel" aria-labelledby="lkwo-tab-orbit" hidden>
@@ -232,7 +234,7 @@
           </dl>
           <p id="lkwo-sweep-coverage"></p>
           </div>
-          <p>The Python model of every design matched a cell-by-cell reference on five seeds at five update counts. The two timed rounds used three inputs each and selected 40 of the 1,056 generated Lean programs. The full grid’s fastest design is unknown.</p>
+          <p>The Python model of every design matched a reference that built each starting row site by site and then updated the whole ring using bit operations on five seeds at five update counts. The two timed rounds used three inputs each and selected 40 of the 1,056 generated Lean programs. The full grid’s fastest design is unknown.</p>
           <nav class="viz-row text-small" id="lkwo-grid-links" aria-label="Public configuration grid and finite checks"></nav>
           <nav class="viz-row text-small" id="lkwo-timing-links" aria-label="Public timing records"></nav>
         </div>
@@ -244,7 +246,7 @@
     <div class="lkwo-stack">
       <header class="lkwo-tight">
         <h2>Build a Rule 110 configuration</h2>
-        <p>The ring stays at 256 cells. Change how the program packs and updates them. All 1,056 designs had finite output checks. The two local timing rounds covered 40.</p>
+        <p>The ring stays at 256 cells. Change how the program packs and updates them. We checked the Python model for each of the 1,056 designs on finite inputs. The two local Lean timing rounds covered 40 programs.</p>
       </header>
       <div class="viz-controls" id="lkwo-grid-main"></div>
       <details id="lkwo-extra-params">
@@ -334,7 +336,26 @@
     </div>
   </section>
 
-  <footer class="reading">
+  <section id="lkwo-games" class="tab-panel" role="tabpanel" aria-labelledby="lkwo-tab-games" hidden>
+    <div id="lkwo-games-menu" class="lkwo-stack">
+      <header class="lkwo-tight">
+        <h2 tabindex="-1">Play with the findings</h2>
+        <p>Can a row have a past? Which terms survive a cancellation? Which program fits a memory or proof-size budget? Pick a game and test your reasoning.</p>
+      </header>
+      <div class="game-library">
+        <a class="game-card" href="#games/predecessor"><span>Rule 110</span><strong>Find the previous row</strong><p>Flip bits on a ring to build a row that evolves into the target. Some targets have no predecessor.</p></a>
+        <a class="game-card" href="#games/cancellation"><span>Number theory</span><strong>Cancel the sum</strong><p>Keep the indices left over after pairing. Find out what breaks when the multiplier is four.</p></a>
+        <a class="game-card" href="#games/pareto"><span>Lean engineering</span><strong>Choose the trade-off</strong><p>Pick implementations from the measured experiments. A change of resource budget can change your answer.</p></a>
+      </div>
+    </div>
+    <div id="lkwo-game-play" class="lkwo-stack" hidden>
+      <a href="#games" class="game-back">← All research games</a>
+      <h2 id="lkwo-game-title" tabindex="-1"></h2>
+      <div id="lkwo-game-boards"></div>
+    </div>
+  </section>
+
+  <footer class="reading" id="lkwo-reading" tabindex="-1">
     <nav class="viz-row text-small" aria-label="Technical reading">
       <a href="https://github.com/CheyLoveday/lean-proof-optimisation/blob/main/THEOREMS.md">Theorem index</a>
       <a href="https://github.com/CheyLoveday/lean-proof-optimisation/blob/main/REPRODUCIBILITY.md">Verification</a>

@@ -1,0 +1,45 @@
+{
+  "status": "FINITE_CERTIFICATE",
+  "scope": "Fresh Python review of seeded 256-cell rings. Each configuration was evaluated through its historical Python model. Constant spelling is a generated-source parameter with identical model arithmetic.",
+  "locked_specification": {
+    "path": "evidence/theorem-sources/rule110/Spec.lean",
+    "sha256": "b63901fc9a25db8ae45081a0a1a239523e44cd1650146284dd2ee2e3e0322da0"
+  },
+  "archived_model": {
+    "revision": "506772954fb8569f0a23b5337972d9cf0674a809",
+    "path": "scripts/r110_matrix.py",
+    "sha256": "3fe19875ca461c001aabf1e129a7226f95c6dd7b75f8df5a2afd2ab499f77abc"
+  },
+  "public_data": {
+    "path": "docs/data/interactive.json",
+    "sha256": "2cc7ba463e1cf6ea31959f5cecfaff355da92c053e04905ebddb5e1680e4f3c9"
+  },
+  "review_source": {
+    "path": "verification/check_rule110_sweep_reference.py",
+    "sha256": "f8b46c1a25a52753a988e9485ccca32846682871c10d822b63ed3b50c49be9dd"
+  },
+  "seeds": [
+    0,
+    1,
+    2147483648,
+    4294967295,
+    123456789
+  ],
+  "update_counts": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "local_truth_table_triples_checked_at_the_ring_boundary": 8,
+  "independently_reconstructed_initial_rows_matched": 5,
+  "archived_bit_parallel_reference_matches": 25,
+  "distinct_configurations": 1056,
+  "model_outputs_matching_cellwise_dynamics": 26400,
+  "negative_controls": {
+    "seeds_rejecting_premature_32_bit_truncation": 5,
+    "seeds_rejecting_reversal_of_left_and_right_at_step_one": 5
+  },
+  "lean_execution_and_resource_measurement": "NOT_RUN"
+}
