@@ -1,0 +1,116 @@
+{
+  "observed_at_utc": "2026-12-02T00:00:38.604508+00:00",
+  "scope": "Modal Sandbox compute by exact run tag. Storage and transfer excluded.",
+  "second_pass_ceiling_usd": "15",
+  "second_pass_reserved_usd": "10.250864",
+  "total_observed_all_widths_compute_usd": "0.05300076",
+  "attempts": [
+    {
+      "attempt": "allwidths-bridge-v1",
+      "run_id": "b20877869af7679bcf46f32e55e5717e",
+      "terminal": "CONFIRMED",
+      "metered_compute_usd": "0.00627678",
+      "native_verdict": "INCOMPLETE",
+      "source_archive_sha256": "09fbb76719621ce068ef898fc8de9c582fc725e638392f5313db72384f41d352",
+      "receipt_sha256": "c9ab2f00efc8c367ad7230bf0fdd18ef8a5a147234d4b8018b99e8e2676dccec",
+      "candidate_build_stdout_sha256": "94c4d2bacd7fa0f242825a7ef489dfab63690b682d92d3874add4c831f71f519",
+      "build_diagnostics": [
+        "Rule110Cyclic.lean:28:9: unsolved goals",
+        "Rule110Cyclic.lean:71:2: 'change' tactic failed, pattern"
+      ]
+    },
+    {
+      "attempt": "allwidths-v1",
+      "run_id": "de889943e0ab4379227dccf4f6469b31",
+      "terminal": "CONFIRMED",
+      "metered_compute_usd": "0.00469055",
+      "native_verdict": "INCOMPLETE",
+      "source_archive_sha256": "ed4db0edfdfe5cd22c4dc38e25307d6bcb35f98a610426431d77f8004d713659",
+      "receipt_sha256": "66824852c25ca9dad6e59651830414672b7b8d61502279782ce31eeae5b16a38",
+      "candidate_build_stdout_sha256": "7dde938dcdd80f7f88e0d080549d62b04ffa0907db116302744699fc02f9ecc4",
+      "build_diagnostics": [
+        "Rule110Cyclic.lean:69:46: unsolved goals",
+        "Rule110Cyclic.lean:79:35: Tactic `rewrite` failed: Did not find an occurrence of the pattern"
+      ]
+    },
+    {
+      "attempt": "allwidths-v2",
+      "run_id": "09efe4ca5ea141ce48b5a96924bbc987",
+      "terminal": "CONFIRMED",
+      "metered_compute_usd": "0.00432235",
+      "native_verdict": "INCOMPLETE",
+      "source_archive_sha256": "9c499aca08b52ca4c312bd29db36f73de5d791482e44abc376ac9710d888b07a",
+      "receipt_sha256": "7bee1bfb8fc2a9dc286a060a04529c6e060712f92df87f366fd59140a127e747",
+      "candidate_build_stdout_sha256": "f08026452ddc5bd6b69a89b411df5d8c4e01e4bb1be375b09ad3443eb67628bd",
+      "build_diagnostics": [
+        "Rule110PulsePhases.lean:177:92: failed to synthesize",
+        "Rule110PulsePhases.lean:251:72: unsolved goals",
+        "Rule110PulsePhases.lean:255:10: Unknown identifier `decide_congr`",
+        "Rule110PulsePhases.lean:259:6: Unknown identifier `decide_congr`"
+      ]
+    },
+    {
+      "attempt": "allwidths-v3",
+      "run_id": "dcfc7df81f0a5f86c2b2155f83c9306f",
+      "terminal": "CONFIRMED",
+      "metered_compute_usd": "0.00376310",
+      "native_verdict": "INCOMPLETE",
+      "source_archive_sha256": "fead66cb064e7182d4dfd7739d3814c001d9904daa20b768750b53964c99bc83",
+      "receipt_sha256": "4ae940952daa4b20239524416c08cb8f108ccb1c08186ce41ef5dbda10af6836",
+      "candidate_build_stdout_sha256": "2247293fcecc87e275bc960bee1e486ef789fb92532eb4115f038ad1fb869e18",
+      "build_diagnostics": [
+        "Rule110PulsePhases.lean:257:72: unsolved goals"
+      ]
+    },
+    {
+      "attempt": "allwidths-v4",
+      "run_id": "d0423059d1deda473bb60c38f9c85198",
+      "terminal": "CONFIRMED",
+      "metered_compute_usd": "0.00374903",
+      "native_verdict": "INCOMPLETE",
+      "source_archive_sha256": "0de109ab10d3f2826c6bb87d40f943ccdf1fe2cb6869010af716ce3af0693025",
+      "receipt_sha256": "ce100239706e0a63b987643a1f80e111b3a9ea60b1e619e9c1e68c3fa6e3f526",
+      "candidate_build_stdout_sha256": "857fb3b5858fcd9dfdacc0775ed3a27729c9f2b48b99e8ddd3e2ddd00f3f20a3",
+      "build_diagnostics": [
+        "Rule110AllWidths.lean:27:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern"
+      ]
+    },
+    {
+      "attempt": "allwidths-v5",
+      "run_id": "69d92eb2864d495e6bf322bc957a95ab",
+      "terminal": "CONFIRMED",
+      "metered_compute_usd": "0.00800359",
+      "native_verdict": "INCOMPLETE",
+      "source_archive_sha256": "d1a7be0e53c60736ed45a1350f4f918a503780ac45dcabb7dca3aa1ecf868766",
+      "receipt_sha256": "cbfcf9d274deb0d4f7f0c0b7d78e5784aaf6e7d9677b22149423295f0a67d20b",
+      "candidate_build_stdout_sha256": "6370cb53890b587afa8612b99f1123cde898d23e338cd07cfe90a1dd63b92c9f",
+      "build_diagnostics": [
+        "Rule110AllWidths.lean:24:2: 'change' tactic failed, pattern"
+      ]
+    },
+    {
+      "attempt": "allwidths-v6",
+      "run_id": "3e03b53a0b2b02566d95bbb259de81a3",
+      "terminal": "CONFIRMED",
+      "metered_compute_usd": "0.00427968",
+      "native_verdict": "INCOMPLETE",
+      "source_archive_sha256": "218aa1fd1b078002a051a66897688bc3af72f79d8a6632d6a1eb46e7064f2b43",
+      "receipt_sha256": "f13f096f06b1b52fdbf24d2a53ecbe7a18ca25153b1c7227298b2329a6e1dcd0",
+      "candidate_build_stdout_sha256": "d14f614d1b5c06c052d465795c57dd725b193b4cca20d66859174bd7610f80e2",
+      "build_diagnostics": [
+        "Rule110AllWidths.lean:31:51: unsolved goals"
+      ]
+    },
+    {
+      "attempt": "allwidths-v7",
+      "run_id": "46657dbbf95a57ffbe9354bcf62ebe57",
+      "terminal": "CONFIRMED",
+      "metered_compute_usd": "0.01791568",
+      "native_verdict": "PASS",
+      "source_archive_sha256": "c1b076124bd72f3f479279cf6b44c9d3db94eec661fb0550bd6cd0b7a8dbe83e",
+      "receipt_sha256": "fc27f617a7e9dc8027f9cb92150498ee365061a4ac5f102ef1fb93f0dad71907",
+      "candidate_build_stdout_sha256": "94abdc6a457bd177b6b6d25fcbbd5590aa3416edc54b60f1a44cc8c16440addb",
+      "build_diagnostics": []
+    }
+  ]
+}

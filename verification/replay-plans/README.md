@@ -31,3 +31,5 @@ declaration crosswalk is a separate reader audit. [Observed outcomes](../manifes
 - [Rule 110 displacement and small rings](rule110-second-pass.json) uses five named roots with Lean 4.35.0 and the frozen specification. Use the source-bundle preparer above with this selection.
 
 [Observed second-pass outcomes](../SECOND-PASS.md)
+
+The [width-parametric Rule 110 package](rule110-all-widths.json) uses the same preparer and pins the original list specification with three new proof modules. Its principal root proves the exact cycle for every natural `m ≥ 3`. [Observed verification](../manifests/rule110-all-widths-4.35.0.json)

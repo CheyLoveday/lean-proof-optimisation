@@ -12,12 +12,12 @@
   },
   "entries": [
     {
-      "bytes": 2832,
+      "bytes": 2765,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "LIMITATIONS.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "a6c147e5fd964adcb58fc1c82e28384066d2ed236bb8eae1ea3111c2fe652de2"
+      "sha256": "0e530f31adda81df4f3406dd8c253233d9db881aa0ba5586d62d7ebccb8d2644"
     },
     {
       "bytes": 3754,
@@ -28,12 +28,12 @@
       "sha256": "13044215cb971dfc59ca935eb78da50064fa275580faf8361f2a33447b7bff7a"
     },
     {
-      "bytes": 6765,
+      "bytes": 6661,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "READINESS.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "2c21b974b073ec21cadc23bff796a4bcfc3f52257e5d0a1409c81bffd04863d6"
+      "sha256": "3a284ff739d0c0cbaa4828dd4b9cd75ea23f099bc86aba34982fa14ead1df0f9"
     },
     {
       "bytes": 3637,
@@ -1988,12 +1988,12 @@
       "sha256": "13282934fc9ce2ce5bc805308002efc789b70b4688a25d0e3c19cbefd0befaad"
     },
     {
-      "bytes": 1929877,
+      "bytes": 1935159,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/theorem-registry.jsonl",
       "role": "registry or evidence document",
-      "sha256": "cfc65febede89d15d64ae45d25604a908fa1e8f20b23703dd580c722ea027620",
+      "sha256": "efb72ea55fe5577c79b1798aeb65878541b209ab1555e4c54e45a0247449f6d6",
       "source_records": [
         "evidence/corpus-lean-declaration-coverage.json",
         "evidence/verification/rule110/reader-audit.md",
@@ -4216,20 +4216,44 @@
       "sha256": "f0e0e6e49a0b7de794f3b69b8b496c2745a7d75bd02b1f72f7fd6358d3e48694"
     },
     {
-      "bytes": 13104,
+      "bytes": 13116,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/rule110/README.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "739d4ee02734da64836c7bbdf4baa33b48ea8a4794d73018874c8559eeafbf8a"
+      "sha256": "1ca8422a9716aa1209dac99aa29e2c3f82a8f4c4308056a2ed76c0d21c0b5638"
     },
     {
-      "bytes": 8922,
+      "bytes": 9528,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/rule110/RING-WIDTHS.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "f29829e36c2f2fc47f170cb1cde28aeaa77a852c327f3bfeb8d4953edba45181"
+      "sha256": "4425cec060e3a6200eb5e1390c49b18f72ebdbec40ca580089182d7dd9523a02"
+    },
+    {
+      "bytes": 7978,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "theorems/rule110/all-widths/Rule110AllWidths.lean",
+      "role": "Lean theorem source",
+      "sha256": "8ac1a85c5edc8fbce7b4d7ce56ba50851973f266702bfa2fdfb2f29801ffa500"
+    },
+    {
+      "bytes": 4162,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "theorems/rule110/all-widths/Rule110Cyclic.lean",
+      "role": "Lean theorem source",
+      "sha256": "bedbf2002e753411ee447727371cd7feca194f64a8db0935a48c7c0b31c30527"
+    },
+    {
+      "bytes": 11501,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "theorems/rule110/all-widths/Rule110PulsePhases.lean",
+      "role": "Lean theorem source",
+      "sha256": "bd42b22586f4769ad2c6c887e7dc3f54712e3e045c8c0a0eb190df78506965d0"
     },
     {
       "bytes": 4127,
@@ -4248,31 +4272,31 @@
       "sha256": "371d3cc76be4cb86256cfffef62288d21438297f319a8174585048c33733bc66"
     },
     {
-      "bytes": 46648,
+      "bytes": 47300,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/CLAIM-CROSSWALK.md",
       "role": "verification and reproducibility artefact",
-      "sha256": "4e5056739fc3a71dc811143b3f830ad082c90b84902e46c731cea66f694665a3",
+      "sha256": "e4db2725522e3519375c57a2a8f922c7813f1bd64a7b216182ba8a67cd7120d2",
       "source_records": [
         "evidence/theorem-registry.jsonl"
       ]
     },
     {
-      "bytes": 9766,
+      "bytes": 9887,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/SECOND-PASS-PROOF-REVIEW.md",
       "role": "verification and reproducibility artefact",
-      "sha256": "da94675c6c2a929341b3e719cf09cdd424de3360d3797ba329e4a0aba48205f9"
+      "sha256": "10383e3cc826bce60df27501dd07cf60099c842d502fbe35c4046ca61b5bf357"
     },
     {
-      "bytes": 4826,
+      "bytes": 5927,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/SECOND-PASS.md",
       "role": "verification and reproducibility artefact",
-      "sha256": "da1838b43defcb8ec75d280176b507f3df2d5c798324ab37a8bda0cbeba9b299"
+      "sha256": "218d1ac5c92d2107b8e76870a5123864eed4a06e96b6effc6225dc194f40ebb4"
     },
     {
       "bytes": 4132,
@@ -4283,12 +4307,12 @@
       "sha256": "cdba78a5042d6ed8f4e4c47ac833ab20377459f8d176849ad0b6db90f657decb"
     },
     {
-      "bytes": 4290,
+      "bytes": 4738,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/README.md",
       "role": "verification and reproducibility artefact",
-      "sha256": "69a4a9121eeefea2778a4ee5b5cbe4f8f1a7db17ed50ce9044f6453759b7c733"
+      "sha256": "fd3f24a70af6c125e05454c0a2d860cde8e3f6f1eb472076c36d2e5e944397c7"
     },
     {
       "bytes": 5510,
@@ -4345,6 +4369,38 @@
       "sha256": "a4a50e3f5c0523eabcbee86aeff27900e69c3c4490df870efafed1a5bfe715bf"
     },
     {
+      "bytes": 557,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/manifests/rule110-all-widths-4.35.0-build.txt",
+      "role": "verification and reproducibility artefact",
+      "sha256": "94abdc6a457bd177b6b6d25fcbbd5590aa3416edc54b60f1a44cc8c16440addb"
+    },
+    {
+      "bytes": 631,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/manifests/rule110-all-widths-4.35.0-upstream-check.txt",
+      "role": "verification and reproducibility artefact",
+      "sha256": "dd203d06d44b95b2f3f8a8d656cffa8ed8d94f15ad99a34b94e96dc9a3d5cd71"
+    },
+    {
+      "bytes": 8424,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/manifests/rule110-all-widths-4.35.0.json",
+      "role": "verification and reproducibility artefact",
+      "sha256": "dfebaa164fd694294146fa2e2ea603e50ed7da0dfd9c0c86798960bf67374c87"
+    },
+    {
+      "bytes": 5487,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/manifests/rule110-all-widths-campaign.json",
+      "role": "verification and reproducibility artefact",
+      "sha256": "30a34e4c21950036b70b2010f73680b3e2a9e3fd0a6c6664aab8205763c87ebb"
+    },
+    {
       "bytes": 631,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
@@ -4385,12 +4441,12 @@
       "sha256": "f102deea42e75c3d298cb6eaa28845f7784d03a5c2770dc67f484e5e52e79a7d"
     },
     {
-      "bytes": 2372,
+      "bytes": 2672,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/README.md",
       "role": "verification and reproducibility artefact",
-      "sha256": "ed627206d1d2c2fbed8d990e778d19b83afc4b309f3727cb68a1df9f5539292d"
+      "sha256": "9a7781384ebdc9f8eed27c37fdf57ce55ee4d2517f413aca4737ff995b5c958d"
     },
     {
       "bytes": 5131,
@@ -4449,6 +4505,14 @@
       "sha256": "fa9d10f62ea7213a890c84752b93b6229a1420fc29964f1689489dd7eb1ba84b"
     },
     {
+      "bytes": 2456,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/replay-plans/rule110-all-widths.json",
+      "role": "verification and reproducibility artefact",
+      "sha256": "96363fda4e86bccb3fc65cf9207fd7710f0b51e4f8b4a3c5b1ba149514a0412d"
+    },
+    {
       "bytes": 2256,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
@@ -4472,6 +4536,8 @@
     "verification/manifests/arithmetic-transport-4.35.0.json",
     "verification/manifests/mertens-prime-window-4.35.0.json",
     "verification/manifests/rule110-second-pass-4.35.0.json",
-    "verification/manifests/second-pass-campaign.json"
+    "verification/manifests/second-pass-campaign.json",
+    "verification/manifests/rule110-all-widths-4.35.0.json",
+    "verification/manifests/rule110-all-widths-campaign.json"
   ]
 }

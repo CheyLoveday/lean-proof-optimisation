@@ -2,7 +2,7 @@
 
 Generated reading copy. Edit the [theorem registry](../evidence/theorem-registry.jsonl).
 
-Registry SHA-256 `cfc65febede89d15d64ae45d25604a908fa1e8f20b23703dd580c722ea027620`.
+Registry SHA-256 `efb72ea55fe5577c79b1798aeb65878541b209ab1555e4c54e45a0247449f6d6`.
 Generate with `python3 verification/registry_crosswalk.py` from the repository root.
 
 The [theorem overview](../THEOREMS.md) explains domains and bridges. Each
@@ -289,6 +289,10 @@ The 1,290 discovery-only snapshots remain in the machine registry.
 | `rule110.ring-width4-exact-cycle` | `Workbench.Rule110SmallRings.width4_exact_cycle` | FORMALISED | [Inspect](../theorems/rule110/second-pass/Rule110SmallRings.lean#L43) |
 | `rule110.ring-width8-exact-cycle` | `Workbench.Rule110SmallRings.width8_exact_cycle` | FORMALISED | [Inspect](../theorems/rule110/second-pass/Rule110SmallRings.lean#L63) |
 | `rule110.ring-width-pulse-exact-cycle` | Ordinary argument or finite certificate | PROVED | [Inspect](../theorems/rule110/RING-WIDTHS.md) |
+| `rule110.periodic-list-step` | `Workbench.Rule110AllWidths.stepRow_read` | FORMALISED | [Inspect](../theorems/rule110/all-widths/Rule110Cyclic.lean#L68) |
+| `rule110.pulse-phase-update` | `Workbench.Rule110AllWidths.phase_update` | FORMALISED | [Inspect](../theorems/rule110/all-widths/Rule110PulsePhases.lean#L122) |
+| `rule110.pulse-phase-markers` | `Workbench.Rule110AllWidths.phase_words` | FORMALISED | [Inspect](../theorems/rule110/all-widths/Rule110PulsePhases.lean#L182) |
+| `rule110.ring-width-ge12-exact-cycle` | `Workbench.Rule110AllWidths.exact_cycle` | FORMALISED | [Inspect](../theorems/rule110/all-widths/Rule110AllWidths.lean#L153) |
 
 ## SHA-256
 

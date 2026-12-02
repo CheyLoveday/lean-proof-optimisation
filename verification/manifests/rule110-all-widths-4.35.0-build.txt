@@ -1,0 +1,9 @@
+✔ [2/7] Built DisplacementPeriod (4.4s)
+✔ [3/7] Built Spec (203ms)
+✔ [4/7] Built Rule110SmallRings (883ms)
+✔ [5/7] Built Rule110Cyclic (756ms)
+✔ [6/7] Built Rule110PulsePhases (1.6s)
+ℹ [7/7] Built Rule110AllWidths (989ms)
+info: Rule110AllWidths.lean:187:0: Workbench.Rule110AllWidths.exact_cycle (m : Nat) (hm : 3 ≤ m) : Rule110SmallRings.ExactCycle (seed m) 2 (6 * m)
+info: Rule110AllWidths.lean:188:0: 'Workbench.Rule110AllWidths.exact_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (7 jobs).
