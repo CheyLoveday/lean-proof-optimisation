@@ -16,7 +16,12 @@ python3 verification/replay-plans/prepare.py verification/replay-plans/arithmeti
 ```
 
 The plan freezes each source hash, named roots, permitted transitive axioms and
-the requested checker set. The ordinary odProof `verify` command uses the
+the requested checker set. Readers can prepare each dependency-free package with
+the command above and use `lake build Selected` in the resulting directory with Lean
+4.35.0. The original hosted runs used a private odProof deployment. The local
+manifests preserve their source identities and outcomes.
+
+The ordinary odProof `verify` command uses the
 existing approved provider resources, a new result destination, `--modal`,
 `--target` per named root, `--axiom-free-control` for listed empty-axiom controls
 and `--check-only` for an offline preview. For an authorised launch, use

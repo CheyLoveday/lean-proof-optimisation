@@ -23,7 +23,7 @@ The [theorem registry](evidence/theorem-registry.jsonl) identifies each statemen
 | Sharp asymmetric causal cone | Infinite rows at every depth, with periodic lifting of sufficiency to the locked width-256 specification |
 | Exact damage identity and least possible single-flip extinction at step three | Local Boolean inputs, plus one- and two-step persistence on infinite rows and an explicit three-step collision on the 256-cell ring |
 | Forbidden words and forward transport | Family `010^k10` for positive `k`. Wrapped finite-window statements retain their bounds. Equality on the one-step image gives exact evolution after the first ordinary step. |
-| Travelling defect with preperiod 2 and least period 384 | One specified pulse and periodic background on 256 cells |
+| [Exact travelling-defect cycles](theorems/rule110/RING-WIDTHS.md) | Site-zero flip of repeating `1110`. Width `4m` for `m ≥ 3` has preperiod 2 and least period `6m`. The exceptional widths 4 and 8 have separate Lean declarations. |
 | Closed paths, exact trace and weighted pushforward | Positive-width rings for the trace identity. The fibre formulation also accounts for width zero. |
 | Coupled state | Exact adjacent-pair update and lossless projection. Performance of alternate circuit models remains open. |
 

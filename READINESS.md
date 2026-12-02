@@ -1,6 +1,6 @@
 # Theorem-first publication readiness
 
-**Ready for private review. Public release awaits owner authorisation and a final selection and rights decision.**
+**Technical review complete. Public release awaits the owner decisions below.**
 
 The review candidate starts from Workbench consolidation commit
 `3a2850cd2bb9408623e11089f120c19f58b46844`. It retains the prior private
@@ -26,19 +26,26 @@ All eleven selected second-pass Lean roots passed odProof on Modal. They cover M
 | Contributions and skills | RH #942 and #962, DZQ #249 and #267, and odProof reference evidence. The proposed ODSkills patch keeps review admission, disclosure and integration states separate. All 53 ODSkills tests and three independent synthetic regression cases passed. [Contributions](CONTRIBUTIONS.md) · [Skill results](methodology/contribution-framework/REGRESSION.md) |
 | Historical and fresh verification | Original 4.33.1 results retain their own boundaries. The two selected Lean 4.35.0 packages passed all six checkers and strict axiom audits on Modal. Both exact receipts were reinspected and both workers terminated. [Manifests](verification/manifests/README.md) |
 
-## Outstanding obligations
+## Owner sign-off before public visibility
+
+1. **Release scope and redistribution.** Approve the theorem-first portfolio as the first public snapshot in place of the earlier three-case selection. It includes the eight problem families, original Workbench and contest candidates, exports containing their proofs, platform-derived measurements and historical provenance. Confirm the authors' and platform's applicable redistribution terms for those materials. The included upstream licences cover the attributed upstream content. [Selection](SELECTION.md) · [Attribution and licences](NOTICE.md)
+2. **Reuse terms.** Choose the licence or rights reservation for Workbench-owned code, proofs, prose, figures and data. The current notices reserve rights on the original material while retaining the upstream terms.
+3. **GitHub exposure and release action.** Approve the exact reviewed commit for promotion to `main`, then explicitly authorise public visibility. The current default branch serves the earlier snapshot. A visibility change exposes the repository's branches, reachable history and existing issues. This includes seven issue bodies that record earlier publication plans. Issue #1 names and links the private Workbench donor. A narrower release requires a public snapshot and history limited to cleared material. [GitHub visibility behaviour](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)
+
+The research limits below remain attached to their individual claims. They are part of the release's stated scope.
+
+## Research qualifications
 
 | Status | Obligation | Effect |
 | --- | --- | --- |
 | CONDITIONAL | General affine-arithmetic fourth-difference law and its connection to `FourthParityLaw` in Lean | Present the compiled abstract contradiction and ordinary argument at their separate scopes. |
-| NOT_RUN | New independent replay of the complete global-dynamics and q3 packages, plus independent elaborated-statement comparison for the two new proof-only packages | Keep these gates separate from successful selected kernel checks and existing source correspondence. |
+| NOT_RUN | New independent replay of the complete historical global-dynamics and q3 packages, plus separate protected-reference comparison for the five new proof-only packages | Keep these gates separate from successful selected kernel checks and existing source correspondence. |
 | NOT_RUN | Lean formalisation of the ordinary carry-free multiplier and exact end-around fold proof, and full arbitrary-iteration q3 adapter to the locked specification | Retain ordinary and verified component results. |
 | NOT_RUN | Qualification of branch-only proof declarations, declaration-level closure where only imports are recovered, and unseen generated or anonymous Lean declarations | Restrict the completeness claim to the scanned sources and the recorded promotion criteria. |
 | BLOCKED | Underlying bulk archive payloads and several original target artifacts, including Halo4's uploaded-byte identity and provider evaluator contract | Retain scoped observations and discovery records. Withhold stronger reproduction claims. |
 | INCONCLUSIVE | Historical resource regressions, order effects and incomplete evaluation | Retain their source and scope. No open trade-off is resolved by a different instrument. |
 | BLOCKED | Exact historical DZQ frozen baseline comparison and its actual-point lane | Report the later separate matched maintainer build and verified landing. [Contribution contract](CONTRIBUTIONS.md#dzq-integration-follow-up) |
 | NOT_RUN | Novelty and priority assessment | Describe the theorem and evidence without priority claims. |
-| BLOCKED | Public-release authority and final case-specific redistribution sign-off on original materials | Keep the GitHub review branch private. [Attribution](NOTICE.md) |
 
 The source-only discovery indexes and retained raw provenance are useful
 for further review. They do not supply a public executable replay when an

@@ -30,6 +30,4 @@ selection. An execution receipt carries the observed checker and audit results.
 The prepared archive was 2,052,976,805 bytes. The preparation record reports
 135,863 inventoried build files and 9,045 jobs up to date in the upstream
 offline no-build cache check. These figures identify the historical cache
-preparation. Executing this selection requires access to the prepared archive.
-[Pinned Mathlib cache source](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Cache/Main.lean) ·
-[Private preparation provenance](https://github.com/CheyLoveday/odproof/tree/d4eaab2b39922acb8f19bf0299328a7336fee057/dev/mathlib-intake-20261117)
+preparation. Replaying the exact hosted run requires the private archive. The materialised Lake project and pinned public dependencies provide the inputs for a standard Lean build with `lake build Selected` in the prepared source directory. [Pinned Mathlib cache source](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Cache/Main.lean) · [Observed hosted verification](../../manifests/mertens-prime-window-4.35.0.json)

@@ -7,7 +7,8 @@ The Lean Kernel Workbench studies what a computation has to preserve, which work
 ## Mathematical results
 
 - **Sharp influence and extinction.** At every depth on the infinite Rule 110 lattice, the input cone has left radius `ceil(2t/3)` and right radius `t`. Both endpoints are necessary. A single flip survives two steps for every infinite row. The bound lifts to the locked 256-cell dynamics, where an explicit pair coalesces at step three.
-- **Exact cyclic dynamics and inverse counts.** One specified 256-cell travelling defect has preperiod 2 and least period 384. Closed paths in a four-state labelled graph describe the cyclic predecessors. At every positive width their natural-valued trace counts the fibres, including multiplicity.
+- **Exact periods on cyclic rows.** For a flip at site zero of the repeating `1110` background, Lean proves preperiod 2 and least period $6m$ on every width $4m$ with $m\ge3$. This gives period 384 at width 256. Lean also verifies the exceptional cycles at widths 4 and 8. [Proof and verification](theorems/rule110/RING-WIDTHS.md)
+- **Exact predecessor counts.** Closed paths in a four-state labelled graph describe the cyclic predecessors. At every positive width their natural-valued trace counts the fibres, including multiplicity.
 - **Arithmetic transport and obstruction.** An invariant step bridge extends to arbitrary iteration and permits exact readout. A phase change removes repeated normalisation. The reachable-image obstruction compiles under a fourth-parity law, with its affine-arithmetic formalisation still open.
 
 [Rule 110 proofs and diagrams](theorems/rule110/README.md) · [Arithmetic results](theorems/arithmetic/README.md) · [Theorem catalogue](THEOREMS.md)
@@ -26,6 +27,6 @@ The Lean Kernel Workbench studies what a computation has to preserve, which work
 
 ## What the measurements show
 
-An exact theorem substitution cut the Permanent L5 and L6 correctness exports by **39.53%** and **39.17%** with paired historical receipts reporting byte-identical implementation exports. In prime counting, fixed disjunction constructors cut observed median whole-file wall time by **44.26%**. The direct SHA-256 loop reduced local replay instructions by **7.97%** for one four-step target while increasing correctness-export bytes by **10.65%**. These observations measure different resources on different workloads. [Results and evidence](RESULTS.md)
+An exact theorem substitution cut the Permanent L5 and L6 correctness exports by **39.53%** and **39.17%** with paired historical receipts reporting byte-identical implementation exports. In the historical prime-counting comparison, the explicit disjunction proof had **44.26%** lower observed median whole-file wall time. The direct SHA-256 loop reduced local replay instructions by **7.97%** for one four-step target while increasing correctness-export bytes by **10.65%**. These observations measure different resources on different workloads. [Results and evidence](RESULTS.md)
 
-The Lean Kernel Challenge supplied locked specifications and an experimental setting. The mathematical programme and proof-engineering methods extend beyond it. Historical evidence, current qualification, and publication readiness have separate records. The snapshot remains under review. [Attribution and licences](NOTICE.md)
+The Lean Kernel Challenge supplied locked specifications and an experimental setting. The mathematical programme and proof-engineering methods extend beyond it. This snapshot records active research. Each theorem and measurement links to its evidence and scope. [Attribution and licences](NOTICE.md)

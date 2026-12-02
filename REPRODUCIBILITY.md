@@ -37,7 +37,7 @@ The retained v1 chart has a separate command, `python3 figures/render_sha256.py`
 
 ## Replay selected Lean packages
 
-Use [the replay plans](verification/replay-plans/README.md) and [observed verification](verification/manifests/README.md). No local Lean builds were used in this reconstruction. The historical source-linked scripts are retained where useful. A full historical Workbench command may also require the original project or lock; consult its receipt before running it. The portable data checks and figure commands work from this checkout.
+The replay plans identify the exact Lean modules, toolchain and named declarations. The plans and source bundle preparer are reader-accessible. The odProof manifests record the executed checker outcomes from the private hosted environment. A full historical Workbench replay can require the original project, lock or cache. [Source preparation](verification/replay-plans/README.md) · [Observed verification](verification/manifests/README.md)
 
 The second pass provides source-bound finite controls for Mertens and the Rule 110 pulse with independent proof and reader review. [Second-pass reproduction commands and verification](verification/SECOND-PASS.md)
 

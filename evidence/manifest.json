@@ -12,12 +12,12 @@
   },
   "entries": [
     {
-      "bytes": 2765,
+      "bytes": 2685,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "LIMITATIONS.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "0e530f31adda81df4f3406dd8c253233d9db881aa0ba5586d62d7ebccb8d2644"
+      "sha256": "f386fd8b238a64708a1c1124bed9e83fefc4666990acf1ee22d80085c13c5669"
     },
     {
       "bytes": 3754,
@@ -28,28 +28,36 @@
       "sha256": "13044215cb971dfc59ca935eb78da50064fa275580faf8361f2a33447b7bff7a"
     },
     {
-      "bytes": 6661,
+      "bytes": 3026,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "NOTICE.md",
+      "role": "mathematical explanation and reader guidance",
+      "sha256": "a63c7811ee22f552d3625a495319345c374593d8d678d5c31a5d6508bf2d7d9b"
+    },
+    {
+      "bytes": 8075,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "READINESS.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "3a284ff739d0c0cbaa4828dd4b9cd75ea23f099bc86aba34982fa14ead1df0f9"
+      "sha256": "4db2fbdf1d22266d702a01b9fb7a354ef37399a8e966ed5c7c4606d3c5c30286"
     },
     {
-      "bytes": 3637,
+      "bytes": 3875,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "README.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "d9227803857380a89032ea42e0a406a127fedb5d118e519a371394ca935d97ed"
+      "sha256": "afd2d2176723bd0b5609f253d1e6694e0338fd680d3dcb75cfc0d8dc20174c9b"
     },
     {
-      "bytes": 4304,
+      "bytes": 4313,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "REPRODUCIBILITY.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "a9516d1f411a1b08ed3345217db414bea088930a7a3117ba439662eee2e35ed2"
+      "sha256": "4e5a36866f659bf88a9694569ca6275fb7e8b1fd13195ec2e04fcca359fbc17a"
     },
     {
       "bytes": 13309,
@@ -60,12 +68,12 @@
       "sha256": "7d1bd25a60cb98d7424357a8cfc03a16943ddd10d5b62412472c0cdcaaff6568"
     },
     {
-      "bytes": 5377,
+      "bytes": 5494,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "THEOREMS.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "475b999728c7ea148376c216c18446f0ab4f72e7094ac8f71862bf33ecb248fd"
+      "sha256": "63e87d5feca63f2c23d39db719d037e8c2ba2df909440dddd4f1aff57f8f4b4e"
     },
     {
       "bytes": 2970,
@@ -4291,12 +4299,12 @@
       "sha256": "10383e3cc826bce60df27501dd07cf60099c842d502fbe35c4046ca61b5bf357"
     },
     {
-      "bytes": 5927,
+      "bytes": 5859,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/SECOND-PASS.md",
       "role": "verification and reproducibility artefact",
-      "sha256": "218d1ac5c92d2107b8e76870a5123864eed4a06e96b6effc6225dc194f40ebb4"
+      "sha256": "bbfad7433b4fee8eb155027f558d223fdbf67cc7ea07d90db0333d3bb51ef7fc"
     },
     {
       "bytes": 4132,
@@ -4441,12 +4449,12 @@
       "sha256": "f102deea42e75c3d298cb6eaa28845f7784d03a5c2770dc67f484e5e52e79a7d"
     },
     {
-      "bytes": 2672,
+      "bytes": 2947,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/README.md",
       "role": "verification and reproducibility artefact",
-      "sha256": "9a7781384ebdc9f8eed27c37fdf57ce55ee4d2517f413aca4737ff995b5c958d"
+      "sha256": "34f42cb41a35cb3a834e39ad3e9a773687566abd8772d624438cd157fd0a7117"
     },
     {
       "bytes": 5131,
@@ -4473,12 +4481,12 @@
       "sha256": "0b07f7b555984880855cd6904bffe10cb29c5d128c1f89725bb9f64e383cdf9a"
     },
     {
-      "bytes": 2207,
+      "bytes": 2303,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/mertens-prime-window/README.md",
       "role": "verification and reproducibility artefact",
-      "sha256": "3c0cedcc1e5c72e17d17cf46b8c7f72afcb92253025efea64179eab4872dfea0"
+      "sha256": "65300ecbb2fe594d7faa7c64af95947faaee21485ecec824a844205871e86563"
     },
     {
       "bytes": 3535,
