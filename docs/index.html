@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the Lean-verified Rule 110 theorem, the 1,056-configuration design sweep and measured Pareto trade-offs from the Lean Kernel Workbench.">
+  <meta property="og:title" content="Lean Proof Optimisation">
+  <meta property="og:description" content="A theorem-first interactive guide to Rule 110, parameter sweeps and resource trade-offs in Lean 4.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://cheyloveday.github.io/lean-proof-optimisation/">
+  <link rel="stylesheet" href="./assets/overview.css">
+  <script type="module" src="./assets/overview.js"></script>
+  <title>Lean Proof Optimisation</title>
+</head>
+<body>
+  <a class="skip-link" href="#lkwo-research">Skip to content</a>
+<main id="lkwo-research">
+  <header class="site-intro">
+    <p class="site-byline"><a href="https://overdog.ai/work/lean-proof-optimisation/">Chey Loveday · Overdog</a></p>
+    <h1>Lean Proof Optimisation</h1>
+    <p>Discover the structure that makes a proof or program simpler. Explore a Lean-verified Rule 110 theorem, the designs we tested, and the resource trade-offs we measured.</p>
+    <nav class="viz-row" aria-label="Project links">
+      <a href="https://github.com/CheyLoveday/lean-proof-optimisation">GitHub repository</a>
+      <a href="https://overdog.ai/work/lean-proof-optimisation/">Research write-up</a>
+      <a href="https://github.com/CheyLoveday/lean-proof-optimisation/blob/main/docs/INTERACTIVE-EVIDENCE.md">Data and methods</a>
+    </nav>
+  </header>
+  <noscript><p>Enable JavaScript to explore the simulations and plots. The <a href="https://github.com/CheyLoveday/lean-proof-optimisation/blob/main/THEOREMS.md">theorems</a> and <a href="https://github.com/CheyLoveday/lean-proof-optimisation/blob/main/RESULTS.md">results</a> are available as text.</p></noscript>
+  <p id="lkwo-load" role="status" hidden></p>
+  <div class="nav viz-row" role="tablist" hidden aria-label="Explore the research">
+    <button type="button" id="lkwo-tab-orbit" class="nav-link" role="tab" aria-selected="false" aria-controls="lkwo-orbit">Rule 110</button>
+    <button type="button" id="lkwo-tab-strategies" class="nav-link" role="tab" aria-selected="false" aria-controls="lkwo-strategies">Theorem guide</button>
+    <button type="button" id="lkwo-tab-results" class="nav-link" role="tab" aria-selected="false" aria-controls="lkwo-results">Measurements</button>
+    <button type="button" id="lkwo-tab-sweeps" class="nav-link" role="tab" aria-selected="false" aria-controls="lkwo-sweeps">Discoveries</button>
+    <button type="button" id="lkwo-tab-explorer" class="nav-link active" role="tab" aria-selected="true" aria-controls="lkwo-explorer">Parameter explorer</button>
+    <button type="button" id="lkwo-tab-pareto" class="nav-link" role="tab" aria-selected="false" aria-controls="lkwo-pareto">Pareto view</button>
+  </div>
+
+  <section id="lkwo-orbit" class="tab-panel" role="tabpanel" aria-labelledby="lkwo-tab-orbit" hidden>
+    <div class="lkwo-stack">
+      <header class="lkwo-tight">
+        <h2>When does the same row come back?</h2>
+        <p>Fill a ring with copies of <code>1110</code>, then flip the first 1 to 0. That one change is the <em>defect</em>. At each step, every cell updates from its own bit and its two neighbours, all at once.</p>
+        <p id="lkwo-orbit-result"></p>
+      </header>
+      <div class="lkwo-ring-head">
+        <label class="form-label" for="lkwo-width">Ring width
+          <select id="lkwo-width" class="form-select">
+            <option value="4">4 cells</option><option value="8">8 cells</option>
+            <option value="12" selected>12 cells</option><option value="16">16 cells</option>
+            <option value="24">24 cells</option><option value="64">64 cells</option>
+            <option value="256">256 cells</option>
+          </select>
+        </label>
+        <dl class="lkwo-facts tabular-nums" aria-label="Exact orbit of the selected ring">
+          <div><dt>Cycle starts</dt><dd id="lkwo-entry">Step 2</dd></div>
+          <div><dt>Steps per cycle</dt><dd id="lkwo-period">18 steps</dd></div>
+          <div><dt>Entry row returns</dt><dd id="lkwo-repeat">Step 20</dd></div>
+        </dl>
+      </div>
+      <figure class="lkwo-tight lkwo-figure">
+        <svg id="lkwo-matrix" role="img" aria-labelledby="lkwo-orbit-title lkwo-orbit-desc"></svg>
+        <figcaption class="text-small" id="lkwo-slice"></figcaption>
+      </figure>
+      <div class="lkwo-scrub">
+        <label class="form-label" for="lkwo-step">Selected step <output for="lkwo-step" class="tabular-nums" id="lkwo-selected">2</output>
+          <input id="lkwo-step" class="form-range" type="range" min="0" max="20" value="2" step="1">
+        </label>
+        <button type="button" class="btn" id="lkwo-jump">Compare steps 2 and 20</button>
+      </div>
+      <p id="lkwo-phase" aria-live="polite" aria-atomic="true"></p>
+      <details id="lkwo-cycle-proof">
+        <summary class="cursor-interaction" id="lkwo-cycle-question">Why is this the first return?</summary>
+        <div class="lkwo-detail-body">
+          <ol id="lkwo-proof-steps"></ol>
+          <button type="button" class="btn" id="lkwo-show-shift">See the shift at step 5</button>
+          <p id="lkwo-orbit-evidence"></p>
+        </div>
+      </details>
+      <nav class="viz-row text-small" id="lkwo-orbit-links" aria-label="Rule 110 sources"></nav>
+    </div>
+  </section>
+
+  <section id="lkwo-results" class="tab-panel" role="tabpanel" aria-labelledby="lkwo-tab-results" hidden>
+    <div class="lkwo-stack">
+      <header class="lkwo-tight">
+        <h2>What got cheaper, and what did it cost?</h2>
+        <label class="form-label" for="lkwo-study">Choose a measured change
+          <select class="form-select" id="lkwo-study">
+            <option value="sha">SHA-256 · skip a temporary list</option>
+            <option value="lemma">Permanent · change one lemma</option>
+            <option value="prime">Prime counting · skip a proof search</option>
+            <option value="mertens">Mertens · cancel pairs of terms</option>
+            <option value="support">Permanent · skip zero entries</option>
+            <option value="halo">Rule 110 · group four updates</option>
+          </select>
+        </label>
+      </header>
+      <div class="lkwo-tight" aria-live="polite" aria-atomic="true">
+        <h3 id="lkwo-comparison"></h3>
+        <p id="lkwo-cohort"></p>
+      </div>
+      <dl class="lkwo-measures tabular-nums" id="lkwo-measures" aria-label="Baseline, candidate and relative change"></dl>
+      <p id="lkwo-boundary"></p>
+      <details>
+        <summary class="cursor-interaction">Exact figures and units</summary>
+        <div class="lkwo-detail-body">
+          <p id="lkwo-number-note"></p>
+          <dl class="lkwo-method tabular-nums" id="lkwo-exact-measures"></dl>
+        </div>
+      </details>
+      <nav class="viz-row text-small" id="lkwo-measure-links" aria-label="Sources for this comparison"></nav>
+    </div>
+  </section>
+
+  <section id="lkwo-strategies" class="tab-panel" role="tabpanel" aria-labelledby="lkwo-tab-strategies" hidden>
+    <div class="lkwo-stack">
+      <header class="lkwo-tight">
+        <h2>What does the theorem let us do?</h2>
+        <label class="form-label" for="lkwo-family">Choose a result
+          <select class="form-select" id="lkwo-family">
+            <optgroup label="Rule 110 and its extensions">
+              <option value="rule110">Count possible earlier rows</option>
+              <option value="cone">Find how far influence reaches</option>
+              <option value="symmetry">Use symmetry to predict a return</option>
+              <option value="affine">Rule out a one-bit shortcut</option>
+            </optgroup>
+            <optgroup label="Arithmetic and representation">
+              <option value="mertens">Mertens · cancel pairs</option>
+              <option value="arithmetic">Change how a state is stored</option>
+            </optgroup>
+            <optgroup label="Further case studies">
+              <option value="permanent">Permanent · skip a branch</option><option value="primecount">Prime counting · build a witness</option>
+              <option value="partition">Partition · split a count</option><option value="fibonacci">Fibonacci · carry two numbers</option>
+              <option value="sha256">SHA-256 · read two lists together</option><option value="polydisc">Discriminant · remove leading zeros</option>
+            </optgroup>
+          </select>
+        </label>
+      </header>
+      <div class="lkwo-tight" aria-live="polite" aria-atomic="true">
+        <h3 id="lkwo-move"></h3>
+        <p id="lkwo-example"></p>
+      </div>
+      <div class="lkwo-tight" id="lkwo-predecessors" hidden>
+        <label class="form-label" for="lkwo-target">Row after one update
+          <select class="form-select" id="lkwo-target">
+            <option value="000">000</option><option value="111">111</option><option value="0">0 (one cell)</option>
+            <option value="01010">01010</option><option value="">Empty ring</option>
+          </select>
+        </label>
+        <p id="lkwo-previous" aria-live="polite" aria-atomic="true"></p>
+      </div>
+      <div class="lkwo-tight" id="lkwo-cone" hidden>
+        <label class="form-label" for="lkwo-depth">Number of updates <output id="lkwo-depth-label" for="lkwo-depth">3</output>
+          <input id="lkwo-depth" class="form-range" type="range" min="0" max="6" value="3" step="1">
+        </label>
+        <div class="lkwo-sites tabular-nums" id="lkwo-sites" aria-hidden="true"></div>
+        <p id="lkwo-span" aria-live="polite" aria-atomic="true"></p>
+      </div>
+      <dl class="lkwo-method" id="lkwo-method"></dl>
+      <details id="lkwo-exact">
+        <summary class="cursor-interaction">Exact statement and proof status</summary>
+        <div class="lkwo-detail-body">
+          <p id="lkwo-exact-statement"></p>
+          <p id="lkwo-path-count" hidden></p>
+          <p id="lkwo-exact-evidence"></p>
+        </div>
+      </details>
+      <nav class="viz-row text-small" id="lkwo-strategy-links" aria-label="Sources for this strategy"></nav>
+    </div>
+  </section>
+
+  <section id="lkwo-sweeps" class="tab-panel" role="tabpanel" aria-labelledby="lkwo-tab-sweeps" hidden>
+    <div class="lkwo-stack">
+      <header class="lkwo-tight">
+        <h2>What did the sweeps tell us to try next?</h2>
+        <label class="form-label" for="lkwo-sweep-example">Follow an investigation
+          <select class="form-select" id="lkwo-sweep-example">
+            <optgroup label="Finding a cheaper implementation">
+              <option value="widening">Rule 110 · pack wider blocks</option>
+              <option value="blocks">Rule 110 · retest a block update</option>
+              <option value="combined">Rule 110 · combine two changes</option>
+            </optgroup>
+            <optgroup label="Finding the scope of a theorem">
+              <option value="orbit">Rule 110 · find the pulse period</option>
+              <option value="affine">Rule 110 · rule out a shortcut</option>
+              <option value="mertens">Mertens · test cancellation</option>
+            </optgroup>
+          </select>
+        </label>
+      </header>
+      <div class="lkwo-tight">
+        <p id="lkwo-sweep-question"></p>
+        <label id="lkwo-pair-label" class="form-label" for="lkwo-sweep-pair">Compare the block widths
+          <select class="form-select" id="lkwo-sweep-pair">
+            <option value="matched">Hold spacing and packing fixed</option>
+            <option value="mixed">Change the spacing as well</option>
+          </select>
+        </label>
+      </div>
+      <div class="lkwo-tight">
+        <figure class="lkwo-tight lkwo-figure">
+          <figcaption id="lkwo-sweep-caption"></figcaption>
+          <table class="table table-sm tabular-nums" aria-labelledby="lkwo-sweep-caption">
+            <thead id="lkwo-sweep-columns"></thead>
+            <tbody id="lkwo-sweep-rows"></tbody>
+          </table>
+        </figure>
+        <div class="lkwo-tight" aria-live="polite" aria-atomic="true">
+          <p id="lkwo-sweep-observation"></p>
+          <h3 id="lkwo-sweep-next"></h3>
+          <p id="lkwo-sweep-meaning"></p>
+        </div>
+      </div>
+      <nav class="viz-row text-small" id="lkwo-sweep-links" aria-label="Evidence for the selected investigation"></nav>
+      <details id="lkwo-sweep-design">
+        <summary class="cursor-interaction">Explore the 1,056-program Rule 110 grid</summary>
+        <div class="lkwo-detail-body">
+          <p>The reconstructed grid compares programs that aim to produce the same final row on a 256-cell ring. The generator supported eleven combinations of block width and bit-gathering method. For each combination it varied six more choices, including spacing, packing and how to apply the rule.</p>
+          <label class="form-label" for="lkwo-block-width">Cells packed in one block
+            <select class="form-select" id="lkwo-block-width">
+              <option value="all">All block widths</option>
+              <option value="8">8 cells</option><option value="16">16 cells</option><option value="32">32 cells</option>
+              <option value="64">64 cells</option><option value="128">128 cells</option><option value="256">256 cells</option>
+            </select>
+          </label>
+          <div class="lkwo-tight" aria-live="polite" aria-atomic="true">
+          <dl class="lkwo-facts tabular-nums" aria-label="Coverage of the reconstructed Rule 110 sweep">
+            <div><dt>Programs generated</dt><dd id="lkwo-sweep-programs"></dd></div>
+            <div><dt>Python output checks</dt><dd id="lkwo-sweep-checks"></dd></div>
+            <div><dt>Programs timed in Lean</dt><dd id="lkwo-sweep-timed"></dd></div>
+          </dl>
+          <p id="lkwo-sweep-coverage"></p>
+          </div>
+          <p>The Python model of every design matched a cell-by-cell reference on five seeds at five update counts. The two timed rounds used three inputs each and selected 40 of the 1,056 generated Lean programs. The full grid’s fastest design is unknown.</p>
+          <nav class="viz-row text-small" id="lkwo-grid-links" aria-label="Public configuration grid and finite checks"></nav>
+          <nav class="viz-row text-small" id="lkwo-timing-links" aria-label="Public timing records"></nav>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="lkwo-explorer" class="tab-panel" role="tabpanel" aria-labelledby="lkwo-tab-explorer" hidden>
+    <div class="lkwo-stack">
+      <header class="lkwo-tight">
+        <h2>Build a Rule 110 configuration</h2>
+        <p>The ring stays at 256 cells. Change how the program packs and updates them. All 1,056 designs had finite output checks. The two local timing rounds covered 40.</p>
+      </header>
+      <div class="viz-controls" id="lkwo-grid-main"></div>
+      <details id="lkwo-extra-params">
+        <summary class="cursor-interaction">Constants, assembly, update rule and storage</summary>
+        <div class="lkwo-detail-body"><div class="viz-controls" id="lkwo-grid-extra"></div></div>
+      </details>
+      <div class="lkwo-tight" aria-live="polite" aria-atomic="true">
+        <h3 id="lkwo-grid-status"></h3>
+        <p id="lkwo-grid-note"></p>
+        <dl class="lkwo-facts tabular-nums" id="lkwo-grid-metrics" aria-label="Measured cost of the selected design"></dl>
+      </div>
+      <div class="viz-row">
+        <button type="button" class="btn btn-primary" id="lkwo-grid-frontier">See this design in Pareto view</button>
+        <button type="button" class="btn" id="lkwo-grid-neighbour" hidden>Load a nearby timed design</button>
+      </div>
+      <details id="lkwo-grid-cases">
+        <summary class="cursor-interaction">Measurements by input</summary>
+        <div class="lkwo-detail-body">
+          <p>Each input had three replays. The time column gives their median. The memory column gives the highest resident memory observed during replay.</p>
+          <table class="table table-sm tabular-nums" aria-label="Three Rule 110 replay targets">
+            <thead><tr><th scope="col">Updates</th><th scope="col" class="text-end">Time (ns)</th><th scope="col" class="text-end">Peak (KiB)</th></tr></thead>
+            <tbody id="lkwo-grid-case-rows"></tbody>
+          </table>
+        </div>
+      </details>
+      <p class="text-small">Configuration ID <code id="lkwo-grid-identity"></code></p>
+      <nav class="viz-row text-small" id="lkwo-grid-records" aria-label="Public evidence for the selected design"></nav>
+    </div>
+  </section>
+
+  <section id="lkwo-pareto" class="tab-panel" role="tabpanel" aria-labelledby="lkwo-tab-pareto" hidden>
+    <div class="lkwo-stack">
+      <header class="lkwo-tight">
+        <h2>Which designs make a trade-off?</h2>
+        <p>Compare designs from one experiment. A design drops off the Pareto frontier when another uses less of at least one selected resource and no more of the rest.</p>
+      </header>
+      <div class="viz-controls">
+        <label class="form-label" for="lkwo-pareto-cohort">Measured comparison
+          <select id="lkwo-pareto-cohort" class="form-select">
+            <optgroup label="Rule 110 parameter sweep">
+              <option value="wide">Rule 110 · 8 wider designs</option>
+              <option value="first">Rule 110 · first 32 designs</option>
+            </optgroup>
+            <optgroup label="Published comparison records">
+              <option value="mertens">Mertens · 4 implementations</option>
+              <option value="permanent">Permanent · 3 implementations</option>
+              <option value="sha">SHA-256 · 2 implementations</option>
+            </optgroup>
+          </select>
+        </label>
+        <label class="form-label" id="lkwo-objective-label" for="lkwo-objectives">Resources to minimise
+          <select class="form-select" id="lkwo-objectives"></select>
+        </label>
+      </div>
+      <div class="lkwo-tight">
+        <p id="lkwo-pareto-count" aria-live="polite"></p>
+        <label class="form-check">
+          <input type="checkbox" class="form-check-input" id="lkwo-frontier-only">
+          <span class="form-check-label">Show frontier designs only</span>
+        </label>
+        <figure class="lkwo-tight lkwo-figure">
+          <svg id="lkwo-pareto-chart" role="img" aria-labelledby="lkwo-plot-title lkwo-plot-desc"></svg>
+          <figcaption id="lkwo-pareto-legend" class="lkwo-tight text-small">
+            <span class="viz-row"><span><span class="lkwo-key-front" aria-hidden="true">◆</span> Frontier</span><span><span class="lkwo-key-other" aria-hidden="true">●</span> Other design</span><span>◯ Selected design</span></span>
+            <span id="lkwo-plot-reading"></span>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="lkwo-tight">
+        <label class="form-label" for="lkwo-pareto-point">Inspect a design
+          <select class="form-select" id="lkwo-pareto-point"></select>
+        </label>
+        <div class="lkwo-tight" aria-live="polite" aria-atomic="true">
+          <p id="lkwo-point-name"></p>
+          <dl class="lkwo-facts tabular-nums" id="lkwo-point-metrics"></dl>
+          <p id="lkwo-point-status"></p>
+        </div>
+        <div class="viz-row" id="lkwo-point-actions">
+          <button type="button" class="btn" id="lkwo-point-open">Open these parameters</button>
+        </div>
+      </div>
+      <details id="lkwo-pareto-method">
+        <summary class="cursor-interaction">How these costs were measured</summary>
+        <div class="lkwo-detail-body"><p id="lkwo-pareto-scope"></p><dl id="lkwo-point-exact" class="lkwo-facts tabular-nums" aria-label="Exact selected measurements in the recorded units"></dl></div>
+      </details>
+      <nav class="viz-row text-small" id="lkwo-pareto-records" aria-label="Sources for the selected comparison"></nav>
+    </div>
+  </section>
+
+  <footer class="reading">
+    <nav class="viz-row text-small" aria-label="Technical reading">
+      <a href="https://github.com/CheyLoveday/lean-proof-optimisation/blob/main/THEOREMS.md">Theorem index</a>
+      <a href="https://github.com/CheyLoveday/lean-proof-optimisation/blob/main/REPRODUCIBILITY.md">Verification</a>
+      <a href="https://github.com/CheyLoveday/lean-proof-optimisation/blob/main/CONTRIBUTIONS.md">Upstream contributions</a>
+      <a href="https://github.com/CheyLoveday/lean-proof-optimisation/tree/main/talks">Speaker scripts</a>
+      <a href="https://github.com/CheyLoveday/lean-proof-optimisation/blob/main/NOTICE.md">Attribution and rights</a>
+    </nav>
+  </footer>
+</main>
+</body>
+</html>

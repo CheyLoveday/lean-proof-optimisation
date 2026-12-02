@@ -1,0 +1,72 @@
+#lkwo-research {
+  --lk-gap: 1rem;
+  --lk-half: calc(var(--lk-gap) * .5);
+  container-type: inline-size;
+}
+#lkwo-research.lkwo-stack, #lkwo-research .lkwo-stack {
+  display: grid;
+  gap: var(--lk-gap);
+  min-width: 0;
+}
+#lkwo-research .lkwo-tight { display: grid; gap: var(--lk-half); min-width: 0; }
+#lkwo-research [hidden] { display: none; }
+#lkwo-research summary { width: fit-content; font-weight: 500; }
+#lkwo-research .lkwo-detail-body { display: grid; gap: var(--lk-half); padding-block-start: var(--lk-half); }
+#lkwo-research .lkwo-detail-body > button { justify-self: start; }
+#lkwo-research .lkwo-detail-body ol { margin: 0; padding-inline-start: 1.5em; }
+#lkwo-research .lkwo-detail-body li + li { margin-block-start: var(--lk-half); }
+#lkwo-research .lkwo-sites { display: grid; gap: 1px; }
+#lkwo-research .lkwo-sites > span, #lkwo-research .lkwo-sites > s { text-align: center; padding-block: .3em; }
+#lkwo-research .lkwo-sites > span { background: color-mix(in srgb, var(--viz-series-1) 22%, var(--background)); }
+#lkwo-research .lkwo-sites > s { color: var(--muted-foreground); }
+#lkwo-research .lkwo-ring-head, #lkwo-research .lkwo-scrub {
+  display: flex;
+  align-items: end;
+  column-gap: calc(var(--lk-gap) * 1.6);
+  row-gap: var(--lk-half);
+  flex-wrap: wrap;
+}
+#lkwo-research .lkwo-ring-head > label { flex: 0 1 auto; }
+#lkwo-research .lkwo-scrub > label { flex: 1 1 200px; }
+#lkwo-research .lkwo-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--lk-half) calc(var(--lk-gap) * 1.6);
+  margin: 0;
+}
+#lkwo-research dl div, #lkwo-research .lkwo-facts div { min-width: 0; }
+#lkwo-research .lkwo-facts dt, #lkwo-research .lkwo-method dt { color: var(--foreground); }
+#lkwo-research dd, #lkwo-research figure, #lkwo-research dl { margin: 0; }
+#lkwo-research .lkwo-facts dd, #lkwo-research .lkwo-delta { font-weight: 500; }
+#lkwo-research .lkwo-figure { width: 100%; }
+#lkwo-matrix { display: block; width: 100%; overflow: visible; color: var(--foreground); }
+#lkwo-matrix text { fill: currentColor; font-family: inherit; font-variant-numeric: tabular-nums; }
+#lkwo-matrix .lkwo-locus { fill: color-mix(in srgb, var(--foreground) 78%, var(--background)); }
+#lkwo-matrix .lkwo-zero { fill: color-mix(in srgb, var(--foreground) 6%, var(--background)); }
+#lkwo-matrix .lkwo-one { fill: color-mix(in srgb, var(--viz-series-1) 37%, var(--background)); }
+#lkwo-matrix .lkwo-picker { fill: var(--foreground); }
+#lkwo-matrix .lkwo-cell-mark { stroke: var(--foreground); stroke-width: 1.75; stroke-linecap: round; }
+#lkwo-research .lkwo-measures { display: grid; gap: var(--lk-gap); }
+#lkwo-research .lkwo-measure { display: grid; gap: calc(var(--lk-gap) * .2); }
+#lkwo-research .lkwo-measure dt { display: flex; align-items: baseline; flex-wrap: wrap; gap: .2em .8em; }
+#lkwo-research .lkwo-measure dd { display: flex; flex-wrap: wrap; gap: .1em .65em; }
+#lkwo-research .lkwo-number { white-space: nowrap; }
+#lkwo-research .lkwo-method { display: grid; gap: var(--lk-gap); }
+#lkwo-research .lkwo-method div { display: grid; gap: calc(var(--lk-gap) * .25); }
+#lkwo-pareto-chart { display: block; width: 100%; height: 245px; color: var(--foreground); }
+#lkwo-pareto-chart text { fill: currentColor; font-family: inherit; font-variant-numeric: tabular-nums; }
+#lkwo-pareto-chart .lkwo-gridline { stroke: var(--border); stroke-width: 1; }
+#lkwo-pareto-chart .lkwo-stair { fill: none; stroke: var(--viz-series-1); stroke-width: 1.5; pointer-events: none; }
+#lkwo-pareto-chart .lkwo-front-mark { fill: var(--viz-series-1); }
+#lkwo-pareto-chart .lkwo-other-mark { fill: var(--muted-foreground); }
+#lkwo-research .lkwo-key-front { color: var(--viz-series-1); }
+#lkwo-research .lkwo-key-other { color: var(--muted-foreground); }
+#lkwo-pareto-chart .lkwo-selected-ring { fill: none; stroke: currentColor; stroke-width: 1.5; pointer-events: none; }
+#lkwo-research hr { margin: 0; }
+@media (pointer: coarse) {
+  #lkwo-research summary, #lkwo-research nav a { min-block-size: 44px; align-content: center; }
+}
+@container (max-width: 420px) {
+  #lkwo-research .lkwo-ring-head { align-items: start; }
+  #lkwo-research .lkwo-facts { column-gap: var(--lk-gap); }
+}

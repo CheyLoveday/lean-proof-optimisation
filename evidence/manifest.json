@@ -44,12 +44,12 @@
       "sha256": "b7ecc012b53f5255139068b0f32146dbe10d31bafea4a1480412cfedf6010b48"
     },
     {
-      "bytes": 4758,
+      "bytes": 5099,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "README.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "653c09c8ce20dbe398509b3f3b516198a8d56209f03d219a44ca20c835588502"
+      "sha256": "3cf5c9da39909ac2ba3795776e3d96947251a87901e948156e2dd807f69da2c3"
     },
     {
       "bytes": 5005,
@@ -58,6 +58,14 @@
       "path": "REPRODUCIBILITY.md",
       "role": "mathematical explanation and reader guidance",
       "sha256": "af8ce8d7b92aaae3ccf60b0054f73d81029a2ab0c02a3af04c53a5c557a5d5fa"
+    },
+    {
+      "bytes": 4464,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "RESULTS.md",
+      "role": "historical results and reader routes",
+      "sha256": "9dc7950c6e1d2c38d22c5ed34ffa54b04b834216144cc7b70565b622f8c0098a"
     },
     {
       "bytes": 13863,
@@ -82,6 +90,78 @@
       "path": "case-studies/mertens/README.md",
       "role": "mathematical explanation and reader guidance",
       "sha256": "d2c1a43d8d5855d1d55b507c495b8a99bc5944b3ea0af6cb1e4a7d3bbe6625f4"
+    },
+    {
+      "bytes": 0,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/.nojekyll",
+      "role": "GitHub Pages publishing configuration",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 7065,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/INTERACTIVE-EVIDENCE.md",
+      "role": "interactive evidence scope and regeneration instructions",
+      "sha256": "f8008aa6605d18ea3e178ab3ed5213264b30d80c49853e7b153f8b1b0b9e04be"
+    },
+    {
+      "bytes": 186,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/assets/chevron-dark.svg",
+      "role": "dark-mode select control icon",
+      "sha256": "30c20cd95d8c953b8865ccd4ecc7bd2f9cdf6683078dca50ebe00335d267b4e6"
+    },
+    {
+      "bytes": 186,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/assets/chevron.svg",
+      "role": "light-mode select control icon",
+      "sha256": "cadd880ee9bbb59946c3c54e46c8b1f97f2787d0aef1131b3f7bea3547b79914"
+    },
+    {
+      "bytes": 4790,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/assets/overview.css",
+      "role": "interactive overview stylesheet",
+      "sha256": "e8133977af211cc95a871300a5e76acd6c5125e7628295f973b7794772344beb"
+    },
+    {
+      "bytes": 77552,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/assets/overview.js",
+      "role": "interactive overview logic and data views",
+      "sha256": "d70e3bb86633c5eed7402bc13f15a8db0ecaf0b05f7849eee20bd62812aa8aa1"
+    },
+    {
+      "bytes": 4160,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/assets/panels.css",
+      "role": "interactive feature stylesheet",
+      "sha256": "e48bdf1029e51b7fefbbe234afb8003f4b6e864959af432f2389a3e0f3b87671"
+    },
+    {
+      "bytes": 275406,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/data/interactive.json",
+      "role": "derived sweep grid, recorded replay samples and resource vectors",
+      "sha256": "04574a855aacc7b42fc681ff6f0abc074622a9167604fff268ea216ebb3f2c81"
+    },
+    {
+      "bytes": 20832,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/index.html",
+      "role": "editable interactive overview",
+      "sha256": "e5ec2d9a943d71663d23ad53963b194fa2c55cf9730c4cc99fbd4e3ea2328878"
     },
     {
       "bytes": 6433,
@@ -4337,6 +4417,14 @@
       "path": "verification/SECOND-PASS.md",
       "role": "verification and reproducibility artefact",
       "sha256": "bbfad7433b4fee8eb155027f558d223fdbf67cc7ea07d90db0333d3bb51ef7fc"
+    },
+    {
+      "bytes": 11081,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/extract_interactive_sweep.py",
+      "role": "source-pinned sweep evidence extraction",
+      "sha256": "3bb28394ea96a55d5c0fd26dcae1f166204d1d9015fb5fbe81fec51805912fe2"
     },
     {
       "bytes": 4132,

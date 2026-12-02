@@ -1,5 +1,7 @@
 # Measured optimisation and adverse results
 
+[Explore the measured Pareto frontiers](https://cheyloveday.github.io/lean-proof-optimisation/#pareto) · [Rule 110 parameter-sweep data and measurement scope](docs/INTERACTIVE-EVIDENCE.md)
+
 Every row is scoped to the stated input, cohort, instrument and summary statistic. The first six rows are separate historical study blocks rather than entries in a common ranking.
 
 | Intervention | Historical result | Boundary and evidence |

@@ -6,6 +6,8 @@ Flip site zero of the repeating `1110` background on a Rule 110 ring. At every w
 
 The Lean Kernel Workbench follows the same question through arithmetic, combinatorics and proof engineering. Which information suffices to prove the result, and what work can the implementation then eliminate?
 
+[**Open the interactive overview**](https://cheyloveday.github.io/lean-proof-optimisation/) · [Parameter explorer](https://cheyloveday.github.io/lean-proof-optimisation/#explorer) · [Pareto comparisons](https://cheyloveday.github.io/lean-proof-optimisation/#pareto) · [Overdog write-up](https://overdog.ai/work/lean-proof-optimisation/)
+
 ## Mathematical results
 
 - **Sharp influence and extinction.** At every depth on the infinite Rule 110 lattice, the input cone has left radius `ceil(2t/3)` and right radius `t`. Both endpoints are necessary. A single flip survives two steps for every infinite row. The bound lifts to the locked 256-cell dynamics, where an explicit pair coalesces at step three.
