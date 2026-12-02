@@ -23,7 +23,7 @@ Write $D_t$ for the sites where $X_t$ differs from $B_t$. The following table us
 | 4 | 3 | $\{-3,-2,-1,1,3\}$ | $\{-3\}$ | $\varnothing$ |
 | 5 | 1 | $\{1,3,4\}$ | $\{3,4\}$ | $\{3\}$ |
 
-To verify the defect columns, start from $D_0=\{0\}$. Away from the radius-one expansion of $D_t$, the three input bits all equal the background, so the output equals $B_{t+1}$. With $a=\min D_t$ and $b=\max D_t$, evaluate the outputs on $[a-1,b+1]$. At each site $i$ in that interval the inputs are $B_t(j)\oplus [j\in D_t]$ for $j=i-1,i,i+1$. For example, at time two the defect at site one changes the inputs at output site zero from `011` to `110`, which has the same output. At output site minus one the inputs change from `101` to `111`, which changes the output from one to zero. The following strings give the full local output calculation in increasing site order.
+To verify the defect columns, start from $D_0=\{0\}$. Away from the radius-one expansion of $D_t$, the three input bits all equal the background, so the output equals $B_{t+1}$. With $a=\min D_t$ and $b=\max D_t$, evaluate the outputs on $[a-1,b+1]$. At each site $i$ in that interval the inputs are $B_t(j)\oplus [j\in D_t]$ for $j=i-1,i,i+1$. At time two the changes at sites minus one and one turn the neighbourhood of output site zero from `011` into `110`. Both triples produce one. At output site minus one the inputs change from `101` to `111`, which changes the output from one to zero. The following strings give the full local output calculation in increasing site order.
 
 | Transition | Output interval | Output on the background | Output on the pulse row |
 | --- | --- | --- | --- |
@@ -47,7 +47,21 @@ $$
 2. **Measure the order of the displacement.** The only `000` start of $W$ is at site one. The only such start of $\tau_{2q}W$ is at site $1+2q$. The two rows can be equal only if $N\mid 2q$, and that condition also makes the translation the identity. Since $N=4m$, the smallest positive such $q$ is $2m$. The least period of $W$ is $3(2m)=6m$.
 3. **Exclude the prefix.** Every row from time two onwards is in one of the three translated phases and hence has at least one cyclic `00` start. The row at time one has none. It cannot be on that cycle. If the row at time zero were recurrent, its image at time one would also be recurrent by determinism, contradicting the exclusion. This proves exact preperiod two.
 
-For a different translation-equivariant update, the same proof applies once three facts are available. Find a state $W$ with $F^kW=\tau_sW$, distinguish $W$ from the other $k-1$ temporal phases up to translation, and identify the translations that fix $W$. With a unique cyclic marker, the last condition is $N\mid qs$, giving least period $kN/\gcd(N,s)$. An invariant excluding all rows before the cycle entry gives the preperiod.
+## Rows with spatial symmetry
+
+On an indexed ring of positive width $N$, let $d$ be the least positive shift in cells that fixes a row $W$. Suppose $F$ commutes with rotations, $F^kW=\tau_sW$ for $k>0$ and an integer shift $s$, and each phase $F^rW$ with $0<r<k$ is distinguishable from $W$ up to rotation. Then the least positive return time of $W$ is
+
+$$
+\frac{k d}{\gcd(d,|s|)}.
+$$
+
+**Proof.** A shift by $N$ fixes $W$, so $d$ exists. The shifts fixing $W$ are exactly the multiples of $d$. Indeed, for any such shift $a$, divide $a$ by $d$ with remainder $0\le b<d$. Undoing the whole shifts by $d$ shows that $b$ also fixes $W$. Minimality of $d$ gives $b=0$.
+
+Write a return time as $kq+r$ with $0\le r<k$. Commutation and displacement give $F^{kq+r}W=\tau_{qs}F^rW$. The phase hypothesis forces $r=0$. The row returns after $q$ blocks precisely when $d\mid qs$. Put $g=\gcd(d,|s|)$. Since $d/g$ and $s/g$ are coprime, this is equivalent to $d/g\mid q$. The first positive block count is $d/g$, also when $s=0$. The checked Lean lemma uses the least return under the spatial shift as a premise. This arithmetic deduction identifies that premise for a cyclic word. The separate Rule 110 proof verifies it at $d=4m$, $k=3$, $s=2$ and excludes both transient rows. [Generic Lean inference](second-pass/DisplacementPeriod.lean#L53-L68) · [Rule 110 instantiation](all-widths/Rule110AllWidths.lean#L167-L175)
+
+**Worked rotation.** Rotate a twelve-cell word two places per tick. The single mark in `100000000000` has spatial period twelve and first returns in six ticks. The three equally spaced marks in `100010001000` have spatial period four and return in two. In code, find the first positive occurrence of the word inside two concatenated copies. Its offset is $d$, since a width-$N$ window at offset $a$ reads the cyclic word starting at $a$. One substring search and a greatest common divisor give the first spatial return. Run `python3 theorems/rule110/rotation_example.py` from the repository root for the two examples and finite checks against direct rotation. [Executable example](rotation_example.py)
+
+The phase hypothesis has content even for rotations. With one mark on three cells take $F=\tau_1$. Two ticks certainly give a shift of two. Counting only two-tick blocks gives a return at six ticks, while the actual first return is three. The intermediate phase is a rotation of the starting row.
 
 ## The two small rings
 

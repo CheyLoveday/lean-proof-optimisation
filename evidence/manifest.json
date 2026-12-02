@@ -4232,12 +4232,12 @@
       "sha256": "1ca8422a9716aa1209dac99aa29e2c3f82a8f4c4308056a2ed76c0d21c0b5638"
     },
     {
-      "bytes": 9528,
+      "bytes": 11515,
       "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/rule110/RING-WIDTHS.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "4425cec060e3a6200eb5e1390c49b18f72ebdbec40ca580089182d7dd9523a02"
+      "sha256": "5d2d41a9f09a18eba9e09bef1518e9edd31677c3e7cb38711c4d4e2d3811cf43"
     },
     {
       "bytes": 7978,
@@ -4262,6 +4262,14 @@
       "path": "theorems/rule110/all-widths/Rule110PulsePhases.lean",
       "role": "Lean theorem source",
       "sha256": "bd42b22586f4769ad2c6c887e7dc3f54712e3e045c8c0a0eb190df78506965d0"
+    },
+    {
+      "bytes": 1553,
+      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "theorems/rule110/rotation_example.py",
+      "role": "executable mathematical example and finite controls",
+      "sha256": "9fbb831b4844dfe028bbcc803951c23c0294a3d7d4c20ba343fc311fa6c5e180"
     },
     {
       "bytes": 4127,
