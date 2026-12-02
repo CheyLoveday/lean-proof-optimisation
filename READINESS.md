@@ -1,8 +1,8 @@
-# Theorem-first publication readiness
+# Theorem-first publication review
 
-**Technical review complete. Public release awaits the owner decisions below.**
+**The owner cleared the theorem-first portfolio for public release on 2 December 2026.** The existing rights reservation covers original Workbench material, and the included upstream licences retain their own scope.
 
-The review candidate starts from Workbench consolidation commit
+This edition starts from Workbench consolidation commit
 `3a2850cd2bb9408623e11089f120c19f58b46844`. It retains the prior private
 snapshot's measurements and exact sources and puts mathematical results first.
 The [selection matrix](SELECTION.md) identifies the claims promoted for review,
@@ -10,9 +10,9 @@ their exact domains and the material held below the headline.
 
 ## Second-pass outcomes
 
-The 1,540-row theorem registry includes the eleven newly checked Lean declarations, the ordinary Rule 110 classification and the recovered Legendre recurrence. The theorem guide starts from mathematical questions. Six worked strategies connect existing proofs to new examples with separately accessible solutions. Both independent proof reviews passed. The prime window extends Mertens cancellation to every prime. The travelling-defect proof gives preperiod two and least period $6m$ at every width $4m\ge12$, with exact exceptions at widths 4 and 8.
+The second pass brought the theorem registry to 1,540 rows, including eleven newly checked Lean declarations, the ordinary Rule 110 classification and the recovered Legendre recurrence. The theorem guide starts from mathematical questions. Six worked strategies connect existing proofs to new examples with separately accessible solutions. Both independent proof reviews passed. The prime window extends Mertens cancellation to every prime. The travelling-defect proof gives preperiod two and least period $6m$ at every width $4m\ge12$, with exact exceptions at widths 4 and 8.
 
-The second-pass verification record gives the Lean coverage, reader-test observations and the all-width formalisation. The eight-family review records specific promotions and known limits, including an ordinary Legendre survivor-count argument backed by an exact private historical source. Public-release authorisation and the final rights decision remain open. [Theorem guide](THEOREMS.md#find-a-theorem-by-question) · [Strategies](methodology/STRATEGIES.md) · [Selection audit](SELECTION.md#second-pass-theorem-selection) · [Verification](verification/SECOND-PASS.md)
+The second-pass verification record gives the Lean coverage, reader-test observations and the all-width formalisation. The eight-family review records specific promotions and known limits, including an ordinary Legendre survivor-count argument backed by an exact private historical source. [Theorem guide](THEOREMS.md#find-a-theorem-by-question) · [Strategies](methodology/STRATEGIES.md) · [Selection audit](SELECTION.md#second-pass-theorem-selection) · [Verification](verification/SECOND-PASS.md)
 
 All eleven selected second-pass Lean roots passed odProof on Modal. They cover Mertens cancellation, the two exceptional widths, generic displacement, and the width-parametric cycle under the frozen Rule 110 update. [Observed runs and proof scope](verification/SECOND-PASS.md)
 
@@ -28,11 +28,19 @@ All eleven selected second-pass Lean roots passed odProof on Modal. They cover M
 
 ## Owner sign-off before public visibility
 
-1. **Release scope and redistribution.** Approve the theorem-first portfolio as the first public snapshot in place of the earlier three-case selection. It includes the eight problem families, original Workbench and contest candidates, exports containing their proofs, platform-derived measurements and historical provenance. Confirm the authors' and platform's applicable redistribution terms for those materials. The included upstream licences cover the attributed upstream content. [Selection](SELECTION.md) · [Attribution and licences](NOTICE.md)
-2. **Reuse terms.** Choose the licence or rights reservation for Workbench-owned code, proofs, prose, figures and data. The current notices reserve rights on the original material while retaining the upstream terms.
-3. **GitHub exposure and release action.** Approve the exact reviewed commit for promotion to `main`, then explicitly authorise public visibility. The current default branch serves the earlier snapshot. A visibility change exposes the repository's branches, reachable history and existing issues. This includes seven issue bodies that record earlier publication plans. Issue #1 names and links the private Workbench donor. A narrower release requires a public snapshot and history limited to cleared material. [GitHub visibility behaviour](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)
+1. **Release scope and redistribution.** The owner approved the theorem-first portfolio and confirmed public redistribution of the included contest submissions, proof exports and Open Math OS records. The release includes eight problem families and the source-linked talk scripts. [Selection](SELECTION.md) · [Attribution and licences](NOTICE.md)
+2. **Reuse terms.** The owner selected the existing rights reservation for original Workbench code, proofs, prose, figures and data. Upstream licence terms apply to their attributed content.
+3. **GitHub exposure and release action.** The owner authorised staging on the private review branch, promoting the reviewed revision to `main` and making the repository public with both branches, their reachable history and all seven existing issues visible. Issue #1 identifies the private research donor. [GitHub visibility behaviour](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)
 
 The research limits below remain attached to their individual claims. They are part of the release's stated scope.
+
+## Public-edition mathematics and scripts
+
+The public edition adds one ordinary mathematical corollary to the 1,540-row second-pass registry. It computes the least temporal return from a row's least spatial period, a verified displacement and exclusion of the intervening phases. The generic Lean inference and the specific all-width Rule 110 theorem retain their separate hosted receipts. The GCD calculation is an ordinary proof. The worked program reproduced the two twelve-cell examples and passed 7,682 finite comparisons against direct rotation. [Corollary and code](theorems/rule110/RING-WIDTHS.md#rows-with-spatial-symmetry) · [Claim crosswalk](verification/CLAIM-CROSSWALK.md)
+
+Two independent agent reviews checked the mathematical and empirical content of all eight speaker manuscripts against the retained evidence. The mathematical review confirmed the shift-order calculation and the two-neighbour correction in the local Rule 110 example. The evidence review recomputed the Mertens, Permanent, prime-counting and SHA-256 observations and checked the displayed Lean excerpts. The final text specifies the single flip on the infinite line, the successor-window Mertens implementation and the offsets in the period-thirty prime-counting proof. Speaking times are estimates that allow for the figures and the audience exercise. [Six short scripts](talks/README.md) · [Six-minute script](talks/six-minutes.md) · [Eighteen-minute script](talks/eighteen-minutes.md)
+
+The edition passed 286 checksums. Two Markdown parsers resolved 869 relative destinations across 54 documents. The Mertens and Rule 110 finite controls reproduced their retained output byte for byte. The historical correctness exports, measurement records, figures, Lean sources and hosted verification manifests match the private candidate reviewed on 2 December.
 
 ## Research qualifications
 
@@ -61,5 +69,5 @@ separately. The independent review checked mathematical domains, reproduced
 the headline arithmetic, rendered charts and verified the upstream DZQ source
 matching. The separate formal-run receipts record which checker gates ran.
 
-The prior private snapshot is preserved in Git history and through the retained
-evidence metadata. The repository is a research portfolio under review.
+The earlier snapshot is preserved in Git history and through the retained
+evidence metadata.

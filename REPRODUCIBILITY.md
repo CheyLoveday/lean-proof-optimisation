@@ -41,6 +41,16 @@ The replay plans identify the exact Lean modules, toolchain and named declaratio
 
 The second pass provides source-bound finite controls for Mertens and the Rule 110 pulse with independent proof and reader review. [Second-pass reproduction commands and verification](verification/SECOND-PASS.md)
 
+## Run the spatial-period example
+
+The twelve-cell rotation exercise needs Python 3 and its standard library. From the repository root run
+
+```sh
+python3 theorems/rule110/rotation_example.py
+```
+
+The single mark returns in six ticks and the three equally spaced marks return in two. The program also compares its formula with direct rotation on every binary word of widths 1 through 8 and every signed shift from minus the width to the width, for 7,682 finite comparisons. The general proof supplies the extension to arbitrary positive widths. [Mathematical deduction](theorems/rule110/RING-WIDTHS.md#rows-with-spatial-symmetry) · [Executable example](theorems/rule110/rotation_example.py)
+
 ## Corpus search and provenance
 
 The [whole-history lexical index](evidence/corpus-lean-declaration-index.jsonl)

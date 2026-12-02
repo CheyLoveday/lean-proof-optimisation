@@ -2,7 +2,7 @@
 
 Generated reading copy. Edit the [theorem registry](../evidence/theorem-registry.jsonl).
 
-Registry SHA-256 `efb72ea55fe5577c79b1798aeb65878541b209ab1555e4c54e45a0247449f6d6`.
+Registry SHA-256 `b47ebd93f71f1b962fc7993b3652c4decd0804f100f6ca3ee468907e297f74ec`.
 Generate with `python3 verification/registry_crosswalk.py` from the repository root.
 
 The [theorem overview](../THEOREMS.md) explains domains and bridges. Each
@@ -293,6 +293,7 @@ The 1,290 discovery-only snapshots remain in the machine registry.
 | `rule110.pulse-phase-update` | `Workbench.Rule110AllWidths.phase_update` | FORMALISED | [Inspect](../theorems/rule110/all-widths/Rule110PulsePhases.lean#L122) |
 | `rule110.pulse-phase-markers` | `Workbench.Rule110AllWidths.phase_words` | FORMALISED | [Inspect](../theorems/rule110/all-widths/Rule110PulsePhases.lean#L182) |
 | `rule110.ring-width-ge12-exact-cycle` | `Workbench.Rule110AllWidths.exact_cycle` | FORMALISED | [Inspect](../theorems/rule110/all-widths/Rule110AllWidths.lean#L153) |
+| `cyclic.least-return-spatial-period` | Ordinary argument or finite certificate | PROVED | [Inspect](../theorems/rule110/RING-WIDTHS.md) |
 
 ## SHA-256
 

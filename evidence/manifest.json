@@ -13,7 +13,7 @@
   "entries": [
     {
       "bytes": 2685,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "LIMITATIONS.md",
       "role": "mathematical explanation and reader guidance",
@@ -21,63 +21,63 @@
     },
     {
       "bytes": 3754,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "METHODOLOGY.md",
       "role": "mathematical explanation and reader guidance",
       "sha256": "13044215cb971dfc59ca935eb78da50064fa275580faf8361f2a33447b7bff7a"
     },
     {
-      "bytes": 3026,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "bytes": 3193,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "NOTICE.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "a63c7811ee22f552d3625a495319345c374593d8d678d5c31a5d6508bf2d7d9b"
+      "sha256": "401941559c7c02bed89e74b4fb86e4bc00bb8b57020d8c02495eadb6a78a4b51"
     },
     {
-      "bytes": 8075,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "bytes": 9509,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "READINESS.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "4db2fbdf1d22266d702a01b9fb7a354ef37399a8e966ed5c7c4606d3c5c30286"
+      "sha256": "b7ecc012b53f5255139068b0f32146dbe10d31bafea4a1480412cfedf6010b48"
     },
     {
-      "bytes": 3875,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "bytes": 4758,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "README.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "afd2d2176723bd0b5609f253d1e6694e0338fd680d3dcb75cfc0d8dc20174c9b"
+      "sha256": "653c09c8ce20dbe398509b3f3b516198a8d56209f03d219a44ca20c835588502"
     },
     {
-      "bytes": 4313,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "bytes": 5005,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "REPRODUCIBILITY.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "4e5a36866f659bf88a9694569ca6275fb7e8b1fd13195ec2e04fcca359fbc17a"
+      "sha256": "af8ce8d7b92aaae3ccf60b0054f73d81029a2ab0c02a3af04c53a5c557a5d5fa"
     },
     {
-      "bytes": 13309,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "bytes": 13863,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "SELECTION.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "7d1bd25a60cb98d7424357a8cfc03a16943ddd10d5b62412472c0cdcaaff6568"
+      "sha256": "ac0df2fc3bee5ce9fa4b58c083faf238a0740b12f17c30fd3e5ad5f795ba6858"
     },
     {
-      "bytes": 5494,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "bytes": 5950,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "THEOREMS.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "63e87d5feca63f2c23d39db719d037e8c2ba2df909440dddd4f1aff57f8f4b4e"
+      "sha256": "1584d4466d78fd5e4e78de1b8a45802a4faa5921d0f4441af550d9b9f109960c"
     },
     {
       "bytes": 2970,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "case-studies/mertens/README.md",
       "role": "mathematical explanation and reader guidance",
@@ -85,7 +85,7 @@
     },
     {
       "bytes": 6433,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/EXPERIMENT-SCOPE.md",
       "role": "registry or evidence document",
@@ -93,7 +93,7 @@
     },
     {
       "bytes": 2179,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/contribution-registry.jsonl",
       "role": "registry or evidence document",
@@ -105,7 +105,7 @@
     },
     {
       "bytes": 134,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/corpus-lean-declaration-coverage.json",
       "role": "registry or evidence document",
@@ -116,7 +116,7 @@
     },
     {
       "bytes": 877853,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/corpus-lean-declaration-index.jsonl",
       "role": "registry or evidence document",
@@ -127,7 +127,7 @@
     },
     {
       "bytes": 3538,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/corpus-refs.tsv",
       "role": "registry or evidence document",
@@ -135,7 +135,7 @@
     },
     {
       "bytes": 424593,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/experiment-registry.jsonl",
       "role": "registry or evidence document",
@@ -388,7 +388,7 @@
     },
     {
       "bytes": 1424,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -404,7 +404,7 @@
     },
     {
       "bytes": 8700,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/measurements/recovered/candidate-lineage-coverage.json",
       "role": "registry or evidence document",
@@ -412,7 +412,7 @@
     },
     {
       "bytes": 38927,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -590,7 +590,7 @@
     },
     {
       "bytes": 4046,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/measurements/recovered/permanent-dependency-paths.json",
       "role": "registry or evidence document",
@@ -598,7 +598,7 @@
     },
     {
       "bytes": 29039,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -908,7 +908,7 @@
     },
     {
       "bytes": 4356,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -924,7 +924,7 @@
     },
     {
       "bytes": 1275,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -940,7 +940,7 @@
     },
     {
       "bytes": 1280,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -956,7 +956,7 @@
     },
     {
       "bytes": 23107,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -972,7 +972,7 @@
     },
     {
       "bytes": 23143,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -988,7 +988,7 @@
     },
     {
       "bytes": 5310,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1004,7 +1004,7 @@
     },
     {
       "bytes": 23151,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1020,7 +1020,7 @@
     },
     {
       "bytes": 23611,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1036,7 +1036,7 @@
     },
     {
       "bytes": 76881,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1052,7 +1052,7 @@
     },
     {
       "bytes": 76649,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1068,7 +1068,7 @@
     },
     {
       "bytes": 65954,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1084,7 +1084,7 @@
     },
     {
       "bytes": 87668,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1100,7 +1100,7 @@
     },
     {
       "bytes": 55564,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1116,7 +1116,7 @@
     },
     {
       "bytes": 74112,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1132,7 +1132,7 @@
     },
     {
       "bytes": 55220,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1148,7 +1148,7 @@
     },
     {
       "bytes": 23129,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1164,7 +1164,7 @@
     },
     {
       "bytes": 2942,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1180,7 +1180,7 @@
     },
     {
       "bytes": 65281,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1196,7 +1196,7 @@
     },
     {
       "bytes": 97738,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1212,7 +1212,7 @@
     },
     {
       "bytes": 86360,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1228,7 +1228,7 @@
     },
     {
       "bytes": 16617,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1244,7 +1244,7 @@
     },
     {
       "bytes": 408579,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1302,7 +1302,7 @@
     },
     {
       "bytes": 2352,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1324,7 +1324,7 @@
     },
     {
       "bytes": 5028,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "origins": [
         {
@@ -1364,7 +1364,7 @@
     },
     {
       "bytes": 3006,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/measurements/recovered/r110-practice/028.json",
       "role": "registry or evidence document",
@@ -1372,7 +1372,7 @@
     },
     {
       "bytes": 2153,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/measurements/recovered/r110-practice/032.json",
       "role": "registry or evidence document",
@@ -1380,7 +1380,7 @@
     },
     {
       "bytes": 2024,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/measurements/recovered/r110-practice/1380.json",
       "role": "registry or evidence document",
@@ -1388,7 +1388,7 @@
     },
     {
       "bytes": 2612,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/measurements/recovered/r110-practice/1393.json",
       "role": "registry or evidence document",
@@ -1396,7 +1396,7 @@
     },
     {
       "bytes": 1148,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/measurements/recovered/r110-practice/source-transcript.txt",
       "role": "registry or evidence document",
@@ -1615,7 +1615,7 @@
     },
     {
       "bytes": 332729,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -1632,7 +1632,7 @@
     },
     {
       "bytes": 347847,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -1649,7 +1649,7 @@
     },
     {
       "bytes": 382018,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -1666,7 +1666,7 @@
     },
     {
       "bytes": 437388,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -1683,7 +1683,7 @@
     },
     {
       "bytes": 505866,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -1700,7 +1700,7 @@
     },
     {
       "bytes": 565088,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -1717,7 +1717,7 @@
     },
     {
       "bytes": 549153,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/sources/rule110-experiments/halo4/Submission.lean",
       "role": "Lean source or locked specification",
@@ -1996,12 +1996,12 @@
       "sha256": "13282934fc9ce2ce5bc805308002efc789b70b4688a25d0e3c19cbefd0befaad"
     },
     {
-      "bytes": 1935159,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "bytes": 1935387,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/theorem-registry.jsonl",
       "role": "registry or evidence document",
-      "sha256": "efb72ea55fe5577c79b1798aeb65878541b209ab1555e4c54e45a0247449f6d6",
+      "sha256": "b47ebd93f71f1b962fc7993b3652c4decd0804f100f6ca3ee468907e297f74ec",
       "source_records": [
         "evidence/corpus-lean-declaration-coverage.json",
         "evidence/verification/rule110/reader-audit.md",
@@ -2010,7 +2010,7 @@
     },
     {
       "bytes": 6274,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2027,7 +2027,7 @@
     },
     {
       "bytes": 6081,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2044,7 +2044,7 @@
     },
     {
       "bytes": 2001,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2061,7 +2061,7 @@
     },
     {
       "bytes": 5677,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2078,7 +2078,7 @@
     },
     {
       "bytes": 3137,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2095,7 +2095,7 @@
     },
     {
       "bytes": 7173,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2112,7 +2112,7 @@
     },
     {
       "bytes": 4909,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2129,7 +2129,7 @@
     },
     {
       "bytes": 7036,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2146,7 +2146,7 @@
     },
     {
       "bytes": 7614,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2163,7 +2163,7 @@
     },
     {
       "bytes": 5013,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2180,7 +2180,7 @@
     },
     {
       "bytes": 7014,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2197,7 +2197,7 @@
     },
     {
       "bytes": 3104,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2214,7 +2214,7 @@
     },
     {
       "bytes": 14455,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2231,7 +2231,7 @@
     },
     {
       "bytes": 11257,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2248,7 +2248,7 @@
     },
     {
       "bytes": 3852,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2265,7 +2265,7 @@
     },
     {
       "bytes": 6971,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2282,7 +2282,7 @@
     },
     {
       "bytes": 2712,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2299,7 +2299,7 @@
     },
     {
       "bytes": 659,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2316,7 +2316,7 @@
     },
     {
       "bytes": 10501,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2333,7 +2333,7 @@
     },
     {
       "bytes": 14936,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2350,7 +2350,7 @@
     },
     {
       "bytes": 1220,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2367,7 +2367,7 @@
     },
     {
       "bytes": 15330,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2384,7 +2384,7 @@
     },
     {
       "bytes": 12064,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2401,7 +2401,7 @@
     },
     {
       "bytes": 5075,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2418,7 +2418,7 @@
     },
     {
       "bytes": 28419,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2435,7 +2435,7 @@
     },
     {
       "bytes": 47326,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2452,7 +2452,7 @@
     },
     {
       "bytes": 205882,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2469,7 +2469,7 @@
     },
     {
       "bytes": 2733,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2486,7 +2486,7 @@
     },
     {
       "bytes": 2739,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2503,7 +2503,7 @@
     },
     {
       "bytes": 8540,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2520,7 +2520,7 @@
     },
     {
       "bytes": 8655,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2537,7 +2537,7 @@
     },
     {
       "bytes": 819,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2554,7 +2554,7 @@
     },
     {
       "bytes": 3997,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2571,7 +2571,7 @@
     },
     {
       "bytes": 5927,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2588,7 +2588,7 @@
     },
     {
       "bytes": 5920,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2605,7 +2605,7 @@
     },
     {
       "bytes": 258,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2622,7 +2622,7 @@
     },
     {
       "bytes": 4671,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2639,7 +2639,7 @@
     },
     {
       "bytes": 2067,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2656,7 +2656,7 @@
     },
     {
       "bytes": 2938,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2673,7 +2673,7 @@
     },
     {
       "bytes": 7097,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2690,7 +2690,7 @@
     },
     {
       "bytes": 32595,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2707,7 +2707,7 @@
     },
     {
       "bytes": 45095,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2724,7 +2724,7 @@
     },
     {
       "bytes": 450,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/theorem-sources/families/polydisc/baseline/Submission.lean",
       "role": "Lean source or locked specification",
@@ -2732,7 +2732,7 @@
     },
     {
       "bytes": 1250,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2749,7 +2749,7 @@
     },
     {
       "bytes": 5044,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2766,7 +2766,7 @@
     },
     {
       "bytes": 2189,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2783,7 +2783,7 @@
     },
     {
       "bytes": 8820,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2800,7 +2800,7 @@
     },
     {
       "bytes": 36660,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2817,7 +2817,7 @@
     },
     {
       "bytes": 18583,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2834,7 +2834,7 @@
     },
     {
       "bytes": 36030,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2851,7 +2851,7 @@
     },
     {
       "bytes": 1903,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2868,7 +2868,7 @@
     },
     {
       "bytes": 403,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/theorem-sources/families/sha256/step-control/Probe.lean",
       "role": "Lean source or locked specification",
@@ -2893,7 +2893,7 @@
     },
     {
       "bytes": 4496,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/theorem-sources/rule110/finite_controls.py",
       "role": "registry or evidence document",
@@ -2901,7 +2901,7 @@
     },
     {
       "bytes": 882,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2918,7 +2918,7 @@
     },
     {
       "bytes": 8802,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2935,7 +2935,7 @@
     },
     {
       "bytes": 5112,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2952,7 +2952,7 @@
     },
     {
       "bytes": 6552,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2969,7 +2969,7 @@
     },
     {
       "bytes": 3716,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -2986,7 +2986,7 @@
     },
     {
       "bytes": 4741,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3003,7 +3003,7 @@
     },
     {
       "bytes": 3898,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3020,7 +3020,7 @@
     },
     {
       "bytes": 1602,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3037,7 +3037,7 @@
     },
     {
       "bytes": 4632,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3054,7 +3054,7 @@
     },
     {
       "bytes": 16584,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3071,7 +3071,7 @@
     },
     {
       "bytes": 16575,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3088,7 +3088,7 @@
     },
     {
       "bytes": 20917,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3105,7 +3105,7 @@
     },
     {
       "bytes": 2228,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3122,7 +3122,7 @@
     },
     {
       "bytes": 3551,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3139,7 +3139,7 @@
     },
     {
       "bytes": 1930,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3156,7 +3156,7 @@
     },
     {
       "bytes": 3877,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3173,7 +3173,7 @@
     },
     {
       "bytes": 25678,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3190,7 +3190,7 @@
     },
     {
       "bytes": 36087,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3207,7 +3207,7 @@
     },
     {
       "bytes": 5740,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3224,7 +3224,7 @@
     },
     {
       "bytes": 21044,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3241,7 +3241,7 @@
     },
     {
       "bytes": 5208,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3258,7 +3258,7 @@
     },
     {
       "bytes": 1539,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3275,7 +3275,7 @@
     },
     {
       "bytes": 8815,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/arithmetic/kernel-4.33.1-receipt.json",
       "role": "registry or evidence document",
@@ -3283,7 +3283,7 @@
     },
     {
       "bytes": 1115,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3300,7 +3300,7 @@
     },
     {
       "bytes": 642,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3317,7 +3317,7 @@
     },
     {
       "bytes": 393,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3334,7 +3334,7 @@
     },
     {
       "bytes": 916,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3351,7 +3351,7 @@
     },
     {
       "bytes": 329,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3368,7 +3368,7 @@
     },
     {
       "bytes": 4324,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/arithmetic/q3/q3-decoder-cyclic-product-receipt.json",
       "role": "registry or evidence document",
@@ -3376,7 +3376,7 @@
     },
     {
       "bytes": 3261,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3393,7 +3393,7 @@
     },
     {
       "bytes": 7837,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/arithmetic/q3/q3-initializer-to-spec-receipt.json",
       "role": "registry or evidence document",
@@ -3401,7 +3401,7 @@
     },
     {
       "bytes": 6651,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3418,7 +3418,7 @@
     },
     {
       "bytes": 6013,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/arithmetic/q3/q3-masked-step-receipt.json",
       "role": "registry or evidence document",
@@ -3426,7 +3426,7 @@
     },
     {
       "bytes": 5071,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3443,7 +3443,7 @@
     },
     {
       "bytes": 11475,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/arithmetic/source-origins.json",
       "role": "registry or evidence document",
@@ -3451,7 +3451,7 @@
     },
     {
       "bytes": 7003,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/contributions/dzq-integration.json",
       "role": "registry or evidence document",
@@ -3459,7 +3459,7 @@
     },
     {
       "bytes": 15975,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/contributions/upstream-observations.json",
       "role": "registry or evidence document",
@@ -3467,7 +3467,7 @@
     },
     {
       "bytes": 2326,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/README.md",
       "role": "registry or evidence document",
@@ -3475,7 +3475,7 @@
     },
     {
       "bytes": 678,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/arithmetic-controls.json",
       "role": "registry or evidence document",
@@ -3483,7 +3483,7 @@
     },
     {
       "bytes": 5274,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/arithmetic-controls.py",
       "role": "registry or evidence document",
@@ -3491,7 +3491,7 @@
     },
     {
       "bytes": 4335,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/fibonacci.json",
       "role": "registry or evidence document",
@@ -3499,7 +3499,7 @@
     },
     {
       "bytes": 3482,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/locked-specifications.json",
       "role": "registry or evidence document",
@@ -3507,7 +3507,7 @@
     },
     {
       "bytes": 7369,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/mertens.json",
       "role": "registry or evidence document",
@@ -3515,7 +3515,7 @@
     },
     {
       "bytes": 4387,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/partition.json",
       "role": "registry or evidence document",
@@ -3523,7 +3523,7 @@
     },
     {
       "bytes": 25245,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/permanent.json",
       "role": "registry or evidence document",
@@ -3531,7 +3531,7 @@
     },
     {
       "bytes": 7257,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/polydisc.json",
       "role": "registry or evidence document",
@@ -3539,7 +3539,7 @@
     },
     {
       "bytes": 12445,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/primecount.json",
       "role": "registry or evidence document",
@@ -3547,7 +3547,7 @@
     },
     {
       "bytes": 7809,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/sha256.json",
       "role": "registry or evidence document",
@@ -3555,7 +3555,7 @@
     },
     {
       "bytes": 6662,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/source-declaration-coverage.json",
       "role": "registry or evidence document",
@@ -3563,7 +3563,7 @@
     },
     {
       "bytes": 107458,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/families/source-declaration-index.jsonl",
       "role": "registry or evidence document",
@@ -3571,7 +3571,7 @@
     },
     {
       "bytes": 3725,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/initial-snapshot/SHA256SUMS",
       "role": "registry or evidence document",
@@ -3579,7 +3579,7 @@
     },
     {
       "bytes": 38063,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/initial-snapshot/manifest.json",
       "role": "registry or evidence document",
@@ -3737,7 +3737,7 @@
     },
     {
       "bytes": 2148,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/rule110/finite-controls-20261201.json",
       "role": "registry or evidence document",
@@ -3745,7 +3745,7 @@
     },
     {
       "bytes": 1202,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/rule110/first-principles/axiom-and-statement-output.txt",
       "role": "registry or evidence document",
@@ -3753,7 +3753,7 @@
     },
     {
       "bytes": 1981,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3770,7 +3770,7 @@
     },
     {
       "bytes": 3659,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/rule110/first-principles/receipt.json",
       "role": "registry or evidence document",
@@ -3778,7 +3778,7 @@
     },
     {
       "bytes": 10178,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3795,7 +3795,7 @@
     },
     {
       "bytes": 12381,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/rule110/global-dynamics/axiom-and-statement-output.txt",
       "role": "registry or evidence document",
@@ -3803,7 +3803,7 @@
     },
     {
       "bytes": 1040,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3820,7 +3820,7 @@
     },
     {
       "bytes": 7520,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3837,7 +3837,7 @@
     },
     {
       "bytes": 8862,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/rule110/global-dynamics/receipt.json",
       "role": "registry or evidence document",
@@ -3845,7 +3845,7 @@
     },
     {
       "bytes": 3760,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "exact copy",
       "origins": [
         {
@@ -3862,7 +3862,7 @@
     },
     {
       "bytes": 2887,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/rule110/history-coverage.json",
       "role": "registry or evidence document",
@@ -3870,7 +3870,7 @@
     },
     {
       "bytes": 3769,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/rule110/reader-audit.md",
       "role": "registry or evidence document",
@@ -3878,7 +3878,7 @@
     },
     {
       "bytes": 9238,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/rule110/source-origins.json",
       "role": "registry or evidence document",
@@ -3886,7 +3886,7 @@
     },
     {
       "bytes": 819,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/second-pass/mertens-prime-window.json",
       "role": "verification and reproducibility artefact",
@@ -3894,7 +3894,7 @@
     },
     {
       "bytes": 2508,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/second-pass/mertens_prime_window.py",
       "role": "verification and reproducibility artefact",
@@ -3902,7 +3902,7 @@
     },
     {
       "bytes": 2958,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/second-pass/rule110-ring-widths.json",
       "role": "verification and reproducibility artefact",
@@ -3910,7 +3910,7 @@
     },
     {
       "bytes": 3560,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "evidence/verification/second-pass/rule110-ring-widths.py",
       "role": "verification and reproducibility artefact",
@@ -3942,7 +3942,7 @@
     },
     {
       "bytes": 2483,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/render_sha256.py",
       "role": "verification and reproducibility artefact",
@@ -3950,7 +3950,7 @@
     },
     {
       "bytes": 8851,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/rendered/contribution-states.svg",
       "role": "generated figure",
@@ -3961,7 +3961,7 @@
     },
     {
       "bytes": 14748,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/rendered/dependency-permanent.svg",
       "role": "generated figure",
@@ -3972,7 +3972,7 @@
     },
     {
       "bytes": 25588,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/rendered/optimisation-rule110-evolution.svg",
       "role": "generated figure",
@@ -3983,7 +3983,7 @@
     },
     {
       "bytes": 35199,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/rendered/pareto-frontiers.svg",
       "role": "generated figure",
@@ -3994,7 +3994,7 @@
     },
     {
       "bytes": 31796,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/rendered/replay-resource-effects.svg",
       "role": "generated figure",
@@ -4005,7 +4005,7 @@
     },
     {
       "bytes": 7226,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/rendered/rule110-arithmetic-phase.svg",
       "role": "generated figure",
@@ -4016,7 +4016,7 @@
     },
     {
       "bytes": 49194,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/rendered/rule110-cone-extinction.svg",
       "role": "generated figure",
@@ -4027,7 +4027,7 @@
     },
     {
       "bytes": 4039,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/rendered/rule110-predecessor.svg",
       "role": "generated figure",
@@ -4038,7 +4038,7 @@
     },
     {
       "bytes": 177974,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/rendered/rule110-travelling-orbit.svg",
       "role": "generated figure",
@@ -4049,7 +4049,7 @@
     },
     {
       "bytes": 8962,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/rendered/verification-states.svg",
       "role": "generated figure",
@@ -4060,7 +4060,7 @@
     },
     {
       "bytes": 13954,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/sha256-trade-off.svg",
       "role": "generated figure",
@@ -4068,7 +4068,7 @@
     },
     {
       "bytes": 1339,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/source/contribution-states.dot",
       "role": "verification and reproducibility artefact",
@@ -4076,7 +4076,7 @@
     },
     {
       "bytes": 11012,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/source/optimisation_figures.py",
       "role": "verification and reproducibility artefact",
@@ -4084,7 +4084,7 @@
     },
     {
       "bytes": 12556,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/source/rule110_figures.py",
       "role": "verification and reproducibility artefact",
@@ -4092,7 +4092,7 @@
     },
     {
       "bytes": 1321,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "figures/source/verification-states.dot",
       "role": "verification and reproducibility artefact",
@@ -4168,23 +4168,23 @@
     },
     {
       "bytes": 2863,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "methodology/ANSWERS.md",
       "role": "mathematical explanation and reader guidance",
       "sha256": "50cd08b625a8fb7a1623eba540d8e6d1a7da98f198df847ba00639033875409c"
     },
     {
-      "bytes": 7567,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "bytes": 7648,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "methodology/RESEARCH-RECORD.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "92b59e730b1a9eb70de20ccf987b9bbcee7fe822cb091d8ae1c6236fd7e6bd3f"
+      "sha256": "688f2dbb21e2561b9cf52519d006a4df8a09dbb7671ec51e9a81a83a5ad7d2a3"
     },
     {
       "bytes": 8407,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "methodology/STRATEGIES.md",
       "role": "mathematical explanation and reader guidance",
@@ -4200,8 +4200,32 @@
       "sha256": "a14f3612a3b48449538797b3cfa38cfbe590949b806fefe7e817f25ddc4d852b"
     },
     {
+      "bytes": 9047,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "talks/README.md",
+      "role": "speaker manuscript with proof and measurement sources",
+      "sha256": "1bcd0bd575adde2c3f8e188d96a1330ffd0f1106840c6bbf1818d13fe19cbf6e"
+    },
+    {
+      "bytes": 14467,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "talks/eighteen-minutes.md",
+      "role": "speaker manuscript with proof and measurement sources",
+      "sha256": "19a3593d2aedd866fb06cd0bbd0198eb8773b3101c82bd67f9f86dcd6fd07d00"
+    },
+    {
+      "bytes": 5980,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "talks/six-minutes.md",
+      "role": "speaker manuscript with proof and measurement sources",
+      "sha256": "be50233d445ad8018ca787ce1640c2f2995e70a6f851cd397801b79ec2e38b08"
+    },
+    {
       "bytes": 3247,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/number-theory/PRIME-WINDOW.md",
       "role": "mathematical explanation and reader guidance",
@@ -4209,7 +4233,7 @@
     },
     {
       "bytes": 1450,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/number-theory/README.md",
       "role": "mathematical explanation and reader guidance",
@@ -4217,7 +4241,7 @@
     },
     {
       "bytes": 5005,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/number-theory/second-pass/MertensPrimeWindow.lean",
       "role": "Lean theorem source",
@@ -4225,7 +4249,7 @@
     },
     {
       "bytes": 13116,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/rule110/README.md",
       "role": "mathematical explanation and reader guidance",
@@ -4233,7 +4257,7 @@
     },
     {
       "bytes": 11515,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/rule110/RING-WIDTHS.md",
       "role": "mathematical explanation and reader guidance",
@@ -4241,7 +4265,7 @@
     },
     {
       "bytes": 7978,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/rule110/all-widths/Rule110AllWidths.lean",
       "role": "Lean theorem source",
@@ -4249,7 +4273,7 @@
     },
     {
       "bytes": 4162,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/rule110/all-widths/Rule110Cyclic.lean",
       "role": "Lean theorem source",
@@ -4257,7 +4281,7 @@
     },
     {
       "bytes": 11501,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/rule110/all-widths/Rule110PulsePhases.lean",
       "role": "Lean theorem source",
@@ -4265,7 +4289,7 @@
     },
     {
       "bytes": 1553,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/rule110/rotation_example.py",
       "role": "executable mathematical example and finite controls",
@@ -4273,7 +4297,7 @@
     },
     {
       "bytes": 4127,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/rule110/second-pass/DisplacementPeriod.lean",
       "role": "Lean theorem source",
@@ -4281,26 +4305,26 @@
     },
     {
       "bytes": 2786,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "theorems/rule110/second-pass/Rule110SmallRings.lean",
       "role": "Lean theorem source",
       "sha256": "371d3cc76be4cb86256cfffef62288d21438297f319a8174585048c33733bc66"
     },
     {
-      "bytes": 47300,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "bytes": 47440,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/CLAIM-CROSSWALK.md",
       "role": "verification and reproducibility artefact",
-      "sha256": "e4db2725522e3519375c57a2a8f922c7813f1bd64a7b216182ba8a67cd7120d2",
+      "sha256": "9d18328fc6d2a410feae8a71a963711fbd153abb6325ff0540e71635fce94d8f",
       "source_records": [
         "evidence/theorem-registry.jsonl"
       ]
     },
     {
       "bytes": 9887,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/SECOND-PASS-PROOF-REVIEW.md",
       "role": "verification and reproducibility artefact",
@@ -4308,7 +4332,7 @@
     },
     {
       "bytes": 5859,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/SECOND-PASS.md",
       "role": "verification and reproducibility artefact",
@@ -4316,7 +4340,7 @@
     },
     {
       "bytes": 4132,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/index_history.py",
       "role": "verification and reproducibility artefact",
@@ -4324,7 +4348,7 @@
     },
     {
       "bytes": 4738,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/README.md",
       "role": "verification and reproducibility artefact",
@@ -4332,7 +4356,7 @@
     },
     {
       "bytes": 5510,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/arithmetic-transport-4.35.0.json",
       "role": "verification and reproducibility artefact",
@@ -4343,7 +4367,7 @@
     },
     {
       "bytes": 613,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/arithmetic-transport-upstream-check.txt",
       "role": "verification and reproducibility artefact",
@@ -4351,7 +4375,7 @@
     },
     {
       "bytes": 5526,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/first-principles-4.35.0.json",
       "role": "verification and reproducibility artefact",
@@ -4362,7 +4386,7 @@
     },
     {
       "bytes": 809,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/first-principles-upstream-check.txt",
       "role": "verification and reproducibility artefact",
@@ -4370,7 +4394,7 @@
     },
     {
       "bytes": 631,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/mertens-prime-window-4.35.0-upstream-check.txt",
       "role": "verification and reproducibility artefact",
@@ -4378,7 +4402,7 @@
     },
     {
       "bytes": 7147,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/mertens-prime-window-4.35.0.json",
       "role": "verification and reproducibility artefact",
@@ -4386,7 +4410,7 @@
     },
     {
       "bytes": 557,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/rule110-all-widths-4.35.0-build.txt",
       "role": "verification and reproducibility artefact",
@@ -4394,7 +4418,7 @@
     },
     {
       "bytes": 631,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/rule110-all-widths-4.35.0-upstream-check.txt",
       "role": "verification and reproducibility artefact",
@@ -4402,7 +4426,7 @@
     },
     {
       "bytes": 8424,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/rule110-all-widths-4.35.0.json",
       "role": "verification and reproducibility artefact",
@@ -4410,7 +4434,7 @@
     },
     {
       "bytes": 5487,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/rule110-all-widths-campaign.json",
       "role": "verification and reproducibility artefact",
@@ -4418,7 +4442,7 @@
     },
     {
       "bytes": 631,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/rule110-second-pass-4.35.0-upstream-check.txt",
       "role": "verification and reproducibility artefact",
@@ -4426,7 +4450,7 @@
     },
     {
       "bytes": 7927,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/rule110-second-pass-4.35.0.json",
       "role": "verification and reproducibility artefact",
@@ -4434,7 +4458,7 @@
     },
     {
       "bytes": 1631,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/rule110-second-pass-first-build.txt",
       "role": "verification and reproducibility artefact",
@@ -4442,7 +4466,7 @@
     },
     {
       "bytes": 2031,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/manifests/second-pass-campaign.json",
       "role": "verification and reproducibility artefact",
@@ -4450,7 +4474,7 @@
     },
     {
       "bytes": 2529,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/registry_crosswalk.py",
       "role": "verification and reproducibility artefact",
@@ -4458,7 +4482,7 @@
     },
     {
       "bytes": 2947,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/README.md",
       "role": "verification and reproducibility artefact",
@@ -4466,7 +4490,7 @@
     },
     {
       "bytes": 5131,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/arithmetic-transport.json",
       "role": "verification and reproducibility artefact",
@@ -4474,7 +4498,7 @@
     },
     {
       "bytes": 5174,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/first-principles.json",
       "role": "verification and reproducibility artefact",
@@ -4482,7 +4506,7 @@
     },
     {
       "bytes": 1692,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/mertens-prime-window.json",
       "role": "verification and reproducibility artefact",
@@ -4490,7 +4514,7 @@
     },
     {
       "bytes": 2303,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/mertens-prime-window/README.md",
       "role": "verification and reproducibility artefact",
@@ -4498,7 +4522,7 @@
     },
     {
       "bytes": 3535,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/mertens-prime-window/lake-manifest.json",
       "role": "verification and reproducibility artefact",
@@ -4506,7 +4530,7 @@
     },
     {
       "bytes": 176,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/mertens-prime-window/lakefile.toml",
       "role": "verification and reproducibility artefact",
@@ -4514,7 +4538,7 @@
     },
     {
       "bytes": 1460,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/prepare.py",
       "role": "verification and reproducibility artefact",
@@ -4522,7 +4546,7 @@
     },
     {
       "bytes": 2456,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/rule110-all-widths.json",
       "role": "verification and reproducibility artefact",
@@ -4530,7 +4554,7 @@
     },
     {
       "bytes": 2256,
-      "licence_basis": "Workbench original or derived material held for owner review. See NOTICE.md.",
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/replay-plans/rule110-second-pass.json",
       "role": "verification and reproducibility artefact",
@@ -4546,6 +4570,11 @@
   },
   "initial_evidence_metadata": "evidence/verification/initial-snapshot/manifest.json",
   "odskills_pin": "90be14e2acfd2cb33a3d6438aca0d202597be442",
+  "publication_decision": {
+    "date": "2026-12-02",
+    "record": "READINESS.md#owner-sign-off-before-public-visibility",
+    "scope": "Owner cleared the theorem-first portfolio for public redistribution under the existing rights reservation and attributed upstream terms."
+  },
   "schema": "workbench-publication-evidence-v2",
   "verification_manifest_paths": [
     "verification/manifests/first-principles-4.35.0.json",

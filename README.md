@@ -2,12 +2,14 @@
 
 **Mathematical structure, verified computation and resource use in Lean 4.**
 
-The Lean Kernel Workbench studies what a computation has to preserve, which work can be eliminated, and how the resulting proofs and programs use resources. Rule 110 supplies the flagship theorem package. Its local Boolean calculus yields global information about influence, extinction, periodic dynamics and predecessor counts. Arithmetic and combinatorial case studies test which ideas transfer to other computations.
+Flip site zero of the repeating `1110` background on a Rule 110 ring. At every width $4m$ with $m\ge3$, the resulting row enters a cycle after exactly two updates and its least period is $6m$. At width 256 the row at step two first returns at step 386. The proof identifies a three-step displacement, distinguishes its temporal phases and marks the position with a unique run of three zeros. Widths 4 and 8 have their own exact cycles. [Mathematical proof](theorems/rule110/RING-WIDTHS.md) · [Lean theorem](theorems/rule110/all-widths/Rule110AllWidths.lean#L153-L171) · [Hosted verification](verification/manifests/rule110-all-widths-4.35.0.json)
+
+The Lean Kernel Workbench follows the same question through arithmetic, combinatorics and proof engineering. Which information suffices to prove the result, and what work can the implementation then eliminate?
 
 ## Mathematical results
 
 - **Sharp influence and extinction.** At every depth on the infinite Rule 110 lattice, the input cone has left radius `ceil(2t/3)` and right radius `t`. Both endpoints are necessary. A single flip survives two steps for every infinite row. The bound lifts to the locked 256-cell dynamics, where an explicit pair coalesces at step three.
-- **Exact periods on cyclic rows.** For a flip at site zero of the repeating `1110` background, Lean proves preperiod 2 and least period $6m$ on every width $4m$ with $m\ge3$. This gives period 384 at width 256. Lean also verifies the exceptional cycles at widths 4 and 8. [Proof and verification](theorems/rule110/RING-WIDTHS.md)
+- **Return times with spatial symmetry.** If $k$ updates shift a row by $s$ cells, the update commutes with rotations, and no intermediate phase can rotate back to the starting row, its least return time is $k d/\gcd(d,|s|)$, where $d$ is its least positive spatial period. The arithmetic deduction specialises the generic Lean displacement theorem. A worked program computes the spatial return from one substring search and a greatest common divisor. [Derivation](theorems/rule110/RING-WIDTHS.md#rows-with-spatial-symmetry) · [Executable example](theorems/rule110/rotation_example.py)
 - **Exact predecessor counts.** Closed paths in a four-state labelled graph describe the cyclic predecessors. At every positive width their natural-valued trace counts the fibres, including multiplicity.
 - **Arithmetic transport and obstruction.** An invariant step bridge extends to arbitrary iteration and permits exact readout. A phase change removes repeated normalisation. The reachable-image obstruction compiles under a fourth-parity law, with its affine-arithmetic formalisation still open.
 
@@ -20,10 +22,11 @@ The Lean Kernel Workbench studies what a computation has to preserve, which work
 | Reader | Route |
 | --- | --- |
 | Mathematics | [Find a theorem by question](THEOREMS.md#find-a-theorem-by-question) and the [Lean crosswalk](verification/CLAIM-CROSSWALK.md) |
+| Talk readers and speakers | [Six 90-second scripts](talks/README.md) · [Six-minute introduction](talks/six-minutes.md) · [Eighteen-minute research talk](talks/eighteen-minutes.md) |
 | Verified transformations | [Eight case studies](THEOREMS.md#case-studies) and the [mathematical method](METHODOLOGY.md) |
 | Performance and trade-offs | [Results](RESULTS.md), exact cohorts and [limitations](LIMITATIONS.md) |
 | Lean engineering and contribution | [Methodology](METHODOLOGY.md) and [upstream contributions](CONTRIBUTIONS.md) |
-| Evidence review | [Reproducibility](REPRODUCIBILITY.md), [selection record](SELECTION.md) and [release readiness](READINESS.md) |
+| Evidence review | [Reproducibility](REPRODUCIBILITY.md), [selection record](SELECTION.md) and [publication review](READINESS.md) |
 
 ## What the measurements show
 

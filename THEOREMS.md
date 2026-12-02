@@ -1,6 +1,6 @@
 # Mathematical theorems and verified transformations
 
-The [theorem registry](evidence/theorem-registry.jsonl) identifies each statement, hypotheses, source, recorded proof and axiom status, and public evidence where retained. The [claim-to-Lean crosswalk](verification/CLAIM-CROSSWALK.md) supplies declaration-level navigation. Formalisation status and novelty are independent. No general priority claim is made for known mathematical tools or for the Rule 110 results.
+The theorem registry identifies each statement, hypotheses, source, recorded proof and axiom status, and evidence where retained. `PUBLISHED` marks selection for this edition. Each row gives its own mathematical and formal status. Novelty is a separate question, and priority for the Rule 110 seed classification remains unassessed. The crosswalk supplies declaration-level navigation. [Theorem registry](evidence/theorem-registry.jsonl) · [Claim-to-Lean crosswalk](verification/CLAIM-CROSSWALK.md)
 
 ## Find a theorem by question
 
@@ -24,6 +24,7 @@ The [theorem registry](evidence/theorem-registry.jsonl) identifies each statemen
 | Exact damage identity and least possible single-flip extinction at step three | Local Boolean inputs, plus one- and two-step persistence on infinite rows and an explicit three-step collision on the 256-cell ring |
 | Forbidden words and forward transport | Family `010^k10` for positive `k`. Wrapped finite-window statements retain their bounds. Equality on the one-step image gives exact evolution after the first ordinary step. |
 | [Exact travelling-defect cycles](theorems/rule110/RING-WIDTHS.md) | Site-zero flip of repeating `1110`. Width `4m` for `m ≥ 3` has preperiod 2 and least period `6m`. The exceptional widths 4 and 8 have separate Lean declarations. |
+| [Return on a row with spatial symmetry](theorems/rule110/RING-WIDTHS.md#rows-with-spatial-symmetry) | For a rotation-equivariant update, a $k$-step shift $s$ and exclusion of the other phases give least time $k d/\gcd(d,\lvert s\rvert)$ on a row of least spatial period $d$. Ordinary corollary of the generic Lean displacement theorem and the order of a cyclic shift. |
 | Closed paths, exact trace and weighted pushforward | Positive-width rings for the trace identity. The fibre formulation also accounts for width zero. |
 | Coupled state | Exact adjacent-pair update and lossless projection. Performance of alternate circuit models remains open. |
 
