@@ -28,7 +28,7 @@ The Lean Kernel Workbench follows the same question through arithmetic, combinat
 | Verified transformations | [Eight case studies](THEOREMS.md#case-studies) and the [mathematical method](METHODOLOGY.md) |
 | Performance and trade-offs | [Results](RESULTS.md), exact cohorts and [limitations](LIMITATIONS.md) |
 | Lean engineering and contribution | [Methodology](METHODOLOGY.md) and [upstream contributions](CONTRIBUTIONS.md) |
-| Evidence review | [Reproducibility](REPRODUCIBILITY.md), [selection record](SELECTION.md) and [publication review](READINESS.md) |
+| Evidence review | [Reproducibility](REPRODUCIBILITY.md) · [Live edition and release history](docs/LIVE-EDITION.md) · [First publication review](READINESS.md) |
 
 ## What the measurements show
 

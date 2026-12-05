@@ -20,6 +20,8 @@ Use the exact case records linked from [Results](RESULTS.md). For a reduction, d
 
 A donor report or missing raw archive is cited as provenance in the registry. The portable receipts retain selected observations with original hashes and explicit coverage. Reproducing every historical run also needs its tool, retained target artefact and matched environment. [Measurement scope and gaps](evidence/EXPERIMENT-SCOPE.md)
 
+To check the public interactive data, run `python3 verification/check_interactive_data.py`. It checks the configuration grid, recalculates the reported times and memory peaks from retained samples, checks the other three resource vectors against their receipts and computes all five observed frontiers. It also confirms that the data file matches the independent finite-check receipt. [Scope and browser checks](docs/INTERACTIVE-EVIDENCE.md#reproduce-the-reading-view-and-data)
+
 ## Rebuild the figures and reading copy
 
 The figures use actual Rule 110 definitions, exact finite computations, recorded paired observations and the stated contribution contract. Use Python 3, Matplotlib 3.10.9 for the resource figures and Graphviz 13.0.1 for the contribution and verification diagrams.

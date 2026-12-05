@@ -70,6 +70,74 @@ async function navigation(page) {
   await gamesTab.waitFor();
 }
 
+async function evidenceNavigation(page) {
+  const timed = '9cc9c731636c9a45';
+  const untimed = 'b758f23b48462dc0';
+  const explorerHash = id => '#explorer?design=' + id;
+  const timedRoute = explorerHash(timed);
+  const firstRoundRoute = '#pareto?cohort=first&design=' + timed + '&resources=all&frontier=0';
+  const compareRoute = '#pareto?cohort=permanent&design=l3&resources=xy&frontier=1';
+  const locator = name => page.locator('#lkwo-' + name);
+  const fragment = () => new URL(page.url()).hash;
+
+  await page.goto('about:blank');
+  await page.goto(new URL(timedRoute, base).href);
+  await locator('grid-status').getByText('Timed in the first 32-design round').waitFor();
+  assert.equal(await locator('grid-identity').innerText(), timed);
+  assert.equal(await locator('explorer-link').getAttribute('href'), timedRoute);
+  assert.match(await locator('grid-metrics').innerText(), /1\.568322 ms[\s\S]*69,360 KiB/);
+
+  await locator('param-width').selectOption('16');
+  await locator('grid-status').getByText('Finite checks only').waitFor();
+  assert.equal(await locator('grid-identity').innerText(), untimed);
+  assert.equal(fragment(), explorerHash(untimed));
+  assert.equal(await locator('grid-metrics').isVisible(), false);
+  assert.equal(await locator('grid-cases').isVisible(), false);
+  assert.equal(await locator('grid-frontier').isVisible(), false);
+  await noOverflow(page);
+
+  await locator('param-width').selectOption('64');
+  assert.equal(fragment(), timedRoute);
+  await locator('grid-frontier').click();
+  assert.equal(fragment(), firstRoundRoute);
+  assert.equal(await locator('pareto-point').inputValue(), timed);
+  assert.match(await locator('pareto-count').innerText(), /^1 of 32/);
+  await page.goBack();
+  await locator('grid-identity').getByText(timed).waitFor();
+  assert.equal(fragment(), timedRoute);
+
+  await page.goto(new URL(compareRoute, base).href);
+  await locator('pareto-count').getByText(/^1 of 3/).waitFor();
+  assert.equal(await locator('pareto-point').inputValue(), 'l3');
+  assert.equal(await locator('objectives').inputValue(), 'xy');
+  assert.equal(await locator('frontier-only').isChecked(), true);
+  assert.equal(await locator('pareto-link').getAttribute('href'), compareRoute);
+  assert.match(await locator('point-metrics').innerText(), /Full comparator export \(outside this comparison\)/);
+  await locator('pareto-method').locator('summary').click();
+  assert.match(await locator('point-exact').innerText(), /32,692,943,039 ns[\s\S]*2,382,944 KiB[\s\S]*1,324,890 B/);
+  await noOverflow(page);
+
+  await page.goto(new URL(compareRoute.replace('design=l3', 'design=l0'), base).href);
+  await locator('point-status').getByText(/^The requested design is outside this filter/).waitFor();
+  await page.goto(new URL('#explorer?design=unknown', base).href);
+  await locator('grid-note').getByText(/^This configuration link is unavailable/).waitFor();
+}
+
+async function textReading(browser) {
+  const page = await browser.newPage({javaScriptEnabled: false});
+  try {
+    await page.goto(base.href);
+    await page.getByText(/enters a cycle after exactly two updates/).waitFor();
+    assert.match(await page.getByRole('link', {name: 'Read the proof'}).getAttribute('href'), /RING-WIDTHS\.md$/);
+    assert.match(await page.getByRole('link', {name: 'results', exact: true}).getAttribute('href'), /RESULTS\.md$/);
+    await page.keyboard.press('Tab');
+    await page.keyboard.press('Enter');
+    assert.equal(await page.locator(':focus').getAttribute('id'), 'lkwo-reading');
+  } finally {
+    await page.close();
+  }
+}
+
 async function playPredecessor(page) {
   await goToGame(page, 'predecessor');
   const targets = ['011', '1111', '01010', '00001', '0011110'];
@@ -202,8 +270,9 @@ async function run(browser, viewport, mobile) {
     await playPredecessor(page);
     await playCancellation(page);
     await playPareto(page);
+    await evidenceNavigation(page);
     assert.deepEqual(errors, [], 'Page or asset errors');
-    console.log(viewport.width + 'px ' + (mobile ? 'mobile' : 'desktop') + ' passed navigation, 13 rounds, replay and layout');
+    console.log(viewport.width + 'px ' + (mobile ? 'mobile' : 'desktop') + ' passed evidence links, navigation, 13 rounds, replay and layout');
   } finally {
     await page.close();
   }
@@ -215,6 +284,8 @@ async function run(browser, viewport, mobile) {
     for (const [width, mobile] of [[1100, false], [320, true]]) {
       await run(browser, { width, height: 850 }, mobile);
     }
+    await textReading(browser);
+    console.log('Text links and skip navigation passed with JavaScript disabled');
   } finally {
     await browser.close();
   }

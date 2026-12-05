@@ -742,6 +742,7 @@ function startOverview(records) {
     node('grid-metrics').hidden = !timed;
     node('grid-cases').hidden = !timed;
     node('grid-identity').textContent = row.id;
+    node('explorer-link').href = '#' + selectionRoute('explorer');
     const routes = [['Configuration and samples (JSON)', dataLink, '']];
     if (timed) {
       const first = row.timing.round === 'first';
@@ -819,7 +820,7 @@ function startOverview(records) {
   }
   let plotState;
 
-  function renderPareto() {
+  function renderPareto(notice = '') {
     const group = cohorts[state.cohort];
     if (!validObjectives(group, state.objectives)) state.objectives = 'all';
     const indices = objectiveIndices[state.objectives].filter(i => i < group.dimensions.length);
@@ -873,17 +874,22 @@ function startOverview(records) {
       const byFirstCost = other => Math.abs(other.values[indices[0]] - selected.values[indices[0]]);
       const alternative = alternatives.sort((a,b) => byFirstCost(a) - byFirstCost(b))[0];
       if (alternative) {
-        const better = indices.find(i => alternative.values[i] < selected.values[i]);
-        const worse = indices.find(i => alternative.values[i] > selected.values[i]);
         const difference = i => {
           const metric = resource[group.dimensions[i]];
           const d = Math.abs(alternative.values[i] - selected.values[i]);
           return (metric.unit === 'ns' ? scaledCost(metric, d) : format.format(d) + ' ' + metric.unit);
         };
-        status = 'On the frontier. In this comparison, ' + alternative.label + ' reduced ' + resource[group.dimensions[better]].short.toLowerCase() + ' by ' + difference(better) + ' and increased ' + resource[group.dimensions[worse]].short.toLowerCase() + ' by ' + difference(worse) + '.';
+        const effects = (direction) => indices
+          .filter(i => Math.sign(alternative.values[i] - selected.values[i]) === direction)
+          .map(i => resource[group.dimensions[i]].short.toLowerCase() + ' by ' + difference(i))
+          .join(' and ');
+        status = 'On the frontier. In this comparison, ' + alternative.label + ' reduced ' + effects(-1) +
+          ' and increased ' + effects(1) + '.';
       } else status = 'On the frontier. This design matches or improves every other measured design on the selected resources.';
     }
+    if (notice) status = notice + ' ' + status;
     node('point-status').textContent = status;
+    node('pareto-link').href = '#' + selectionRoute('pareto');
     const note = indices.length === 3
       ? 'Position shows ' + resource[group.dimensions[indices[0]]].short.toLowerCase() + ' and ' + resource[group.dimensions[indices[1]]].short.toLowerCase() + '. The frontier also accounts for ' + resource[group.dimensions[indices[2]]].short.toLowerCase() + '.'
       : 'Lower and farther left indicate smaller costs. Only the marked points are measurements.';
@@ -1021,12 +1027,47 @@ function startOverview(records) {
     if (focus) node('tab-' + name).focus();
   }
 
+  function selectionRoute(name) {
+    if (name === 'explorer') return 'explorer?' + new URLSearchParams({ design: state.gridId });
+    if (name === 'pareto') return 'pareto?' + new URLSearchParams({
+      cohort: state.cohort, design: state.paretoId, resources: state.objectives,
+      frontier: state.frontierOnly ? '1' : '0'
+    });
+    return null;
+  }
+
   function readRoute(event) {
-    const fragment = location.hash.slice(1);
+    const [fragment, query] = location.hash.slice(1).split('?');
     const gameRoute = fragment === 'games' || fragment.startsWith('games/');
     const prior = state.tab;
-    showTab(gameRoute ? 'games' : routes.get(fragment) || 'orbit', { updateUrl: false });
+    const name = gameRoute ? 'games' : routes.get(fragment) || 'orbit';
+    showTab(name, { updateUrl: false });
     if (gameRoute) showGame(fragment.slice('games/'.length), Boolean(event) && prior === 'games');
+    if (query === undefined) return;
+    const params = new URLSearchParams(query);
+    if (name === 'explorer') {
+      const id = params.get('design');
+      const valid = gridById.has(id);
+      state.gridId = valid ? id : openingDesign;
+      renderExplorer(valid ? '' : 'This configuration link is unavailable. Showing the opening design. ');
+    }
+    if (name === 'pareto') {
+      const key = params.get('cohort');
+      const id = params.get('design');
+      const objectives = params.get('resources');
+      const showOnly = params.get('frontier');
+      const valid = Object.hasOwn(cohorts, key) && validObjectives(cohorts[key], objectives) &&
+        cohorts[key].rows.some(row => row.id === id) && (showOnly === '0' || showOnly === '1');
+      state.cohort = valid ? key : 'wide';
+      state.objectives = valid ? objectives : 'all';
+      state.frontierOnly = valid && showOnly === '1';
+      state.paretoId = valid ? id : openingDesign;
+      renderPareto(valid ? '' : 'This comparison link is unavailable. Showing the opening comparison.');
+      if (valid && plotState.selected.id !== id) {
+        const status = node('point-status');
+        status.textContent = 'The requested design is outside this filter. ' + status.textContent;
+      }
+    }
   }
 
   skip.addEventListener('click', event => {
@@ -1036,6 +1077,8 @@ function startOverview(records) {
   });
 
   function save() {
+    const fragment = selectionRoute(state.tab);
+    if (fragment && location.hash !== '#' + fragment) history.replaceState(null, '', '#' + fragment);
     try {
       sessionStorage.setItem(storageKey, JSON.stringify(state));
     } catch {

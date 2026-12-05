@@ -44,20 +44,20 @@
       "sha256": "b7ecc012b53f5255139068b0f32146dbe10d31bafea4a1480412cfedf6010b48"
     },
     {
-      "bytes": 5181,
+      "bytes": 5212,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "README.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "28947ef546a081bdeeb5fc7f605050f1ba50afd0865d77dbb0181ff4815046b4"
+      "sha256": "c626de42bfd08aa373d3e19f85e6464c4f546acea1218868aa8f3c90c1e20fa6"
     },
     {
-      "bytes": 5005,
+      "bytes": 5484,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "REPRODUCIBILITY.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "af8ce8d7b92aaae3ccf60b0054f73d81029a2ab0c02a3af04c53a5c557a5d5fa"
+      "sha256": "f18a8bb05c8c18c3894a8fceba204795669df7b099a04ac74fcc415c5d1a22e8"
     },
     {
       "bytes": 4464,
@@ -100,12 +100,20 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 9647,
+      "bytes": 10433,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "docs/INTERACTIVE-EVIDENCE.md",
       "role": "interactive evidence scope and regeneration instructions",
-      "sha256": "07018cbec8d1d971f803bfea924db67b3c1402d3cd44075187f05e90eb57467d"
+      "sha256": "c0ab3adbae109d4439183f668d5efd1c7b62ffc492621c4d1c0ac6db7964d662"
+    },
+    {
+      "bytes": 3874,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "docs/LIVE-EDITION.md",
+      "role": "live edition scope and publication history",
+      "sha256": "1159004b770ffb54e3e00e89b0e7f1d73c6b4cfc10297b6ed3000a5d2bf8da55"
     },
     {
       "bytes": 6785,
@@ -148,12 +156,12 @@
       "sha256": "e8133977af211cc95a871300a5e76acd6c5125e7628295f973b7794772344beb"
     },
     {
-      "bytes": 78526,
+      "bytes": 80486,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "docs/assets/overview.js",
       "role": "interactive overview logic and data views",
-      "sha256": "bc1063384a47b3040e5dadecec766685a05b80f563e61ef7cd19ed12a90910ac"
+      "sha256": "222fb67964d9b886c3fd79ce6a1ea85bf9dfee7d7366e8288947b3d00f73f25e"
     },
     {
       "bytes": 4160,
@@ -188,12 +196,12 @@
       "sha256": "2cc7ba463e1cf6ea31959f5cecfaff355da92c053e04905ebddb5e1680e4f3c9"
     },
     {
-      "bytes": 22553,
+      "bytes": 23197,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "docs/index.html",
       "role": "editable interactive overview",
-      "sha256": "1db9ff0c6a494dc142ac60b5ee31bd63aeb0eaf211d76d3543ebdab3f0ffc6f0"
+      "sha256": "bc14a70ae400fc12dd9247911e055543b094bbfa7898582f7b738455a64b74b2"
     },
     {
       "bytes": 6433,
@@ -4459,12 +4467,20 @@
       "sha256": "bbfad7433b4fee8eb155027f558d223fdbf67cc7ea07d90db0333d3bb51ef7fc"
     },
     {
-      "bytes": 10065,
+      "bytes": 13787,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "verification/check_games_browser.cjs",
       "role": "browser controls for game rounds, navigation and layout",
-      "sha256": "012a1303447a79039f1cb4c59b4d43190baae5af4f3de5a60a26abdbfb9f279a"
+      "sha256": "2e56c792bf83e3f042b2e36a7baef33cf5a0f5b522f166dc1081ad4b2c927d4e"
+    },
+    {
+      "bytes": 8417,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "verification/check_interactive_data.py",
+      "role": "public checks for sweep identities, sample aggregation and measured Pareto frontiers",
+      "sha256": "8703663682990afc9c84cea27b0172941bf671be62acef71817a52f39dea9a82"
     },
     {
       "bytes": 6043,

@@ -36,6 +36,8 @@ The other discovery routes use the [finite ring checks](../evidence/verification
 
 The viewer minimises each selected resource within one named cohort. A point is dominated if another measured design uses no more of any selected resource and strictly less of at least one. Tied vectors remain on the same frontier. A design with a missing selected dimension is outside that comparison. On three-resource comparisons, the plot displays two axes and markers use all three resources for membership. The recorded sources for Mertens, Permanent and SHA-256 and their metric definitions are summarised under [comparable resource frontiers](../evidence/EXPERIMENT-SCOPE.md#comparable-resource-frontiers).
 
+Use **Link to this configuration** in the explorer to share the exact design. **Link to this comparison** restores the cohort, selected design, resource axes and frontier filter. [Timed Rule 110 example](https://cheyloveday.github.io/lean-proof-optimisation/#explorer?design=9cc9c731636c9a45) · [Permanent time and memory example](https://cheyloveday.github.io/lean-proof-optimisation/#pareto?cohort=permanent&design=l3&resources=xy&frontier=1)
+
 ## Research games
 
 - [Find the previous row](https://cheyloveday.github.io/lean-proof-optimisation/#games/predecessor) accepts any row whose synchronous update matches the target on a ring. A second calculation counts closed walks on the four pairs of bits. A forbidden word and a target with an open path but no closed path illustrate different reasons a predecessor can be impossible. The [counting theorem](../theorems/rule110/README.md#labelled-paths-and-weighted-predecessor-counts) applies to positive widths.
@@ -64,8 +66,10 @@ python3 verification/check_rule110_sweep_reference.py /path/to/lean-kernel-workb
 cmp /tmp/sweep-reference-review.json evidence/verification/rule110/sweep-reference-review.json
 ```
 
-With Node.js 24, check the predecessor counts and resource choices using `node --test verification/test_*_game.mjs`. With the preview running on port 8000 and Playwright and Chromium installed, `node verification/check_games_browser.cjs http://127.0.0.1:8000/` exercises the 13 rounds, wrong answers, replay, keyboard navigation and narrow layouts.
+To recalculate the resource comparisons from public files, run `python3 verification/check_interactive_data.py` with Python 3.10 or newer. It validates the design grid and the finite-check receipt, recomputes replay time and memory from the individual samples, checks the Mertens, Permanent and SHA-256 vectors against their linked receipts and lists the five observed frontiers.
 
-The published file is sufficient to recompute every displayed sweep time and memory value, stratify by the factors, and calculate the five observed frontiers. This aggregation requires no Lean installation. The [verification guide](../REPRODUCIBILITY.md) covers the distinct Lean proof and checker records. See [attribution and rights](../NOTICE.md) for the Workbench and upstream terms.
+With Node.js 24, check the predecessor counts and resource choices using `node --test verification/test_*_game.mjs`. With the preview running on port 8000 and Playwright and Chromium installed, `node verification/check_games_browser.cjs http://127.0.0.1:8000/` exercises the 13 rounds, shared evidence links, keyboard navigation, narrow layouts and reading without JavaScript.
+
+Public aggregation requires no Lean installation. Repeating the original Lean or Python runs requires the pinned inputs described above. The [verification guide](../REPRODUCIBILITY.md) covers the separate Lean proof and checker records. See [attribution and rights](../NOTICE.md) for the Workbench and upstream terms.
 
 GitHub Pages serves the static `main:/docs` publishing source and `.nojekyll` selects direct serving. [GitHub Pages publishing source documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
