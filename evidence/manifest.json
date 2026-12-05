@@ -60,12 +60,12 @@
       "sha256": "f18a8bb05c8c18c3894a8fceba204795669df7b099a04ac74fcc415c5d1a22e8"
     },
     {
-      "bytes": 4464,
+      "bytes": 4618,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "RESULTS.md",
       "role": "historical results and reader routes",
-      "sha256": "9dc7950c6e1d2c38d22c5ed34ffa54b04b834216144cc7b70565b622f8c0098a"
+      "sha256": "195264286bb225f579de7b71d646fc1245db755a440d4737b802d7f8a7aa8a81"
     },
     {
       "bytes": 13863,
@@ -90,6 +90,14 @@
       "path": "case-studies/mertens/README.md",
       "role": "mathematical explanation and reader guidance",
       "sha256": "d2c1a43d8d5855d1d55b507c495b8a99bc5944b3ea0af6cb1e4a7d3bbe6625f4"
+    },
+    {
+      "bytes": 6802,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "case-studies/permanent/README.md",
+      "role": "mathematical explanation and reader guidance",
+      "sha256": "199114e20ae50b82876289a7621ed1753250db66639b0e2eb1c40884574853f5"
     },
     {
       "bytes": 0,
@@ -715,6 +723,14 @@
       "path": "evidence/measurements/recovered/permanent-dependency-paths.json",
       "role": "registry or evidence document",
       "sha256": "33b06937e073acb000b35a3d450d063f3fe08240336f23247370befc72287b7f"
+    },
+    {
+      "bytes": 6678,
+      "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "evidence/measurements/recovered/permanent-packed-fallback.json",
+      "role": "historical Permanent per-case local evaluator outcomes",
+      "sha256": "48a81bee676a184f11669085d0a862fbe48441b5543b54e6cabc598aa69976b0"
     },
     {
       "bytes": 29039,

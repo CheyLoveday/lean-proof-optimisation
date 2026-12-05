@@ -1,0 +1,264 @@
+{
+  "arms": {
+    "fallback": {
+      "attempt_id": "permanent-packed-resource-fallback-v1",
+      "complete_computation_wall_ns": 17469962456,
+      "full_closure_export_bytes": 9820260,
+      "lean_source": "evidence/theorem-sources/families/permanent/l8/Submission.lean",
+      "private_original": {
+        "bytes": 28604,
+        "path": "results/permanent-packed-resource-fallback/local-evaluation/local-evaluation.json",
+        "sha256": "d68f829f258125cbfc5c68c3356c6462ccabae37fe8f83aa6326d728ff09acc5"
+      },
+      "source_sha256": "170cf5617608504fb986e25f3b790ccdd6eed6ec85b52a8032ec78221756ec85",
+      "successful_slots": 15
+    },
+    "packed": {
+      "attempt_id": "permanent-packed-iteration-v1",
+      "complete_computation_wall_ns": null,
+      "full_closure_export_bytes": 9339900,
+      "lean_source": "evidence/theorem-sources/families/permanent/l7/Submission.lean",
+      "private_original": {
+        "bytes": 26316,
+        "path": "results/permanent-packed-iteration/resource-evaluation/local-evaluation.json",
+        "sha256": "dd81d5be7c6555a7b5c36c450f926d87180017fbd1ca964f324c49086c946db0"
+      },
+      "source_sha256": "1c0ab8f6f887a7f74c1867752a92cd26268847bc54affd93fd353cf10549783e",
+      "successful_slots": 10
+    }
+  },
+  "cases": [
+    {
+      "dimension": 6,
+      "fallback": {
+        "median_wall_ns": 25088967,
+        "outcome": "pass",
+        "peak_rss_kb": 83648
+      },
+      "group": "R1",
+      "input": 28064292647,
+      "packed": {
+        "median_wall_ns": 24419064,
+        "outcome": "pass",
+        "peak_rss_kb": 83740
+      }
+    },
+    {
+      "dimension": 6,
+      "fallback": {
+        "median_wall_ns": 25407621,
+        "outcome": "pass",
+        "peak_rss_kb": 83888
+      },
+      "group": "R1",
+      "input": 26230790088,
+      "packed": {
+        "median_wall_ns": 24614176,
+        "outcome": "pass",
+        "peak_rss_kb": 83788
+      }
+    },
+    {
+      "dimension": 6,
+      "fallback": {
+        "median_wall_ns": 24966663,
+        "outcome": "pass",
+        "peak_rss_kb": 83468
+      },
+      "group": "R1",
+      "input": 26754739663,
+      "packed": {
+        "median_wall_ns": 24418213,
+        "outcome": "pass",
+        "peak_rss_kb": 83552
+      }
+    },
+    {
+      "dimension": 6,
+      "fallback": {
+        "median_wall_ns": 24611560,
+        "outcome": "pass",
+        "peak_rss_kb": 83804
+      },
+      "group": "R1",
+      "input": 28361232070,
+      "packed": {
+        "median_wall_ns": 24479960,
+        "outcome": "pass",
+        "peak_rss_kb": 83888
+      }
+    },
+    {
+      "dimension": 6,
+      "fallback": {
+        "median_wall_ns": 24577094,
+        "outcome": "pass",
+        "peak_rss_kb": 83600
+      },
+      "group": "R1",
+      "input": 29556043951,
+      "packed": {
+        "median_wall_ns": 24780371,
+        "outcome": "pass",
+        "peak_rss_kb": 83616
+      }
+    },
+    {
+      "dimension": 12,
+      "fallback": {
+        "median_wall_ns": 238990799,
+        "outcome": "pass",
+        "peak_rss_kb": 169588
+      },
+      "group": "R2",
+      "input": 53794586207,
+      "packed": {
+        "median_wall_ns": 6411698503,
+        "outcome": "pass",
+        "peak_rss_kb": 4931776
+      }
+    },
+    {
+      "dimension": 12,
+      "fallback": {
+        "median_wall_ns": 466509636,
+        "outcome": "pass",
+        "peak_rss_kb": 246916
+      },
+      "group": "R2",
+      "input": 54079857374,
+      "packed": {
+        "median_wall_ns": 6453399944,
+        "outcome": "pass",
+        "peak_rss_kb": 4925612
+      }
+    },
+    {
+      "dimension": 12,
+      "fallback": {
+        "median_wall_ns": 463701722,
+        "outcome": "pass",
+        "peak_rss_kb": 246864
+      },
+      "group": "R2",
+      "input": 54224806958,
+      "packed": {
+        "median_wall_ns": 6375122929,
+        "outcome": "pass",
+        "peak_rss_kb": 4931884
+      }
+    },
+    {
+      "dimension": 12,
+      "fallback": {
+        "median_wall_ns": 411926256,
+        "outcome": "pass",
+        "peak_rss_kb": 230524
+      },
+      "group": "R2",
+      "input": 51875434732,
+      "packed": {
+        "median_wall_ns": 6450480619,
+        "outcome": "pass",
+        "peak_rss_kb": 4935108
+      }
+    },
+    {
+      "dimension": 12,
+      "fallback": {
+        "median_wall_ns": 272277967,
+        "outcome": "pass",
+        "peak_rss_kb": 181356
+      },
+      "group": "R2",
+      "input": 54751654040,
+      "packed": {
+        "median_wall_ns": 6485633370,
+        "outcome": "pass",
+        "peak_rss_kb": 4933236
+      }
+    },
+    {
+      "dimension": 16,
+      "fallback": {
+        "median_wall_ns": 2194257818,
+        "outcome": "pass",
+        "peak_rss_kb": 736620
+      },
+      "group": "R3",
+      "input": 71077100717,
+      "packed": {
+        "median_wall_ns": null,
+        "outcome": "BUILD-ERROR",
+        "peak_rss_kb": null
+      }
+    },
+    {
+      "dimension": 16,
+      "fallback": {
+        "median_wall_ns": 4388291111,
+        "outcome": "pass",
+        "peak_rss_kb": 1312076
+      },
+      "group": "R3",
+      "input": 72835838140,
+      "packed": {
+        "median_wall_ns": null,
+        "outcome": "not-run",
+        "peak_rss_kb": null
+      }
+    },
+    {
+      "dimension": 16,
+      "fallback": {
+        "median_wall_ns": 2176160093,
+        "outcome": "pass",
+        "peak_rss_kb": 730468
+      },
+      "group": "R3",
+      "input": 72703668916,
+      "packed": {
+        "median_wall_ns": null,
+        "outcome": "not-run",
+        "peak_rss_kb": null
+      }
+    },
+    {
+      "dimension": 16,
+      "fallback": {
+        "median_wall_ns": 5508453727,
+        "outcome": "pass",
+        "peak_rss_kb": 1553728
+      },
+      "group": "R3",
+      "input": 70268834944,
+      "packed": {
+        "median_wall_ns": null,
+        "outcome": "not-run",
+        "peak_rss_kb": null
+      }
+    },
+    {
+      "dimension": 16,
+      "fallback": {
+        "median_wall_ns": 1224741422,
+        "outcome": "pass",
+        "peak_rss_kb": 460252
+      },
+      "group": "R3",
+      "input": 69508517010,
+      "packed": {
+        "median_wall_ns": null,
+        "outcome": "not-run",
+        "peak_rss_kb": null
+      }
+    }
+  ],
+  "corpus_commit": "3a2850cd2bb9408623e11089f120c19f58b46844",
+  "lean_version": "4.33.1",
+  "local_cohort_id": "f2dcad742b9144cbc727dd3a",
+  "measurement_boundary": "target-declaration-replay-v1",
+  "official_computation_instructions": null,
+  "proof_gate": "evidence/verification/families/permanent.json",
+  "scope": "Historical local evaluator. Separate runs of the same 15 planned inputs with one retained replay per successful case. RSS values are in KiB. Full-run totals require all slots."
+}
