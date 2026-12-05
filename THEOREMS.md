@@ -44,7 +44,7 @@ The affine bit-two obstruction has two levels. The recovered Lean declaration pr
 | [Mertens](case-studies/mertens/README.md) | Odd-half cancellation and the parity of the half-index |
 | [Permanent](case-studies/permanent/README.md) | Support filtering, injection-based pruning, packed subset iteration and finite carry bounds |
 | [Prime counting](case-studies/primecount/README.md) | Wheel decomposition, constructive membership and bounded arithmetic alternatives |
-| [Partition](case-studies/partition/README.md) | Recurrence equivalence, packed-state representation and proof-order controls |
+| [Partition](case-studies/partition/README.md) | Guarded recurrence and a carry-free packed evaluator proved correct for every natural input. [Lean theorem](evidence/theorem-sources/families/partition/packed-row/PackedPartition.lean#L257-L261) |
 | [Fibonacci](case-studies/fibonacci/README.md) | Fast doubling and shared versus independent computation |
 | [SHA-256](case-studies/sha256/README.md) | Arbitrary-list round equivalence and finite alternative representations |
 | [Polynomial discriminant](case-studies/polydisc/README.md) | Exact cancellation, trimming and resultant identities |

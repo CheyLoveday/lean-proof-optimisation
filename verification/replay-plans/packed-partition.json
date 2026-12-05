@@ -1,0 +1,83 @@
+{
+  "id": "packed_partition",
+  "donor_revision": "7cf40e7e411ffa13676426738e458cd7dc91de00",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "odproof_commit": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "sources": [
+    {
+      "path": "evidence/sources/specifications/partition/Spec.lean",
+      "module": "Spec",
+      "sha256": "035cf32a1b9001023a57726cb9ebe622165455d80443ad8d3590b50aa8360368"
+    },
+    {
+      "path": "evidence/theorem-sources/families/partition/dp/Submission.lean",
+      "module": "ReadableDP",
+      "sha256": "6697241c6f62f443266d0c7f2dc4f49e908b46c184534a8fb4a3e5b43dff37a1"
+    },
+    {
+      "path": "evidence/theorem-sources/families/partition/packed-row/PackedPartition.lean",
+      "module": "PackedPartition",
+      "sha256": "cdd93d912cdb8f88de13ea19ac1de7faf134c29e2ac1ec12406b445e3c8006e5"
+    }
+  ],
+  "targets": [
+    {
+      "theorem_id": "partition.packedStep_eq",
+      "declaration": "PackedPartition.packedStep_eq",
+      "statement": "For every retained index, a carry-free multiply by the radix power and add implements one shifted coefficient update, truncated to the selected width."
+    },
+    {
+      "theorem_id": "partition.packedCoin_eq",
+      "declaration": "PackedPartition.packedCoin_eq",
+      "statement": "All retained digits after the binary multiplicity factors give partAux (k + 1) when the complete row fits the radix."
+    },
+    {
+      "theorem_id": "partition.partAux_lt_radix",
+      "declaration": "PackedPartition.partAux_lt_radix",
+      "statement": "At every k ≤ n and i ≤ n, partAux k i is strictly smaller than radix n."
+    },
+    {
+      "theorem_id": "partition.rows_eq",
+      "declaration": "PackedPartition.rows_eq",
+      "statement": "Every packed row through row n equals the encoding of the corresponding locked partAux row up to column n."
+    },
+    {
+      "theorem_id": "partition.eval_correct",
+      "declaration": "PackedPartition.eval_correct",
+      "statement": "For every n : Nat, PackedPartition.eval n = partitionSpec n."
+    },
+    {
+      "theorem_id": "partition.undersized_radix_carries",
+      "declaration": "PackedPartition.undersized_radix_carries",
+      "statement": "With radix two, packedStep 2 2 1 3 loses the true coefficient two at index one."
+    },
+    {
+      "theorem_id": "partition.eval_zero",
+      "declaration": "PackedPartition.eval_zero",
+      "statement": "PackedPartition.eval 0 = 1."
+    }
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "requested_checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "axiom_free_controls": [
+    "PackedPartition.undersized_radix_carries",
+    "PackedPartition.eval_zero"
+  ],
+  "requested_comparison": "Proof-only verification with the exact locked specification included. There is no separate protected comparator package.",
+  "verification_receipt": "verification/manifests/packed-partition-4.35.0.json",
+  "verified_source_packet": {
+    "path": "evidence/verification/partition/packed-partition-research.zip",
+    "sha256": "acedeea151931621fc694c995aea36285c269aa00bd5a8a7ffad41757df3a2ec"
+  }
+}

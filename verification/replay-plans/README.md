@@ -38,3 +38,5 @@ declaration crosswalk is a separate reader audit. [Observed outcomes](../manifes
 [Observed second-pass outcomes](../SECOND-PASS.md)
 
 The [width-parametric Rule 110 package](rule110-all-widths.json) uses the same preparer and pins the original list specification with three new proof modules. Its principal root proves the exact cycle for every natural `m ≥ 3`. [Observed verification](../manifests/rule110-all-widths-4.35.0.json)
+
+The [packed Partition package](packed-partition.json) pins the specification, the ordinary DP and the packed implementation for Lean 4.35.0. Use the same preparer to recover the recorded Lake inputs. Its principal root proves equality with `partitionSpec` at every natural argument. [Observed verification](../manifests/packed-partition-4.35.0.json)

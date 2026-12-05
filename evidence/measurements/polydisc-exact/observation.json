@@ -1,0 +1,255 @@
+{
+  "cases": [
+    {
+      "expected": "562084649113189481367031603079272005442614742781045191112458917086606420751961982414086266485426953071591131535386642288428400358524941194921952738651360657093850353",
+      "n": 19337098,
+      "polynomial_sha256": "f933233f1e01f3abbb96ac7199d834c3e82f0d8ecf293aea39d0daa3730cb5d1"
+    },
+    {
+      "expected": "-1437475373221515423615709146748564172609479315133942550011246093047173337258904221338662563268181154344436806624326331905334612913874200226104057144892486060212832",
+      "n": 0,
+      "polynomial_sha256": "ab864b7ff5e886b1e5c7433b9f326dbaae6857b5c4a228f28a39544a1e924233"
+    }
+  ],
+  "decisions": [
+    {
+      "n": 19337098,
+      "repeats": [
+        {
+          "aa_ir": 1491509,
+          "saved_ir": -3287072
+        },
+        {
+          "aa_ir": 182602,
+          "saved_ir": -2259330
+        }
+      ],
+      "verdict": "more"
+    },
+    {
+      "n": 0,
+      "repeats": [
+        {
+          "aa_ir": 2358225,
+          "saved_ir": -3486496
+        },
+        {
+          "aa_ir": 2181838,
+          "saved_ir": -2779996
+        }
+      ],
+      "verdict": "more"
+    }
+  ],
+  "exports": {
+    "fused-0": {
+      "bytes": 1239843,
+      "sha256": "856fb34b446e790f894f4c00b7b220b47cd414f93f332c358bf81e7a116d9e37"
+    },
+    "fused-19337098": {
+      "bytes": 1240009,
+      "sha256": "60e9e9c8636423acb511666b7e62c1f33f53e686f3a404e8f597ae0f1d698575"
+    },
+    "reference-0": {
+      "bytes": 1235447,
+      "sha256": "1ab11ec5042e65fa0fe8130a34810847b5112189c63b83b62e0a6b0f0a843b57"
+    },
+    "reference-19337098": {
+      "bytes": 1235613,
+      "sha256": "a6d57a9af9fbad6bedd8b2b5af56a0ddfb1ec974330c463eeb2ab6d08ac66110"
+    }
+  },
+  "intent_sha256": "f80a7db0194a4bfd25b6630e1c0e41c2bd89ed2ff98d761227e2b487b20c2469",
+  "raw_return_sha256": "c4130e30825eb5d68db184bed0d352dcbeec713364b58bde46c0a9efe83c78dc",
+  "records": [
+    {
+      "arm": "reference",
+      "export_sha256": "a6d57a9af9fbad6bedd8b2b5af56a0ddfb1ec974330c463eeb2ab6d08ac66110",
+      "ir": 1364795893,
+      "n": 19337098,
+      "peak_rss_kib": 121908,
+      "profile": "output/000-callgrind.out-03",
+      "profile_sha256": "0eed680c12e46fdc9f4a1169b9de1a2b8759bddcb19ff56e9e61dc8ade638957",
+      "repeat": 1,
+      "wall_ns": 174983418
+    },
+    {
+      "arm": "fused",
+      "export_sha256": "60e9e9c8636423acb511666b7e62c1f33f53e686f3a404e8f597ae0f1d698575",
+      "ir": 1368082965,
+      "n": 19337098,
+      "peak_rss_kib": 121632,
+      "profile": "output/001-callgrind.out-03",
+      "profile_sha256": "52b87da6a747b2497b3ddf03fd698ee7f90b02686c703a48dbafe467f7a3e277",
+      "repeat": 1,
+      "wall_ns": 172701163
+    },
+    {
+      "arm": "copy",
+      "export_sha256": "a6d57a9af9fbad6bedd8b2b5af56a0ddfb1ec974330c463eeb2ab6d08ac66110",
+      "ir": 1363304384,
+      "n": 19337098,
+      "peak_rss_kib": 121684,
+      "profile": "output/002-callgrind.out-03",
+      "profile_sha256": "6515019c5357025d553e82c689c0bc1844df419d314a2937bb07c18d0fcfbc20",
+      "repeat": 1,
+      "wall_ns": 169229338
+    },
+    {
+      "arm": "reference",
+      "export_sha256": "1ab11ec5042e65fa0fe8130a34810847b5112189c63b83b62e0a6b0f0a843b57",
+      "ir": 1355106250,
+      "n": 0,
+      "peak_rss_kib": 121724,
+      "profile": "output/003-callgrind.out-03",
+      "profile_sha256": "67562e749b222acd4f27cc81bb208713c542757b69edcba2b326d6351ae5dcb7",
+      "repeat": 1,
+      "wall_ns": 169323400
+    },
+    {
+      "arm": "fused",
+      "export_sha256": "856fb34b446e790f894f4c00b7b220b47cd414f93f332c358bf81e7a116d9e37",
+      "ir": 1358592746,
+      "n": 0,
+      "peak_rss_kib": 122108,
+      "profile": "output/004-callgrind.out-03",
+      "profile_sha256": "f469cbef0d604cd4c2eedaa6277d441c38099cf21953d057ea2b67a3bc27e9ee",
+      "repeat": 1,
+      "wall_ns": 172278007
+    },
+    {
+      "arm": "copy",
+      "export_sha256": "1ab11ec5042e65fa0fe8130a34810847b5112189c63b83b62e0a6b0f0a843b57",
+      "ir": 1352748025,
+      "n": 0,
+      "peak_rss_kib": 121620,
+      "profile": "output/005-callgrind.out-03",
+      "profile_sha256": "99617b9a40fde2cd41866ec51b006146d4ee107d45fe485e0b8a434bfb527203",
+      "repeat": 1,
+      "wall_ns": 170558526
+    },
+    {
+      "arm": "copy",
+      "export_sha256": "1ab11ec5042e65fa0fe8130a34810847b5112189c63b83b62e0a6b0f0a843b57",
+      "ir": 1354969477,
+      "n": 0,
+      "peak_rss_kib": 122424,
+      "profile": "output/006-callgrind.out-03",
+      "profile_sha256": "1cac6c975d7756a4f7d408cc5cb4432d79f6f04718e795d053c5f3e2bc9ef7b8",
+      "repeat": 2,
+      "wall_ns": 175624391
+    },
+    {
+      "arm": "fused",
+      "export_sha256": "856fb34b446e790f894f4c00b7b220b47cd414f93f332c358bf81e7a116d9e37",
+      "ir": 1355567635,
+      "n": 0,
+      "peak_rss_kib": 121196,
+      "profile": "output/007-callgrind.out-03",
+      "profile_sha256": "dd05c80859e1a1c5b2a9c384f81c837da15ad108330319a9e45a82e84978f5e4",
+      "repeat": 2,
+      "wall_ns": 162186040
+    },
+    {
+      "arm": "reference",
+      "export_sha256": "1ab11ec5042e65fa0fe8130a34810847b5112189c63b83b62e0a6b0f0a843b57",
+      "ir": 1352787639,
+      "n": 0,
+      "peak_rss_kib": 121248,
+      "profile": "output/008-callgrind.out-03",
+      "profile_sha256": "d1affe07e2b073bc22fd86e826ac3ff518abffa8b8f2fdab72b3906e50571618",
+      "repeat": 2,
+      "wall_ns": 163222492
+    },
+    {
+      "arm": "copy",
+      "export_sha256": "a6d57a9af9fbad6bedd8b2b5af56a0ddfb1ec974330c463eeb2ab6d08ac66110",
+      "ir": 1362751512,
+      "n": 19337098,
+      "peak_rss_kib": 121468,
+      "profile": "output/009-callgrind.out-03",
+      "profile_sha256": "81b47934b107f3c1b6e12d5ad6aab6bf2bd1713221d8a57650450d0811c00147",
+      "repeat": 2,
+      "wall_ns": 169447611
+    },
+    {
+      "arm": "fused",
+      "export_sha256": "60e9e9c8636423acb511666b7e62c1f33f53e686f3a404e8f597ae0f1d698575",
+      "ir": 1364828240,
+      "n": 19337098,
+      "peak_rss_kib": 121552,
+      "profile": "output/010-callgrind.out-03",
+      "profile_sha256": "2a3de26dea62f54392e88ea597d0004be0a44653c78eb0f843d62183f5275c25",
+      "repeat": 2,
+      "wall_ns": 179087689
+    },
+    {
+      "arm": "reference",
+      "export_sha256": "a6d57a9af9fbad6bedd8b2b5af56a0ddfb1ec974330c463eeb2ab6d08ac66110",
+      "ir": 1362568910,
+      "n": 19337098,
+      "peak_rss_kib": 121744,
+      "profile": "output/011-callgrind.out-03",
+      "profile_sha256": "a44c40e3357347653182e713b20cfaa3e449e2ce36fc5beff4c19c4270252156",
+      "repeat": 2,
+      "wall_ns": 174029240
+    }
+  ],
+  "request_sha256": "3cf00797ee1c7afaaa1d46fd7e65519c2e648f8582798ad412333e9663c759c8",
+  "status": "COMPLETE",
+  "target": {
+    "controls": "The reference copy is byte-identical. At the historical input, both arms must reject a wrong integer with the same some constructor. A separate compiled fixture checks none and some zero.",
+    "cpu_cores": 2,
+    "decision": "At each input, report fewer when reference-minus-fused Ir exceeds the absolute reference-to-copy difference in both orders. Report more for the reverse sign in both orders. Otherwise report inconclusive.",
+    "exporter_commit": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+    "id": "polydisc-exact",
+    "inputs": [
+      19337098,
+      0
+    ],
+    "lease_seconds": 660,
+    "memory_mib": 4096,
+    "metric": "Callgrind Ir inside target-declaration-replay-v1 on Linux x86-64, Lean 4.33.1. Separate uninstrumented runs record wall time and peak RSS.",
+    "schedule": [
+      [
+        "reference",
+        "fused",
+        "copy"
+      ],
+      [
+        "copy",
+        "fused",
+        "reference"
+      ]
+    ],
+    "selection": "Retain the historical D1 input and add the lowest natural input as a second D1 seed. Freeze exact resultant values before profile collection.",
+    "sources": {
+      "FusedDefs.lean": "4962698392b550f7a47c84de6dddccad4b14e6af695a30fc8622e5cf09716de2",
+      "Spec.lean": "2ae3e1a2d8972346f1a191cee945b8b7023f11238fc45a015f3d6130887bc1e0"
+    },
+    "statement": "Compare two exact Option Int reduction targets for the normal resultant of polyOf n and its derivative.",
+    "timer_sha256": "8d24bb586c8ff75c3f101f8c76fa3707bf4c0b0553b661bcb1d3c8d871ceee9d"
+  },
+  "tools": {
+    "exporter_sha256": "805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5",
+    "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "packages": "libc6:amd64\t2.36-9+deb12u14\nvalgrind\t1:3.19.0-1",
+    "timer_sha256": "8d24bb586c8ff75c3f101f8c76fa3707bf4c0b0553b661bcb1d3c8d871ceee9d",
+    "valgrind": "valgrind-3.19.0",
+    "valgrind_sha256": "4652774bd116cb49951ef74115ad4237cad5021b2bd4d80002f09d986ec438b9"
+  },
+  "wrong_integer_controls": [
+    {
+      "arm": "reference",
+      "exit_code": 1,
+      "n": 19337098,
+      "sha256": "e7f5a0e6ec229b00dbc1cab049cd655dbb77ebc132da8f0e5d9345cf4031d0f4"
+    },
+    {
+      "arm": "fused",
+      "exit_code": 1,
+      "n": 19337098,
+      "sha256": "29556eb6922804eb3fbe6ecac53185f25228c5a8eb2383cbea9345fd395a5878"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 Generated reading copy. Edit the [theorem registry](../evidence/theorem-registry.jsonl).
 
-Registry SHA-256 `b47ebd93f71f1b962fc7993b3652c4decd0804f100f6ca3ee468907e297f74ec`.
+Registry SHA-256 `2c12f5736876e94a52931faf698d20d7bdd22bcaa26ae2b7e993656754713a67`.
 Generate with `python3 verification/registry_crosswalk.py` from the repository root.
 
 The [theorem overview](../THEOREMS.md) explains domains and bridges. Each
@@ -142,6 +142,13 @@ The 1,290 discovery-only snapshots remain in the machine registry.
 | `partition.coin-recurrence` | `Submission.partAux_coin` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/dp/Submission.lean#L34) |
 | `partition.dp-implementation` | `Submission.impl_correct` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/dp/Submission.lean#L150) |
 | `partition.packed-generating-function` | Ordinary argument or finite certificate | PROVED | [Inspect](../theorems/combinatorics/README.md) |
+| `partition.packedStep_eq` | `PackedPartition.packedStep_eq` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/packed-row/PackedPartition.lean#L89) |
+| `partition.packedCoin_eq` | `PackedPartition.packedCoin_eq` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/packed-row/PackedPartition.lean#L183) |
+| `partition.partAux_lt_radix` | `PackedPartition.partAux_lt_radix` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/packed-row/PackedPartition.lean#L226) |
+| `partition.rows_eq` | `PackedPartition.rows_eq` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/packed-row/PackedPartition.lean#L242) |
+| `partition.eval_correct` | `PackedPartition.eval_correct` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/packed-row/PackedPartition.lean#L257) |
+| `partition.undersized_radix_carries` | `PackedPartition.undersized_radix_carries` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/packed-row/PackedPartition.lean#L264) |
+| `partition.eval_zero` | `PackedPartition.eval_zero` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/packed-row/PackedPartition.lean#L266) |
 | `partition.row-equivalence` | `Submission.scanRows_eq` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/dp/Submission.lean#L130) |
 | `partition.row-rw-simp-equivalence` | `Submission.rowStepGo_correct` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/dp-simp/Submission.lean#L71) |
 | `partition.scan-invariant` | `Submission.rowStepGo_correct` | FORMALISED | [Inspect](../evidence/theorem-sources/families/partition/dp/Submission.lean#L71) |

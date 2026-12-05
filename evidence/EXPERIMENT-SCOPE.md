@@ -16,6 +16,8 @@ The historical data bind Lean 4.33.1 where the receipts identify it. This review
 
 ## Measurement boundaries
 
+The December polynomial discriminant replay adds a bounded record outside the original 83 comparison rows. Both implementations certify the exact signed result of the normal-resultant helper at two fixed inputs. Each input has two replay orders with a byte-identical reference copy. The reported increases in Callgrind instruction references apply to these declaration replays. The hosted wall and peak RSS samples are separate measurements. [Exact-value case](../case-studies/polydisc/README.md#exact-value-replay) · [All recorded samples](measurements/polydisc-exact/RESULTS.md)
+
 | Objective | Observation and interpretation |
 | --- | --- |
 | Elaboration | Prime count records whole-file wall time, child CPU and Lean profiler phases. The ordinary A and B counts are unequal. The traced calls stay separate. |

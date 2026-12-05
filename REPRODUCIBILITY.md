@@ -20,6 +20,8 @@ Use the exact case records linked from [Results](RESULTS.md). For a reduction, d
 
 A donor report or missing raw archive is cited as provenance in the registry. The portable receipts retain selected observations with original hashes and explicit coverage. Reproducing every historical run also needs its tool, retained target artefact and matched environment. [Measurement scope and gaps](evidence/EXPERIMENT-SCOPE.md)
 
+The polynomial discriminant replay packet includes the frozen request with the exact-value target generator and determinant oracle, and the raw return with all twelve Callgrind profiles, native samples and export controls. The receipt binds both tarballs and every measured profile by SHA-256. Divide the runs by input and repeat, then subtract the reference count from the fused count and compare the increase with the absolute reference-to-copy difference. [Replay packet](evidence/measurements/polydisc-exact/replay-files.zip) · [Recorded observations](evidence/measurements/polydisc-exact/observation.json)
+
 To check the public interactive data, run `python3 verification/check_interactive_data.py`. It checks the configuration grid, recalculates the reported times and memory peaks from retained samples, checks the other three resource vectors against their receipts and computes all five observed frontiers. It also confirms that the data file matches the independent finite-check receipt. [Scope and browser checks](docs/INTERACTIVE-EVIDENCE.md#reproduce-the-reading-view-and-data)
 
 ## Rebuild the figures and reading copy
@@ -42,6 +44,13 @@ The retained v1 chart has a separate command, `python3 figures/render_sha256.py`
 The replay plans identify the exact Lean modules, toolchain and named declarations. The plans and source bundle preparer are reader-accessible. The odProof manifests record the executed checker outcomes from the private hosted environment. A full historical Workbench replay can require the original project, lock or cache. [Source preparation](verification/replay-plans/README.md) · [Observed verification](verification/manifests/README.md)
 
 The second pass provides source-bound finite controls for Mertens and the Rule 110 pulse with independent proof and reader review. [Second-pass reproduction commands and verification](verification/SECOND-PASS.md)
+
+For packed Partition, prepare the three exact modules in a new directory and run the finite worked example with Python. The example checker covers 6,607 retained digits, including intermediate rows and shifts. The universal equality is covered by the separate Lean proof. [Replay plan](verification/replay-plans/packed-partition.json) · [Hosted proof receipt](verification/manifests/packed-partition-4.35.0.json)
+
+```sh
+python3 verification/replay-plans/prepare.py verification/replay-plans/packed-partition.json /tmp/workbench-packed-partition
+python3 evidence/theorem-sources/families/partition/packed-row/check_examples.py
+```
 
 ## Run the spatial-period example
 

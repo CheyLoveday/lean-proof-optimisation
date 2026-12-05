@@ -36,3 +36,7 @@ Two further Lean 4.35.0 packages completed the six-checker and strict axiom gate
 ## Rule 110 across ring widths
 
 The four-root completion verifies exact preperiod two and least period $6m$ for every width $4m\ge12$ under the frozen list update. The named-root manifest also binds the cyclic list bridge, the local update table and the marker table. [Manifest](rule110-all-widths-4.35.0.json) · [Printed theorem and axioms](rule110-all-widths-4.35.0-build.txt) · [Campaign and build attempts](rule110-all-widths-campaign.json)
+
+## Packed Partition
+
+The proof-only Modal run verifies `PackedPartition.eval_correct` in Lean 4.35.0. All six checkers passed on the candidate export. The seven roots include the radix-two carry control and the calculation at zero, both axiom free. The coverage record reports 160 project declarations and the strict audit reports `propext` and `Quot.sound` across the export. [Manifest](packed-partition-4.35.0.json) · [Verified source packet](../../evidence/verification/partition/packed-partition-research.zip) · [Replay plan](../replay-plans/packed-partition.json)

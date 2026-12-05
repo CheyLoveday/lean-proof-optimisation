@@ -1,0 +1,153 @@
+{
+  "axiom_free_controls": [
+    "PackedPartition.undersized_radix_carries",
+    "PackedPartition.eval_zero"
+  ],
+  "candidate_export_sha256": "fe6c75ef7706bc0f5b415d3d1bc86e818150947853a97425ba77be2b22956fbe",
+  "candidate_source_sha256": "61eb7d9c22a4648d7592d486dafbd7680d747637f95905d2f787ad0ba02dd8e0",
+  "checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "comparison": "NOT_REQUESTED",
+  "consumer_acceptance": "NOT_ASSERTED",
+  "controller_binding": {
+    "checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ],
+    "commit": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+    "image_id_sha256": "b20778883aa348cc532a27d2a167742296ea51199e4f057dda179dc0ad0e4aef",
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "modal_sdk_version": "1.6.4",
+    "odproof_version": "0.1.0.dev0",
+    "origin": "https://github.com/CheyLoveday/odproof.git",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "runtime_sha256": "90237f130a76db33868b6550379702256258b7e88d9c0faf109f0351e3c49a5b"
+  },
+  "gate": "QUALIFIED",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "measurement_scope": "One hosted verification run; stage CPU time and cgroup memory peak.",
+  "native_receipt_stage_wall_time": "NOT_RECORDED",
+  "observed_export_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "odproof_selection_commit": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "project_declarations": 160,
+  "publication_repository": null,
+  "publication_revision": null,
+  "reference_role": "Same candidate export",
+  "remote_validation": "VERIFIED",
+  "request_sha256": "b8b90240db063bee0c009fdb3006a52e019b3eb3b7d50cdb9400d8ed5c664576",
+  "result_sha256": "322f3ffb00e4f2073adb18bfbafc4d4e857b02d72965f4f391a58412a3affcdc",
+  "scope": "Selected Lean source, proof-only, same-package coverage",
+  "selection_recording": "PRE_DISPATCH",
+  "selection_sha256": "9b58e566f6bf1111b345fe5a53dc4026fd64b5add57f38e8d9bec3e20e8b92ff",
+  "stage_measurements": [
+    {
+      "cpu_ms": 3295,
+      "exit_code": 0,
+      "peak_memory_bytes": 701091840,
+      "stage": "candidate-build"
+    },
+    {
+      "cpu_ms": 9445,
+      "exit_code": 0,
+      "peak_memory_bytes": 2554593280,
+      "stage": "candidate-export"
+    },
+    {
+      "cpu_ms": 8891,
+      "exit_code": 0,
+      "peak_memory_bytes": 133775360,
+      "stage": "export-inventory"
+    },
+    {
+      "cpu_ms": 962,
+      "exit_code": 0,
+      "peak_memory_bytes": 28594176,
+      "stage": "coverage"
+    },
+    {
+      "cpu_ms": 1306,
+      "exit_code": 0,
+      "peak_memory_bytes": 31387648,
+      "stage": "checker-leanchecker"
+    },
+    {
+      "cpu_ms": 1575,
+      "exit_code": 0,
+      "peak_memory_bytes": 24842240,
+      "stage": "checker-leanchecker-paranoid"
+    },
+    {
+      "cpu_ms": 1531,
+      "exit_code": 0,
+      "peak_memory_bytes": 28221440,
+      "stage": "checker-lean4lean"
+    },
+    {
+      "cpu_ms": 711,
+      "exit_code": 0,
+      "peak_memory_bytes": 18010112,
+      "stage": "checker-nanoda"
+    },
+    {
+      "cpu_ms": 2650,
+      "exit_code": 0,
+      "peak_memory_bytes": 67297280,
+      "stage": "checker-con-leche"
+    },
+    {
+      "cpu_ms": 1086,
+      "exit_code": 0,
+      "peak_memory_bytes": 128102400,
+      "stage": "checker-con-ron"
+    },
+    {
+      "cpu_ms": 9336,
+      "exit_code": 0,
+      "peak_memory_bytes": 144007168,
+      "stage": "upstream-check"
+    },
+    {
+      "cpu_ms": 8845,
+      "exit_code": 0,
+      "peak_memory_bytes": 128614400,
+      "stage": "strict-axiom-audit"
+    }
+  ],
+  "status": "VERIFIED",
+  "target_id": "packed-partition",
+  "target_sha256": "a9fe8a8b488d9e4dc20ef84224db99450ce83924c4b5a1bb659f21966a39e37d",
+  "targets": [
+    "PackedPartition.packedStep_eq",
+    "PackedPartition.packedCoin_eq",
+    "PackedPartition.partAux_lt_radix",
+    "PackedPartition.rows_eq",
+    "PackedPartition.eval_correct",
+    "PackedPartition.undersized_radix_carries",
+    "PackedPartition.eval_zero"
+  ],
+  "verification": "PASS",
+  "vm_cleanup": "CONFIRMED",
+  "workbench_request_sha256": "258cb9311e035f2777ceef3a1680bfade506abdba48075f2ebff73ec4bd2f783"
+}
