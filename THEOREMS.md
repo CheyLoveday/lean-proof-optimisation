@@ -28,7 +28,7 @@ The theorem registry identifies each statement, hypotheses, source, recorded pro
 | Closed paths, exact trace and weighted pushforward | Positive-width rings for the trace identity. The fibre formulation also accounts for width zero. |
 | Coupled state | Exact adjacent-pair update and lossless projection. Performance of alternate circuit models remains open. |
 
-[Statements, arguments and diagrams](theorems/rule110/README.md)
+[Statements, arguments and diagrams](theorems/rule110/README.md) · [The Geometry of Causality](publications/rule110-geometry/README.md)
 
 ## Arithmetic representations
 

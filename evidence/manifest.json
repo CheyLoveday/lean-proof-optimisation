@@ -36,20 +36,20 @@
       "sha256": "749ab10530bad4a1aa5ccea842b95279b8c7e1ee0614042b73513df8a171f133"
     },
     {
-      "bytes": 9509,
+      "bytes": 9764,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "READINESS.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "b7ecc012b53f5255139068b0f32146dbe10d31bafea4a1480412cfedf6010b48"
+      "sha256": "1c7ddd175e03bb84465a93b3738eb50b68b0ce852f5d6e7c2c988d98cf0f199f"
     },
     {
-      "bytes": 6016,
+      "bytes": 6106,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "README.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "32e80f734ca866da4a6728852b80f7ee1de90814daa6d54c2ba903a120b21413"
+      "sha256": "c30e8bb0a128ef97a9dcd577d2f1649b7e9b230c337784f6f9677aa529480be8"
     },
     {
       "bytes": 6729,
@@ -76,12 +76,12 @@
       "sha256": "55a7f1cb2acb60c4e91b15f5f9ca718afae936c4d5d24b028c02e7db3f8668b8"
     },
     {
-      "bytes": 6068,
+      "bytes": 6140,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "THEOREMS.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "33ea825ab7489e00f77fedb308ea3bb4cf4cad7fbc6253b5b2477ccf24859c8d"
+      "sha256": "f77b3dfedcda6c82107eced0f9fc705785b65a6d5fa3e6f4aeec0c927650f878"
     },
     {
       "bytes": 2970,
@@ -4406,6 +4406,94 @@
       "path": "methodology/contribution-framework/odskills-review-readiness.patch",
       "role": "verification and reproducibility artefact",
       "sha256": "a14f3612a3b48449538797b3cfa38cfbe590949b806fefe7e817f25ddc4d852b"
+    },
+    {
+      "bytes": 1865,
+      "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/README.md",
+      "role": "Rule 110 article landing page, citation and reader routes",
+      "sha256": "09077a08f04e23c3ecdec508f88aabf5ed0c4f2d2f1f4368a8cc857b27b613fe"
+    },
+    {
+      "bytes": 798,
+      "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/SHA256SUMS",
+      "role": "Rule 110 article integrity manifest",
+      "sha256": "6de042d8d81ba6cde98843376fe26c7143ae7e952762961359a29e6fd6202d67"
+    },
+    {
+      "bytes": 17481,
+      "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/SUPPLEMENT.md",
+      "role": "Rule 110 article supplement and declaration crosswalk",
+      "sha256": "2e0a5332a2440a727d8240b8aed8fa0fece6e0ea8c8955b422254d0f83e45f50"
+    },
+    {
+      "bytes": 4186,
+      "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/VERIFICATION.md",
+      "role": "Rule 110 article verification and redistribution record",
+      "sha256": "49e92c4e56f72be7dd66a10cd9009193728dd8d417bb1318aa16219ee2848e44"
+    },
+    {
+      "bytes": 810,
+      "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/build-pdf.sh",
+      "role": "reproducible Rule 110 article build",
+      "sha256": "9913a5641a3ba181492e4d5fa6d157e28b8316e899ed7ef3160c7745f9f64cb5"
+    },
+    {
+      "bytes": 185305,
+      "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/manuscript.pdf",
+      "role": "generated standalone Rule 110 article PDF",
+      "sha256": "0e1eb1710fbddbb2c97381c6d58ee081727bab14703106a8ded7f8d94329ca1f"
+    },
+    {
+      "bytes": 27942,
+      "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/manuscript.tex",
+      "role": "editable Rule 110 article source",
+      "sha256": "50984d8e4aa7572c9154ff8f74faa479a36e9ee6292157ba2f58c27c3d0053f3"
+    },
+    {
+      "bytes": 1731,
+      "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/plot-benchmark.py",
+      "role": "Rule 110 historical benchmark plot generator",
+      "sha256": "8a15d11b1e1229c4e4a924ad686d281376f273d95404d73c8ddcb7cd3c93906b"
+    },
+    {
+      "bytes": 2253,
+      "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/plot-phase.py",
+      "role": "Rule 110 exact phase plot generator",
+      "sha256": "9833f53269ecc5c8246d3368c5c120277ff092e776bf0012f0efcfa55bbb11b0"
+    },
+    {
+      "bytes": 12911,
+      "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/replay.py",
+      "role": "exact Rule 110 finite calculations and historical panel checks",
+      "sha256": "a2339ee3369fa48bf673b0f93c5d4a3aa02c5ce2a55615a046463be209bc3d27"
+    },
+    {
+      "bytes": 6144,
+      "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/results.json",
+      "role": "generated exact Rule 110 finite results and matched means",
+      "sha256": "73ee5bf7576479f25bc85465f03c6e879bfc0d2eaffb7952a1e2fa304f7e9514"
     },
     {
       "bytes": 9047,

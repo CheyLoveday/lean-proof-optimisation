@@ -25,6 +25,7 @@ The Lean Kernel Workbench follows the same question through arithmetic, combinat
 | Reader | Route |
 | --- | --- |
 | Mathematics | [Find a theorem by question](THEOREMS.md#find-a-theorem-by-question) and the [Lean crosswalk](verification/CLAIM-CROSSWALK.md) |
+| Rule 110 paper | [The Geometry of Causality](publications/rule110-geometry/README.md) |
 | Talk readers and speakers | [Six 90-second scripts](talks/README.md) · [Six-minute introduction](talks/six-minutes.md) · [Eighteen-minute research talk](talks/eighteen-minutes.md) |
 | Verified transformations | [Eight case studies](THEOREMS.md#case-studies) and the [mathematical method](METHODOLOGY.md) |
 | Performance and trade-offs | [Results](RESULTS.md), exact cohorts and [limitations](LIMITATIONS.md) |

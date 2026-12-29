@@ -1,0 +1,225 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=26mm,vmargin=22mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype,xcolor}
+\usepackage[colorlinks,linkcolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\textfraction}{.08}
+\newcommand{\trace}{\operatorname{tr}}
+\newcommand{\repo}{https://github.com/CheyLoveday/lean-proof-optimisation}
+\title{The Geometry of Causality\\[.3em]\large Information, Dynamics and Verified Computation in Rule 110}
+\author{Chey G. A. Loveday\\\small Overdog.ai}
+\date{December 2026 \quad\textbullet\quad Revision 2}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Rule 110 updates a binary line from overlapping three-cell neighbourhoods. We describe three consequences of that overlap: a sharp asymmetric region of causal dependence, a travelling defect with an exact relation between time and spatial phase, and a cyclic predecessor law that counts the inputs compatible with an observation. On rings of width $4m$, $m\geq3$, a specified one-cell perturbation enters a cycle after two steps, with least period $6m$. A four-state transfer matrix counts predecessors exactly and extends to mismatch-weighted reconstruction and collision probabilities. We then explain how a different representation permits four generations to be fused into a single proved block in Lean. On the historical matched panel the four-step implementation regressed at depth two and used fewer replay instructions at depths four and eight. The intrinsic mathematics, correctness theorem and finite measurements concern different questions about the same update.
+\end{abstract}
+
+\section{A local rule and a global system}
+
+An elementary cellular automaton has one bit at each site and updates all sites simultaneously by the same three-input rule. Write $x(i)$ for the bit at site $i$ and $(Fx)(i)=f(x(i-1),x(i),x(i+1))$. We use $i\in\mathbb Z$ for the infinite line and $i\in\mathbb Z/N\mathbb Z$ for a ring of positive width $N$. The left and right neighbours on a ring can coincide at small widths. The update always reads the old row, including across the cyclic seam.
+
+\begin{center}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Neighbourhood & 000 & 001 & 010 & 011 & 100 & 101 & 110 & 111\\
+\midrule
+$f$ & 0 & 1 & 1 & 1 & 0 & 1 & 1 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Wolfram used elementary rules to study deterministic self-organisation in statistical mechanics \cite{wolfram}. Cook proved that Rule 110 can perform universal computation \cite{cook}. Here we ask when a change can be observed, when a trajectory returns and which earlier rows can give an observed row. The Lean Kernel Challenge supplies a separate efficiency question \cite{sair}. It fixes a 256-site ring, takes the low 32 bits of a natural-number input as a seed and the high bits as a generation count, and asks for the final row in ordinary binary encoding. The initial row begins with \texttt{10}, followed by 254 seed-derived bits. The travelling defect studied below begins with \texttt{01}. A competing implementation must agree with the locked specification at every natural-number input. Lean's kernel evaluates the computation while checking the answer, and the contest measures the instruction cost of this check. The mathematical and computational questions share the local table, but require distinct proofs.
+
+\section{Causal geometry and the lifetime of a defect}
+
+Use addition in $\mathbb F_2$ for XOR. Since $C+R+CR$ is Boolean OR and the sole further switch is $111$, the local polynomial is
+\begin{equation}\label{eq:anf}
+ f(L,C,R)=C+R+CR+LCR.
+\end{equation}
+Write $a,b,c$ for the incoming differences in two rows. Substituting $L+a,C+b,R+c$ and adding the original value gives
+\begin{align*}
+ \Delta f={}&CRa+(1+R+LR)b+(1+C+LC)c\\
+             &+(1+L)bc+Rab+Cac+abc.
+\end{align*}
+The linear coefficients are the three single-coordinate sensitivities in the given neighbourhood. The other terms matter when the incoming differences meet. For example, the rows with cyclic width 256 and little-endian packed values $22$ and $26$ differ at two adjacent sites and both update to $31$. At site three of the first row, $(L,C,R)=(1,0,1)$ and $(a,b,c)=(1,1,0)$. The linear part of $\Delta f$ is one, cancelled by the term $Rab$. Kari gives the same local collision \cite[Example~15]{kari}.
+
+\textbf{Sharp dependence interval.} For every $t\geq0$, $(F^t x)(i)$ depends only on
+\begin{equation}\label{eq:cone}
+ [i-\lceil 2t/3\rceil,\ i+t].
+\end{equation}
+Each endpoint is necessary on the infinite line. A moving perturbation would have to move right at maximal speed for three consecutive updates to carry the extreme left input across an ordinary three-step cone. To do so it must act as the left input at each of the three updates. The coefficient $CR$ says that both other inputs at each such gate must be one.
+
+To see the obstruction, write the first five unchanged inputs immediately to the right of the putative perturbation as $b,c,d,e,g$. The first gate requires $b=c=1$. The second requires $f(b,c,d)=f(c,d,e)=1$. The first equality forces $d=0$ and the second forces $e=1$. Then $f(d,e,g)=f(0,1,g)=1$ for either $g$. The next gate needs the update of these three unchanged intermediate ones to be one. The triple $111$ gives zero. Hence the three-step map has input radii $(2,3)$. For $t=3q+r$, composition with $r$ ordinary radius-one steps yields left radius $2q+r$ and right radius $3q+r$.
+
+For the right input endpoint, a single one on a zero row reaches the leftmost possible site at each step because $001$ emits one. For the left endpoint use the site-zero flip of the period-four row in Section~\ref{sec:wave}. It reaches sites 1 and 2 at times 1 and 2, and the rightmost defects at times 2, 3 and 4 are at sites 2, 2 and 3. Thereafter the shape moves right two sites every three updates. These witnesses apply at arbitrary depth on the infinite line. As a forward influence region, Equation~\eqref{eq:cone} has left radius $t$ and right radius $\lceil 2t/3\rceil$. Which sites actually change depends on the background. The upper bound lifts through a periodic row on a ring, where sites can wrap or coincide and the infinite-line endpoint minimality need not persist.
+
+\textbf{Defect memory.} A one-cell change survives at least one update on any infinite row, and it survives two. For the first assertion the three potentially affected outputs depend on the five bits centred on the flip. For the second, the five potentially affected outputs depend on nine bits. Evaluating these complete local tables, the two outputs differ somewhere in each context. Survival at step two implies survival at step one, since equal rows have equal successors. At width 256 the rows \texttt{0x2e8} and \texttt{0x3e8} differ only at site eight and first coincide at step three, at \texttt{0x3b7}. The same pair extended by zeros gives the infinite-line witness: after three updates the support of each is confined to the initial nonzero block enlarged by three sites on each side, an interval that injects into the 256-ring. The one-site bound and the two-site counterexample together exhibit the effect of overlapping nonlinear terms.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.94\linewidth]{rule110-cone-extinction.pdf}
+\caption{Input sites in the sharp cone for a fixed output site, and differences between the two explicit 256-site trajectories before coalescence. The forward cone of a fixed input reverses the two horizontal radii.}
+\label{fig:cone}
+\end{figure}
+
+\section{Coherent motion and observational phase}\label{sec:wave}
+
+For $N=4m$, start with the repeated row $1110$, flip the bit at site zero, and call the resulting row $X_0$. Write $X_t=F^tX_0$ and $\tau_s x(i)=x(i-s)$ for translation right by $s$. The unperturbed background at time $t$ has its zero at residue $3+2t\bmod 4$. This follows by checking four sites. The defect sets for the first six times are
+\[
+ \{0\},\ \{-1,1\},\ \{-1,1,2\},\ \{-2,-1,2\},\
+ \{-3,-2,-1,1,3\},\ \{1,3,4\}.
+\]
+To obtain the next set, compare the affected output neighbourhoods with the translated background. Outside the one-site enlargement of the current set every input still equals the background. The displayed calculation is valid on every ring $N\geq12$ divisible by four. Across the five transitions the defect span is at most six, and a site read in the affected window cannot differ from a defect site by more than eight. Thus modular arithmetic creates no additional identifications in the reads. The same calculation works without wrapping on the infinite line.
+
+Put $W=X_2$. The time-five set and background are the translates by two of their time-two counterparts, so $F^3W=\tau_2W$. The numbers of cyclic occurrences of \texttt{00} in $W,FW,F^2W$ are respectively $2,3,1$. Thus a temporal phase change cannot be mistaken for a spatial translation. There is a unique \texttt{000} in each of $W$ and $FW$, and a unique \texttt{00} in $F^2W$. Each of the three phases therefore has least spatial period $N$. The rule is the same at every site, so $F\tau_s=\tau_sF$. A temporal return must take $3q$ steps and translate by $2q\equiv0\pmod N$. Its least positive time is $3N/2=6m$. The row $X_1$ has no \texttt{00}, so it is outside the recurrent part. If $X_0$ were recurrent, its image $X_1$ would be recurrent as well. This proves exact preperiod two. At widths four and eight the corresponding preperiods and periods are $(1,2)$ and $(0,16)$.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{travelling-phase.pdf}
+\caption{Sites changed by the defect relative to the unperturbed background at width 256. The left panel follows the two-site displacement from time two to time five. The right panel shows wrapping and the return to the time-two row after 384 more updates. The phase coordinate $q$ covers both time and translation.}
+\label{fig:wave}
+\end{figure}
+
+For $N=4m$ with $m\ge3$, the joint time-space states $\tau_s F^rW$, with $0\le r<3$ and $s\bmod N$, are all distinct by the phase markers. They admit coordinate $q=2r+3s\pmod{3N}$, which recovers $r$ modulo three then $s$ modulo $N$. Taking a time step adds two, including when $r=2$ and the step increases $s$ by two. Taking a spatial step adds three. The $3N$ states split into two temporal orbits, distinguished by parity of $q$, exchanged by a one-cell shift. A single cell observes the binary signal $A(q)=(\tau_sF^rW)(0)$. A time history is a sample of this same signal in steps of two. This explains why the phase variable can represent joint time-space observation; the number of observations required to reconstruct a phase is a separate question. Related de Bruijn diagrams describe a two-site, three-generation displacement with periodic background \texttt{1110} \cite{martinez}. The seed and ring-width classification here comes from the explicit defect and marker calculation.
+
+\section{Reverse reconstruction requires the seam}
+
+A step of Rule 110 need not be reversible. To reconstruct, retain the two inputs shared by consecutive neighbourhoods. From $(a,b)$ there is an edge to $(b,c)$ labelled by $f(a,b,c)$. After a zero label the pair lies in $\{00,11\}$. A following one and zero leave only $00$. Further zeros keep that state; a subsequent one forces $01$, from which no zero is possible. Thus $010^k10$ for $k\geq1$ is forbidden in any one-step image. The case $k=1$ is the shortest forbidden word identified by Kari \cite[Example~14]{kari}. The condition also holds after any positive time, because the last step has the same rule.
+
+\begin{figure}[htbp]
+\centering
+\begin{minipage}{.53\linewidth}
+\includegraphics[width=\linewidth]{rule110-predecessor.pdf}
+\end{minipage}\hfill
+\begin{minipage}{.41\linewidth}
+\small
+Each edge emits a bit $z$. For target bit $y_i$, give it weight $1$ when $z=y_i$ and weight $u$ otherwise. Multiply one matrix per target site, then sum the entries that return to the same pair at the cut. For $u=0$ only exact matches contribute. For $u=1$ all input rows contribute.
+\end{minipage}
+\caption{The four overlapping pair states and the mismatch-weighted reconstruction construction. The trace enforces a closed path at the cyclic seam.}
+\label{fig:predecessor}
+\end{figure}
+
+For a specified indexed cyclic output $y$, define $T_z$ by putting a one in the entry for each directed edge labelled $z$, with zero elsewhere. A predecessor $x$ supplies the closed sequence of pairs $(x_{i-1},x_i)$, cut at a fixed index. Conversely the overlap and final closure recover every cell consistently, and the label enforces the local rule. This is a bijection. Hence, for $N>0$,
+\begin{equation}\label{eq:trace}
+ \nu(y)=\#\{x:Fx=y\}=\trace(T_{y_0}\cdots T_{y_{N-1}}).
+\end{equation}
+Multiplication over the naturals counts multiplicity, the Boolean semiring detects whether any compatible predecessor exists, and arithmetic modulo two gives only parity. Already at width one the all-zero row has two predecessors. The empty product has trace four whereas there is one empty row, so Equation~\eqref{eq:trace} needs positive width. Summing $w(y)\nu(y)$ regroups the sum of any row weight $w(Fx)$ by fibres. The diagonal sum for cyclic predecessors also appears in Jeras and Dobnikar \cite[Section~4.4]{jeras}.
+
+At width eight there are 154 cyclic image rows, whereas 206 avoid \texttt{01010}. Even testing open predecessors for every seam-crossing factor of length eight leaves 186 rows. For example, \texttt{00000001} survives these open tests and has no closed predecessor. An open predecessor for the indicated cut is \texttt{0000000001}. Open tests can use a different incompatible endpoint pair for each cut. The exact image counts and the distribution of fibre sizes are distinct outputs of the finite replay.
+
+\section{Statistics of deterministic evolution}
+
+\textbf{Activity on a specified ensemble.} Take width 256 and sample $q$ uniformly from the 768 joint time-space phases of the seed in Section~\ref{sec:wave}. The tile $A(q),A(q+2),A(q+3),A(q+5)$ reads two adjacent sites at two successive times. A corner is active when its bit is one. Each corner is active in 571 phases because a shift of $q$ permutes the carrier. Exactly two phases have all four corners active. Their joint probability is $2/768\simeq0.002604$, versus the independent-marginal product $(571/768)^4\simeq0.306$. This product is a reference calculation. The four events come from one evolving row. The all-active tile is equivalent to the local preceding word \texttt{0110}: the two adjacent cells must be one, and their two outputs both equal one precisely when both exterior neighbours are zero. Counting this word in the three temporal phases gives $(0,1,1)$, consistent with reconstructing the tile at every $q$.
+
+\textbf{Finite-temperature reconstruction.} Fix a target $y$ and score a candidate input by $E_y(x)=d_H(Fx,y)$, the Hamming mismatch. For $u=e^{-\beta}$ with $\beta\ge0$, let $Z_y(u)=\sum_x u^{E_y(x)}$. The same closed paths now multiply one edge weight per site, so
+\begin{equation}\label{eq:partition}
+ Z_y(u)=\trace\!\left(\prod_{i=0}^{N-1}(T_{y_i}+uT_{1-y_i})\right).
+\end{equation}
+Taking $u=0$ recovers $\nu(y)$, with the convention that a zero-energy row contributes one. Every other row contributes at most $u$ for $0\le u\le1$, giving the finite bound
+\[
+ 0\le Z_y(e^{-\beta})-\nu(y)\le (2^N-\nu(y))e^{-\beta}.
+\]
+The width-eight target \texttt{00000001} starts at degree one with coefficient four. At high inverse temperature the total weight tends to zero, while rows one bit away dominate the nonzero weights. This example separates a nearly realisable observation from exact predecessor existence.
+
+\textbf{Two replicas and collisions.} If the inputs are two independent uniformly random indexed rows, the probability of equal outputs is $2^{-2N}\sum_y\nu(y)^2$. For a fixed $y$ the square is the trace of the tensor product of its matrix product with itself. Summing over the same output label at each site gives
+\begin{equation}\label{eq:collision}
+ \sum_y\nu(y)^2=\trace\bigl((T_0\otimes T_0+T_1\otimes T_1)^N\bigr).
+\end{equation}
+At width 256, counting accepted label words in the Boolean pair automaton gives a support fraction of approximately $1.355413\times10^{-6}$ of all binary rows. The paired transfer gives collision entropy $H_2=-\log_2\Pr(Fx=Fx')\simeq217.97038$ bits. The exact integers are retained with the replay. The first quantity counts distinct outputs once, while the second depends on squared probabilities. Shannon entropy uses $-\sum_y p_y\log_2 p_y$ and is a different statistic. These are finite one-step quantities for the uniform input law, distinct from the coherent phase ensemble.
+
+\section{Representations that preserve the next operation}
+
+The competition asks for a kernel-reducible natural-number program. Let $P$ be an admissible set with $x\in P$ and $F(P)\subseteq P$. Suppose the encoding $E$ and representation update $G$ satisfy $GE(y)=E(Fy)$ for every $y\in P$. All $F^ty$ stay in $P$ for $y\in P$, so induction gives $G^tE(x)=E(F^tx)$. If $DE(y)$ returns the specified output for every $y\in P$, the readout $D$ gives that output at each depth. In particular the implementation need only maintain what successive updates and the final readout require. Exact reconstruction of a smaller canonical form after each substep is optional if a guarded intermediate type is closed under the substeps that use it.
+
+The truth table also has the arithmetic expression
+\[
+ f(l,c,r)=\operatorname{bit}_2(l+3c+3r+1),\qquad
+ E(x)=\sum_{j=0}^{255}x(5j\bmod256)\,32^j.
+\]
+The first equality can be checked on the eight neighbourhoods. The permutation by five makes a 51-lane offset correspond to one site since $5\cdot51\equiv-1\pmod{256}$. Multiplication by a suitable sum of shifted coefficients applies the bit identity in parallel, and repeating the packed row provides the end reads. Reduction of $E(x)$ modulo $2(2^{256}-1)$ recovers the binary row. To see the modulus, a positive lane index uses an even power-of-two weight, and the exponents agree modulo 256 with the output site. Their difference is divisible by $2^{256}-1$ and is also even. The zero lane has weight one directly.
+
+Arithmetic fusion has constraints. For nonnegative integers $a,x$ and positive $b$, dividing $xa$ by $b$ after discarding $x\bmod b$ drops the term $\lfloor (x\bmod b)a/b\rfloor$. A multiplication-and-mask rewrite needs to account for that term. A single affine sum followed by taking bit two is also too weak to express the two-step rule on all five inputs: the output bit has algebraic degree at most four, while the five-input two-step truth function has degree five. The proof uses mixed differences of the bit function on integers modulo eight, whose fifth difference vanishes. The reachable-image refinement and its conditional Lean bridge are described in the supplement. The archived \texttt{wide97} seed-width probe used more Darwin task instructions than candidate 052 in each of two six-case comparisons. The supplement identifies the probe and measurement. The cost of an exact representation depends on the reductions it induces.
+
+\section{Halo Four and its correctness proof}
+
+A packed one-step transition multiplies, aligns the lanes and extracts the result for use at the next generation. Halo Four uses ordinary bits at its boundaries and interior digits 5 and 4 for false and true. The restricted range makes signed carries predictable. On the proved replicated windows the self-transition and exit weights are
+\[
+ 1-5\,32^{51}+2\,32^{102},\qquad 10+3\,32^{51}+3\,32^{102}.
+\]
+For example, neighbourhood \texttt{011} enters the guarded form with $0+3+3+21=27$. Shifting right by two bits gives $6$, and the bitwise AND with $5$ gives $4$, the code for true. The same three guarded inputs are $(5,4,4)$. A self update yields $5-5\cdot4+2\cdot4-1=-8\equiv24\pmod{32}$. Shifting and masking again gives $4$. The borrow $-1$ holds on the retained self window, and the exit carry $+2$ holds on the retained exit window.
+
+\begin{figure}[htbp]
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & 1. Entry & 2. Guarded & 3. Guarded & 4. Exit\\
+\midrule
+Ordinary packed update & Align, extract & Align, extract & Align, extract & Align, extract\\
+Halo Four window (lanes) & $768\to614$ & $614\to512$ & $512\to410$ & $410\to256$\\
+Halo Four mask per lane & 5 & 5 & 5 & 1\\
+Alignment in executable & Mask $\ll512$ & Mask $\ll1024$ & Mask $\ll1536$ & Product $\gg2308$\\
+\bottomrule
+\end{tabular}
+\caption{The ordinary schedule is a conceptual comparison. Halo Four replicates the 256 input lanes to 768, applies three shifted masks, then shifts the final product and extracts one bit per lane. The canonical packed form returns at the four-step boundary. Shifts are measured in bits.}
+\label{fig:halo}
+\end{figure}
+
+The reference builds one replicated window, enters the guarded digits while taking the first step, takes two steps within that representation and exits while taking the fourth. \texttt{Halo.normalizedBlock\_encoded} uses the cyclic replication and guarded stencil lemmas. \texttt{Halo.delayed\_four} moves the intermediate shifts past the arithmetic while adjusting masks. Thus \texttt{Halo.block\_encoded} proves $\operatorname{block}(E(x))=E(F^4 x)$ for all Boolean row inputs read modulo 256. The executable block still masks three guarded windows, at their shifted positions; the main right shift and binary mask occur at the exit.
+
+For every natural depth $t=4q+2r+s$ with $r,s\in\{0,1\}$, the wrapper runs $q$ blocks and the selected two-step and one-step remainders. The two remainders have separate representation lemmas. \texttt{GenericBlockFour.iter\_blocks} and the initialiser and decoder identities then prove the equality for the reference. The flat, literal-facing executable is connected to that reference by \texttt{Submission.eq\_reference}. The final root is
+\[
+ \texttt{Submission.impl\_correct}:\quad
+ \forall n:\mathbb N,\quad \texttt{Submission.impl}\ n=\texttt{caSpecN}\ n.
+\]
+The exact submission and locked specification are identified by their hashes in the supplementary record. The public verification record reports strict compilation and a successful bundled kernel check under Lean 4.33.1. Its permitted axioms are \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The supplement links the receipt and gives commands to replay the check and audit the root's transitive axioms. The causal cone, oscillation and predecessor theorems are independent of this executable proof. The dependencies used here are representation transport, carry control, window alignment, iteration and readout.
+
+\section{What the comparison measures}
+
+The historical matched panel measured six seeded inputs, two at each of depths two, four and eight. Each input has two repetitions for each of the moving-frame control, Halo Four and a byte-identical Halo Four copy. The instrument measured Callgrind instruction reads for a fresh-process singleton kernel replay under Lean 4.33.1 on Linux. Figure~\ref{fig:benchmark} shows the absolute counts and the means. The moving-frame control is identified by its recorded digest; its exact source is absent from the public package. The archived practice comparison used a different control and instrument.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.92\linewidth]{matched-instructions.pdf}
+\caption{All 36 retained observations, with mean local instruction reads shown by larger markers. Horizontal jitter separates the two inputs and repeats at each depth. Different seeds are used at each depth.}
+\label{fig:benchmark}
+\end{figure}
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Depth & Moving mean & Halo Four mean & Copy mean & Halo change\\
+\midrule
+2 & 511,490.50 & 528,749.00 & 529,359.25 & $+3.37\%$\\
+4 & 578,098.50 & 561,880.50 & 561,861.00 & $-2.81\%$\\
+8 & 713,335.25 & 661,920.75 & 661,686.75 & $-7.21\%$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At depth two the fused four-step block never runs and both seeds regress in both repeats. The deeper rows of the panel are consistent with amortising block overhead. The increase from the depth-two to the depth-eight mean is $201{,}844.75$ reads for Moving and $133{,}171.75$ for Halo Four, an observed difference of $34.02\%$ relative to the former increment. The seeds change across depths, so this is a description of the panel. It supplies neither a fixed-seed scaling experiment nor an asymptotic estimate.
+
+On the official Rule 110 leaderboard the exact Halo Four source placed 19th of 66 in real time (3,563,006 instructions) and third of 60 on the extended board (47,059,672 instructions) \cite{sairboard}. The organisers sum per-input medians over three attempts, with ten additional inputs on the extended board \cite{sair}. The archived practice receipts, local instruction reads and official scores use different measurement protocols.
+
+\section{Conclusion}
+
+The forward geometry says where information from a source bit can reach. The travelling defect gives a concrete coordinate in which time evolution and translation are two arithmetic moves. The reverse geometry asks whether observations have a common compatible source, and distinguishes existence, multiplicity and ambiguity. Halo Four uses the same local update to answer a different question about adequate intermediate information. Its carry and representation proofs let the executable postpone work that the next step does not require, then recover the exact specified row. In the matched panel the full Halo Four implementation used fewer instructions at depths four and eight.
+
+\paragraph{Code and evidence.} The \href{\repo}{Lean Proof Optimisation repository} preserves the locked specification, selected Lean proofs, matched records and case study. The companion supplement indexes exact claims and controls, replay commands and the public evidence boundaries. No priority claim is made for the general methods of reconstruction, transfer matrices or Boolean differences.
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{wolfram} S. Wolfram, ``Statistical mechanics of cellular automata,'' \emph{Reviews of Modern Physics} 55, 601--644 (1983). \href{https://doi.org/10.1103/RevModPhys.55.601}{doi:10.1103/RevModPhys.55.601}.
+\bibitem{cook} M. Cook, ``Universality in elementary cellular automata,'' \emph{Complex Systems} 15, 1--40 (2004). \href{https://www.complex-systems.com/abstracts/v15_i01_a01/}{Article}.
+\bibitem{martinez} G. J. Mart\'{i}nez, H. V. McIntosh, J. C. Seck Tuoh Mora and S. V. Chapa Vergara, ``Determining a regular language by glider-based structures called phases $f_{i\_1}$ in Rule 110,'' \emph{Journal of Cellular Automata} 3, 231--270 (2008). \href{https://arxiv.org/abs/0706.3348}{arXiv:0706.3348}.
+\bibitem{kari} J. Kari, \emph{Cellular Automata}, lecture notes, Spring 2024, \href{https://users.utu.fi/jkari/wp-content/uploads/sites/1251/2023/12/fullnotes.pdf#page=40}{Example 14} and \href{https://users.utu.fi/jkari/wp-content/uploads/sites/1251/2023/12/fullnotes.pdf#page=43}{Example 15}.
+\bibitem{jeras} I. Jeras and A. Dobnikar, ``Algorithms for computing preimages of cellular automata configurations,'' \emph{Physica D} 233, 95--111 (2007). \href{https://doi.org/10.1016/j.physd.2007.06.003}{doi:10.1016/j.physd.2007.06.003}.
+\bibitem{sair} SAIR Foundation and Lean FRO, \emph{Lean Kernel Challenge, Stage 1 report} (2026). \href{https://competition.sair.foundation/competitions/lean-kernel-challenge/report}{Competition report}.
+\bibitem{sairboard} SAIR Foundation and Lean FRO, \emph{Rule 110 leaderboard}, read 29 December 2026. \href{https://competition.sair.foundation/competitions/lean-kernel-challenge/leaderboard?problem=ca-rule110}{Real-time and extended results}.
+\end{thebibliography}
+\end{document}
