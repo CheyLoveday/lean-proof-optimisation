@@ -2,6 +2,8 @@
 
 Rule 110 updates a binary row by a three-cell local rule. The [mathematical theorems](../../THEOREMS.md) separate global dynamical structure, finite orbit claims and representation transport. The implementation studies use the same distinction. An exact iteration bridge permits a representation change throughout an evolution. The instruction effect is measured separately for the complete candidate that uses the bridge.
 
+[Read the paper and supplement](../../publications/rule110-geometry/README.md) · [Official competition results](#official-competition-results) · [Local benchmark comparisons](#exact-source-linux-comparisons)
+
 ## Representation changes and proof
 
 The retained lineage passes from a byte-tree initialiser through reverse gather and modular folded windows to moving phases and four-generation updates. The programme also retained complement-pair, radix, spelling and sharing probes. The [experiment registry](../../evidence/experiment-registry.jsonl) preserves the parent edges and selection evidence. The [branch candidate census](../../evidence/measurements/recovered/candidate-lineage-coverage.json) records parallel branches and remaining intake leads.
