@@ -44,12 +44,12 @@
       "sha256": "1c7ddd175e03bb84465a93b3738eb50b68b0ce852f5d6e7c2c988d98cf0f199f"
     },
     {
-      "bytes": 6173,
+      "bytes": 6252,
       "licence_basis": "Workbench original or derived material cleared for publication. Rights remain with their holders. See NOTICE.md.",
       "material": "derived or authored record",
       "path": "README.md",
       "role": "mathematical explanation and reader guidance",
-      "sha256": "2d42cbff393374b864800fcdea95206e0117864148394069156a1fda7a7c1b3f"
+      "sha256": "cc8ec623cd1de0be29156be1c4401c5c151ebf07f8b2faef41d91c2e04dd8e1b"
     },
     {
       "bytes": 6729,
@@ -4408,20 +4408,20 @@
       "sha256": "a14f3612a3b48449538797b3cfa38cfbe590949b806fefe7e817f25ddc4d852b"
     },
     {
-      "bytes": 2039,
+      "bytes": 2928,
       "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
       "material": "derived or authored record",
       "path": "publications/rule110-geometry/README.md",
       "role": "Rule 110 article landing page, citation and reader routes",
-      "sha256": "d6657929ec1baacfed6c2904cb89ef4dcd9c27225d9b30084fd51c8732e2937c"
+      "sha256": "709c3935a8c763c8a80787294e18da39e15ac8f0988b43c79f5d0c296e545b97"
     },
     {
-      "bytes": 798,
+      "bytes": 969,
       "licence_basis": "Original article material or fresh derivation from public sources. See NOTICE.md and publications/rule110-geometry/VERIFICATION.md.",
       "material": "derived or authored record",
       "path": "publications/rule110-geometry/SHA256SUMS",
       "role": "Rule 110 article integrity manifest",
-      "sha256": "45a2561bce56d9859b0179e186cdc157ae5d7fc1ec5bc2d9c39ea1e1c6c47198"
+      "sha256": "a84d013b37d62473f8c71f7f4121a01847f139ff3d79a5120fd92f6a01ee4670"
     },
     {
       "bytes": 17481,
@@ -4446,6 +4446,14 @@
       "path": "publications/rule110-geometry/build-pdf.sh",
       "role": "reproducible Rule 110 article build",
       "sha256": "9913a5641a3ba181492e4d5fa6d157e28b8316e899ed7ef3160c7745f9f64cb5"
+    },
+    {
+      "bytes": 26684,
+      "licence_basis": "Original companion guide based on the public Rule 110 article. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/build-reader-guide.py",
+      "role": "editable Rule 110 reader’s guide source and PDF generator",
+      "sha256": "7ea5f246d779a92f7a31af5acb3d81e5d136dc58c9c62ebd600633111352a514"
     },
     {
       "bytes": 185373,
@@ -4478,6 +4486,14 @@
       "path": "publications/rule110-geometry/plot-phase.py",
       "role": "Rule 110 exact phase plot generator",
       "sha256": "9833f53269ecc5c8246d3368c5c120277ff092e776bf0012f0efcfa55bbb11b0"
+    },
+    {
+      "bytes": 203120,
+      "licence_basis": "Original companion guide based on the public Rule 110 article. See NOTICE.md.",
+      "material": "derived or authored record",
+      "path": "publications/rule110-geometry/reader-guide.pdf",
+      "role": "generated Rule 110 reader’s guide for general readers",
+      "sha256": "3bfeb416948ff56bd15f3ec557a0135cb058b75b84f50b3ffde7f2d7c871e713"
     },
     {
       "bytes": 12911,

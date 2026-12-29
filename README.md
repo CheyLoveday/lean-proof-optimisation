@@ -10,7 +10,7 @@ The Lean Kernel Workbench follows the same question through arithmetic, combinat
 
 | Reader | Route |
 | --- | --- |
-| Read the Rule 110 paper | [The Geometry of Causality](publications/rule110-geometry/README.md) · [PDF](publications/rule110-geometry/manuscript.pdf) |
+| Read about Rule 110 | [Reader’s guide (PDF)](publications/rule110-geometry/reader-guide.pdf) · [Research paper (PDF)](publications/rule110-geometry/manuscript.pdf) · [Proofs and data](publications/rule110-geometry/README.md) |
 | Find a theorem or Lean proof | [Theorem catalogue](THEOREMS.md#find-a-theorem-by-question) · [Lean crosswalk](verification/CLAIM-CROSSWALK.md) |
 | Talk readers and speakers | [Six 90-second scripts](talks/README.md) · [Six-minute introduction](talks/six-minutes.md) · [Eighteen-minute research talk](talks/eighteen-minutes.md) |
 | Verified transformations | [Eight case studies](THEOREMS.md#case-studies) and the [mathematical method](METHODOLOGY.md) |
