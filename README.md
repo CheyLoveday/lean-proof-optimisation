@@ -6,6 +6,18 @@ Flip site zero of the repeating `1110` background on a Rule 110 ring. At every w
 
 The Lean Kernel Workbench follows the same question through arithmetic, combinatorics and proof engineering. Which information suffices to prove the result, and what work can the implementation then eliminate?
 
+## Start here
+
+| Reader | Route |
+| --- | --- |
+| Read the Rule 110 paper | [The Geometry of Causality](publications/rule110-geometry/README.md) · [PDF](publications/rule110-geometry/manuscript.pdf) |
+| Find a theorem or Lean proof | [Theorem catalogue](THEOREMS.md#find-a-theorem-by-question) · [Lean crosswalk](verification/CLAIM-CROSSWALK.md) |
+| Talk readers and speakers | [Six 90-second scripts](talks/README.md) · [Six-minute introduction](talks/six-minutes.md) · [Eighteen-minute research talk](talks/eighteen-minutes.md) |
+| Verified transformations | [Eight case studies](THEOREMS.md#case-studies) and the [mathematical method](METHODOLOGY.md) |
+| Performance and trade-offs | [Results](RESULTS.md), exact cohorts and [limitations](LIMITATIONS.md) |
+| Lean engineering and contribution | [Methodology](METHODOLOGY.md) and [upstream contributions](CONTRIBUTIONS.md) |
+| Evidence review | [Reproducibility](REPRODUCIBILITY.md) · [Live edition and release history](docs/LIVE-EDITION.md) · [First publication review](READINESS.md) |
+
 [**Open the interactive overview**](https://cheyloveday.github.io/lean-proof-optimisation/) · [Parameter explorer](https://cheyloveday.github.io/lean-proof-optimisation/#explorer) · [Pareto comparisons](https://cheyloveday.github.io/lean-proof-optimisation/#pareto) · [Research games](https://cheyloveday.github.io/lean-proof-optimisation/#games) · [Overdog write-up](https://overdog.ai/work/lean-proof-optimisation/)
 
 ## Mathematical results
@@ -19,17 +31,6 @@ The Lean Kernel Workbench follows the same question through arithmetic, combinat
 [Rule 110 proofs and diagrams](theorems/rule110/README.md) · [Arithmetic results](theorems/arithmetic/README.md) · [Theorem catalogue](THEOREMS.md)
 
 **Try a proof strategy.** Follow prime-multiple cancellation from a worked Mertens sum to its general statement, or use the Rule 110 pulse to learn how local displacement determines a period. Six worked strategies include exercises on new problems. [Mertens walkthrough](theorems/number-theory/PRIME-WINDOW.md) · [Rule 110 across widths](theorems/rule110/RING-WIDTHS.md) · [Strategy guide](methodology/STRATEGIES.md)
-
-## Start here
-
-| Reader | Route |
-| --- | --- |
-| Mathematics | [Find a theorem by question](THEOREMS.md#find-a-theorem-by-question) and the [Lean crosswalk](verification/CLAIM-CROSSWALK.md) |
-| Talk readers and speakers | [Six 90-second scripts](talks/README.md) · [Six-minute introduction](talks/six-minutes.md) · [Eighteen-minute research talk](talks/eighteen-minutes.md) |
-| Verified transformations | [Eight case studies](THEOREMS.md#case-studies) and the [mathematical method](METHODOLOGY.md) |
-| Performance and trade-offs | [Results](RESULTS.md), exact cohorts and [limitations](LIMITATIONS.md) |
-| Lean engineering and contribution | [Methodology](METHODOLOGY.md) and [upstream contributions](CONTRIBUTIONS.md) |
-| Evidence review | [Reproducibility](REPRODUCIBILITY.md) · [Live edition and release history](docs/LIVE-EDITION.md) · [First publication review](READINESS.md) |
 
 ## What the measurements show
 

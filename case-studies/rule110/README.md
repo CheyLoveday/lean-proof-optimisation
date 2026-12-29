@@ -2,6 +2,8 @@
 
 Rule 110 updates a binary row by a three-cell local rule. The [mathematical theorems](../../THEOREMS.md) separate global dynamical structure, finite orbit claims and representation transport. The implementation studies use the same distinction. An exact iteration bridge permits a representation change throughout an evolution. The instruction effect is measured separately for the complete candidate that uses the bridge.
 
+[Read the paper and supplement](../../publications/rule110-geometry/README.md) · [Official competition results](#official-competition-results) · [Local benchmark comparisons](#exact-source-linux-comparisons)
+
 ## Representation changes and proof
 
 The retained lineage passes from a byte-tree initialiser through reverse gather and modular folded windows to moving phases and four-generation updates. The programme also retained complement-pair, radix, spelling and sharing probes. The [experiment registry](../../evidence/experiment-registry.jsonl) preserves the parent edges and selection evidence. The [branch candidate census](../../evidence/measurements/recovered/candidate-lineage-coverage.json) records parallel branches and remaining intake leads.
@@ -19,9 +21,13 @@ Runs 1380 and 1393 display three successful groups on the same inputs with two, 
 | 34,820,276,714 | 8 | 1,248,653 | 661,535 |
 | **Sum** | | **2,816,358** | **1,756,219** |
 
-The displayed sum decreased by **37.64%**. The original 1380 record supplies all nine instruction attempts. The 1393 view supplies only the medians, group completions and repetitions. The displayed candidate name and owner attribution associate 1393 with Halo4. The receipt lacks an uploaded digest, revision and evaluator contract. The local checked source identity is separate. The displayed overall peak rose from 89.0 MiB to 127.7 MiB, a pipeline observation distinct from per-target replay RSS. An official score and rank remain unavailable. [1380 receipt](../../evidence/measurements/recovered/r110-practice/1380.json) · [1393 receipt](../../evidence/measurements/recovered/r110-practice/1393.json) · [1393 transcript](../../evidence/measurements/recovered/r110-practice/source-transcript.txt)
+The displayed sum decreased by **37.64%**. The original 1380 record supplies all nine instruction attempts. The 1393 view supplies only the medians, group completions and repetitions. The displayed candidate name and owner attribution associate 1393 with Halo4. The receipt lacks an uploaded digest, revision and evaluator contract. The local checked source identity is separate. The displayed overall peak rose from 89.0 MiB to 127.7 MiB, a pipeline observation distinct from per-target replay RSS. [1380 receipt](../../evidence/measurements/recovered/r110-practice/1380.json) · [1393 receipt](../../evidence/measurements/recovered/r110-practice/1393.json) · [1393 transcript](../../evidence/measurements/recovered/r110-practice/source-transcript.txt)
 
 The earlier 028 and 032 records supply further practice totals. The unnumbered 028 display lacks a confirmed evaluator binding. Read those observations as a historical record of the search. [Older practice trail](../../evidence/measurements/recovered/r110-practice-trail.json)
+
+## Official competition results
+
+SAIR lists Overdog.ai at **19th of 66** on the real-time board with **3,563,006 instructions** and **3rd of 60** on the extended board with **47,059,672 instructions**. Both entries report the same 549,153-byte source and SHA-256 `b50f94c80cd01da4a615598ea1a997eaa965cf7a89c3f42c7e5993b9735c5e54`. That digest matches the frozen [Halo Four source](../../evidence/sources/rule110-experiments/halo4/Submission.lean). The earlier practice run 1393 has its own receipt without a source digest. [SAIR Rule 110 leaderboard](https://competition.sair.foundation/competitions/lean-kernel-challenge/leaderboard?problem=ca-rule110) · [Paper supplement](../../publications/rule110-geometry/SUPPLEMENT.md#matched-performance-and-competition-evidence)
 
 ## Exact-source Linux comparisons
 
