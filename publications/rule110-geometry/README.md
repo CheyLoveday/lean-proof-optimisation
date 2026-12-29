@@ -12,6 +12,7 @@ The paper treats one family of pulse seeds and a finite benchmark panel. The cau
 
 | Reader | Route |
 | --- | --- |
+| Start with the worked examples | [Reader’s guide (PDF)](reader-guide.pdf) |
 | Read the paper | [Standalone PDF](manuscript.pdf) |
 | Follow the mathematics | [Claim map and technical supplement](SUPPLEMENT.md#dynamics-and-reconstruction) |
 | Inspect the Lean implementation | [Declaration map, source and checker scope](SUPPLEMENT.md#halo-four-and-the-locked-specification) |
@@ -25,5 +26,18 @@ The paper treats one family of pulse seeds and a finite benchmark panel. The cau
 Loveday, Chey G. A. (2026). *The Geometry of Causality: Information, Dynamics and Verified Computation in Rule 110*. Lean Proof Optimisation, December 2026, revision 2. [Artifact identities](SUPPLEMENT.md#version-and-attribution)
 
 `manuscript.tex` is the editable source for this article. The PDF is a generated reading copy. See the [build command](SUPPLEMENT.md#reproduction) and [source SHA-256](SHA256SUMS).
+
+## Reader’s guide source
+
+The reader’s guide introduces the rule, the mathematical results and Halo Four through worked examples. It is a generated reading aid for the article. Its editable source is [build-reader-guide.py](build-reader-guide.py).
+
+From the repository root, build a copy for comparison.
+
+```sh
+SOURCE_DATE_EPOCH=1798577873 python3 publications/rule110-geometry/build-reader-guide.py /tmp/rule110-reader-guide.pdf
+cmp /tmp/rule110-reader-guide.pdf publications/rule110-geometry/reader-guide.pdf
+```
+
+The publication build uses Python 3.12.3, ReportLab 4.4.10 and the Georgia and Arial TrueType fonts supplied with macOS. Use `--fonts-dir` if the same font files are installed in another directory. The source SHA-256 is `7ea5f246d779a92f7a31af5acb3d81e5d136dc58c9c62ebd600633111352a514`.
 
 [Repository overview](../../README.md#start-here)
